@@ -1,0 +1,16 @@
+{
+  "name": "clickup-public-website-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static HTML, Tailwind CSS, and vanilla JavaScript public website replica",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "node scripts/build.js && tailwindcss -i ./src/input.css -o ./dist/assets/css/output.css --minify",
+    "preview": "node scripts/serve.js",
+    "qa": "node scripts/qa.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "tailwindcss": "^3.4.17"
+  }
+}

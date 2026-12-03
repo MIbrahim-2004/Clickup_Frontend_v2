@@ -1,0 +1,4140 @@
+[
+  {
+    "url": "https://clickup.com/compare/monday-vs-clickup",
+    "status": 200,
+    "title": "Monday vs. ClickUp™ - The #1 Monday Alternative is ClickUp™ | ClickUp",
+    "headline": "Run every client and every team from one Workspace.",
+    "description": "Get a Monday alternative with feature customization, powerful collaboration, better templates, and a beautifully intuitive design.",
+    "sections": [
+      "Choose ClickUp when work spans teams",
+      "ClickUp vs. Monday.com compared",
+      "What the differences mean in daily work",
+      "How customers use ClickUp at scale",
+      "Pick the work system that fits your team",
+      "How to move from Monday.com to ClickUp",
+      "Frequently asked questions",
+      "Test a ClickUp import before switching",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\n\t\nMonday.com\n\nAT A GLANCE\t\t\n\nBuilt for\nA high-level view of how each platform organizes everyday project and team work.\n\t\nTasks, Docs, and projects\n\t\nVisual workflows on boards\n\n\nFree plan\nWhat each vendor provides before a team pays for a subscription.\n\t\nUnlimited members and tasks\n60 MB storage\n\t\nUp to 2 seats\n3 boards and 3 Docs\n\n\nHow paid seats are sold\nA seat bucket is seats bought together. monday.com starts at 3, then sells groups of 5.\n\t\nPer member\nNo seat bucket\n\t\n3-seat minimum\nThen 5, 10, 15, and so on\n\n\nG2 ease of setup\nG2's score out of 10 for setup, based on product reviews.\n\t\n8.2 / 10\n5,410 ClickUp reviews\n\t\n8.8 / 10\n7,285 monday.com reviews\n\nFEATURES\t\t\n\nNative time tracking\nWhich plan first includes task time tracking, and the annual seat rate. See ClickUp time tracking\n\t\nCore plan and up\n$9/user/month, billed annually\n\t\nPro plan and up\n$19/seat/month, billed annually\n\n\nTask dependencies\nWhich plan lets teams link tasks that block each other. See ClickUp Dependencies\n\t\nEvery plan, including Free\n\t\nPro and Enterprise\n\n\nWorkload and capacity planning\nWhen each product makes workload views or capacity planning available. See ClickUp Workload\n\t\nBusiness plan and up\nUnlimited Workload uses\n\t\nWorkload view on Pro and up\nResource Management on Enterprise\n\n\nSprints and agile reporting\nWhere teams can plan work in sprints and review sprint progress. See ClickUp Sprints\n\t\nSprints on every plan\nSprint cards and automations on Business\n\t\nmonday dev\nSeparate product\n\n\nBuilt-in team chat\nHow each product handles task discussions or a dedicated platform chat. See ClickUp Chat\n\t\nCore plan and up\n\t\nBoard updates and integrations\n\n\nAutomation on mid tiers\nMonthly automation limits on each vendor's mid tier, at its published per-seat annual rate.\n\t\n10,000 actions/month\nBusiness, $17/user/month\n\t\n250 automation actions/month\nStandard, $12/seat/month, plus 250 integration actions\n\n\nHighest published automation limit\nPublished paid plans below custom Enterprise terms, monthly automation counts only.\n\t\n1,000,000 actions/month\nMax, $100/user/month, billed annually\n\t\n25,000 automation actions/month\nPro, $19/seat/month, plus 25,000 integration actions\n\nPRICING\t\t\n\nFree plan\nWhat each vendor makes available to evaluate the product without paying.\n\t\n$0\nFree Forever, unlimited members\n\t\n$0\nUp to 2 seats, 3 boards\n\n\nEntry paid tier\nPublished per-member or per-seat price per month, billed annually. monday.com requires a seat bucket.\n\t\n$9/user/month\nCore, billed annually\n\t\n$9/seat/month\nBasic, billed annually\n\n\nMid tier\nAnnual prices use the same billing period but may cover different numbers of paid seats.\n\t\n$17/user/month\nBusiness, billed annually\n\t\n$12/seat/month\nStandard, billed annually\n\n\nEnterprise\nPublished list prices are not available for either vendor's Enterprise plan.\n\t\nCustom\nContact sales\n\t\nCustom\nContact sales\n\n\nAI usage and price basis\nA monday.com AI credit is deducted for supported AI use. ClickUp includes Brain² on paid plans (Core access is a trial; Business and higher include ongoing access) and a pooled AI credit allowance.\n\t\nIncluded\n1,000 AI credits per user per month on Core, 1,500 on Business, pooled\n\t\n$0.01 per credit\nAnnual rate. Monthly minimums: 1,000 Basic, 2,000 Standard, 3,000 Pro, before promotions",
+    "rows": [
+      [
+        "",
+        "ClickUp",
+        "Monday.com"
+      ],
+      [
+        "AT A GLANCE",
+        "",
+        ""
+      ],
+      [
+        "Built for A high-level view of how each platform organizes everyday project and team work.",
+        "Tasks, Docs, and projects",
+        "Visual workflows on boards"
+      ],
+      [
+        "Free plan What each vendor provides before a team pays for a subscription.",
+        "Unlimited members and tasks 60 MB storage",
+        "Up to 2 seats 3 boards and 3 Docs"
+      ],
+      [
+        "How paid seats are sold A seat bucket is seats bought together. monday.com starts at 3, then sells groups of 5.",
+        "Per member No seat bucket",
+        "3-seat minimum Then 5, 10, 15, and so on"
+      ],
+      [
+        "G2 ease of setup G2's score out of 10 for setup, based on product reviews.",
+        "8.2 / 10 5,410 ClickUp reviews",
+        "8.8 / 10 7,285 monday.com reviews"
+      ],
+      [
+        "FEATURES",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking Which plan first includes task time tracking, and the annual seat rate. See ClickUp time tracking",
+        "Core plan and up $9/user/month, billed annually",
+        "Pro plan and up $19/seat/month, billed annually"
+      ],
+      [
+        "Task dependencies Which plan lets teams link tasks that block each other. See ClickUp Dependencies",
+        "Every plan, including Free",
+        "Pro and Enterprise"
+      ],
+      [
+        "Workload and capacity planning When each product makes workload views or capacity planning available. See ClickUp Workload",
+        "Business plan and up Unlimited Workload uses",
+        "Workload view on Pro and up Resource Management on Enterprise"
+      ],
+      [
+        "Sprints and agile reporting Where teams can plan work in sprints and review sprint progress. See ClickUp Sprints",
+        "Sprints on every plan Sprint cards and automations on Business",
+        "monday dev Separate product"
+      ],
+      [
+        "Built-in team chat How each product handles task discussions or a dedicated platform chat. See ClickUp Chat",
+        "Core plan and up",
+        "Board updates and integrations"
+      ],
+      [
+        "Automation on mid tiers Monthly automation limits on each vendor's mid tier, at its published per-seat annual rate.",
+        "10,000 actions/month Business, $17/user/month",
+        "250 automation actions/month Standard, $12/seat/month, plus 250 integration actions"
+      ],
+      [
+        "Highest published automation limit Published paid plans below custom Enterprise terms, monthly automation counts only.",
+        "1,000,000 actions/month Max, $100/user/month, billed annually",
+        "25,000 automation actions/month Pro, $19/seat/month, plus 25,000 integration actions"
+      ],
+      [
+        "PRICING",
+        "",
+        ""
+      ],
+      [
+        "Free plan What each vendor makes available to evaluate the product without paying.",
+        "$0 Free Forever, unlimited members",
+        "$0 Up to 2 seats, 3 boards"
+      ],
+      [
+        "Entry paid tier Published per-member or per-seat price per month, billed annually. monday.com requires a seat bucket.",
+        "$9/user/month Core, billed annually",
+        "$9/seat/month Basic, billed annually"
+      ],
+      [
+        "Mid tier Annual prices use the same billing period but may cover different numbers of paid seats.",
+        "$17/user/month Business, billed annually",
+        "$12/seat/month Standard, billed annually"
+      ],
+      [
+        "Enterprise Published list prices are not available for either vendor's Enterprise plan.",
+        "Custom Contact sales",
+        "Custom Contact sales"
+      ],
+      [
+        "AI usage and price basis A monday.com AI credit is deducted for supported AI use. ClickUp includes Brain² on paid plans (Core access is a trial; Business and higher include ongoing access) and a pooled AI credit allowance.",
+        "Included 1,000 AI credits per user per month on Core, 1,500 on Business, pooled",
+        "$0.01 per credit Annual rate. Monthly minimums: 1,000 Basic, 2,000 Standard, 3,000 Pro, before promotions"
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/notion-vs-clickup",
+    "status": 200,
+    "title": "Notion vs. ClickUp™ | The #1 Notion Alternative is ClickUp",
+    "headline": "Notion writes down work. ClickUp helps you get it done.",
+    "description": "See why ClickUp is the #1 alternative to Notion. Scale your productivity by bringing your docs, tasks, and workflows into one place—for free.",
+    "sections": [
+      "Let's save your team 1000 Clicks each week",
+      "Turn chats-to-tasks",
+      "Link your conversations to projects",
+      "Everything is easy to find",
+      "Keep track of your team",
+      "ClickUp gives teams more tools to get work done.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nNotion\n\n\nLive Doc Collaboration\n\t\n\t\n\n\nDoc & Task Relationships\n\t\n\t\n\n\nDoc Hierarchy\n\t\n\t\n\n\nArchivable Docs\n\t\n\t\n\n\nPersonal Notepad\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nDashboards\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nGoals & OKRs\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nEmail in ClickUp\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nRecurring Reminders\n\t\n\t\n\n\nTime Tracking & Estimates\n\t\n\t\n\n\nGantt Charts\n\t\n\t\n\n\nReal-time Chat\n\t\n\t\n\n\nWorkload Views\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nProofing\n\t\n\t\n\n\nIn-App Video Recording\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Notion"
+      ],
+      [
+        "Live Doc Collaboration",
+        "",
+        ""
+      ],
+      [
+        "Doc & Task Relationships",
+        "",
+        ""
+      ],
+      [
+        "Doc Hierarchy",
+        "",
+        ""
+      ],
+      [
+        "Archivable Docs",
+        "",
+        ""
+      ],
+      [
+        "Personal Notepad",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Goals & OKRs",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Email in ClickUp",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Recurring Reminders",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking & Estimates",
+        "",
+        ""
+      ],
+      [
+        "Gantt Charts",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Workload Views",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Proofing",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/asana-vs-clickup",
+    "status": 200,
+    "title": "ClickUp vs. Asana comparison, pricing and features | ClickUp",
+    "headline": "ClickUp vs. Asana: The work management platform you won't outgrow.",
+    "description": "Compare ClickUp Core and Business with Asana Starter and Advanced. Review plan prices, key features, and migration details to find the right fit for your team.",
+    "sections": [
+      "Keep growing work together in one place",
+      "ClickUp vs. Asana compared",
+      "What changes as your work grows",
+      "What ClickUp customers report after rollout",
+      "Choose the fit for how your team works",
+      "Move Asana work with a deliberate plan",
+      "Frequently asked questions",
+      "Start free. Plan your Asana import.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\n\t\nAsana\n\nAT A GLANCE\t\t\n\nEntry paid plan\nPer user per month, billed annually for each entry self-service tier.\n\t\n$9/user/mo\nCore, annual\n\t\n$10.99/user/mo\nStarter, annual\n\n\nFree plan members\nMaximum number of people who can join the free plan, with each product's storage terms shown.\n\t\nUnlimited\nFree Forever\n\t\n2 users\nPersonal, new accounts since November 12, 2025\n\n\nFree file storage\nTotal Workspace storage. Asana also limits each individual file to 100MB.\n\t\n60MB total\n\t\nUnlimited\n100MB per file\n\n\nNative time tracking\nThe plan that includes built-in time tracking, not an integration.\n\t\nCore\n\t\nAdvanced\n\nFEATURES\t\t\n\nWhiteboards\nCreate a visual plan and connect it to project work in the same workspace. See ClickUp Whiteboards\n\t\nFree Forever\n3 on Free and 10 on Core\n\t\nNot listed on plans\n\n\nCollaborative Docs\nWrite project notes and reference material alongside the related tasks in your workflow. See ClickUp Docs\n\t\nAll plans\n\t\nNotes\nNotes view\n\n\nTeam chat\nCompare a dedicated chat surface with project and task messages. See ClickUp Chat\n\t\nCore and up\nChannels and DMs\n\t\nMessages\nAcross projects and tasks\n\n\nProofing and approvals\nPlans that include visual proofing and approval workflows for project files. See ClickUp Proofing\n\t\nBusiness\nUnlimited proofing\n\t\nAdvanced\n\n\nAutomation rules\nActive rules on entry paid plans. ClickUp executions have a separate monthly limit.\n\t\nUnlimited rules\nCore, plus 1,000 executions/month\n\t\nUnlimited rules\nStarter\n\n\nAI on paid plans\nPublished AI included with each paid plan.\n\t\nAI included\nBrain² trial and 1,000 AI credits per user per month on Core; Brain² and 1,500 credits on Business, pooled\n\t\nAI included\n5 requests per user per month and 50K credits per account per month on Starter\n\n\nBusiness time reports\nCompare the included plan feature with Asana's separate Timesheets and Budgets module.\n\t\nBusiness\nTimesheets and time reports\n\t\nAdd-on\nTimesheets and Budgets\n\nPRICING\t\t\n\nFree plan\nMembers included before either product requires a paid seat.\n\t\nFree\nFree Forever, unlimited members\n\t\nFree\nPersonal, 2 seats\n\n\nEntry paid plan\nPer user per month with annual billing for the named entry plan.\n\t\n$9/user/mo\nCore, billed annually\n\t\n$10.99/user/mo\nStarter, billed annually\n\n\nMid tier\nPer user per month with annual billing for each named plan.\n\t\n$17/user/mo\nBusiness, billed annually\n\t\n$24.99/user/mo\nAdvanced, billed annually\n\n\nEnterprise\nBoth products use custom pricing for their Enterprise plans.\n\t\nCustom\nContact sales\n\t\nCustom\nContact sales\n\n\nAI allowance\nCompare the AI included with each entry paid plan.\n\t\nIncluded\nBrain² trial and 1,000 AI credits per user per month on Core, pooled\n\t\nAI Studio Basic\nStarter, 5 requests per user per month and 50K credits per account per month",
+    "rows": [
+      [
+        "",
+        "ClickUp",
+        "Asana"
+      ],
+      [
+        "AT A GLANCE",
+        "",
+        ""
+      ],
+      [
+        "Entry paid plan Per user per month, billed annually for each entry self-service tier.",
+        "$9/user/mo Core, annual",
+        "$10.99/user/mo Starter, annual"
+      ],
+      [
+        "Free plan members Maximum number of people who can join the free plan, with each product's storage terms shown.",
+        "Unlimited Free Forever",
+        "2 users Personal, new accounts since November 12, 2025"
+      ],
+      [
+        "Free file storage Total Workspace storage. Asana also limits each individual file to 100MB.",
+        "60MB total",
+        "Unlimited 100MB per file"
+      ],
+      [
+        "Native time tracking The plan that includes built-in time tracking, not an integration.",
+        "Core",
+        "Advanced"
+      ],
+      [
+        "FEATURES",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards Create a visual plan and connect it to project work in the same workspace. See ClickUp Whiteboards",
+        "Free Forever 3 on Free and 10 on Core",
+        "Not listed on plans"
+      ],
+      [
+        "Collaborative Docs Write project notes and reference material alongside the related tasks in your workflow. See ClickUp Docs",
+        "All plans",
+        "Notes Notes view"
+      ],
+      [
+        "Team chat Compare a dedicated chat surface with project and task messages. See ClickUp Chat",
+        "Core and up Channels and DMs",
+        "Messages Across projects and tasks"
+      ],
+      [
+        "Proofing and approvals Plans that include visual proofing and approval workflows for project files. See ClickUp Proofing",
+        "Business Unlimited proofing",
+        "Advanced"
+      ],
+      [
+        "Automation rules Active rules on entry paid plans. ClickUp executions have a separate monthly limit.",
+        "Unlimited rules Core, plus 1,000 executions/month",
+        "Unlimited rules Starter"
+      ],
+      [
+        "AI on paid plans Published AI included with each paid plan.",
+        "AI included Brain² trial and 1,000 AI credits per user per month on Core; Brain² and 1,500 credits on Business, pooled",
+        "AI included 5 requests per user per month and 50K credits per account per month on Starter"
+      ],
+      [
+        "Business time reports Compare the included plan feature with Asana's separate Timesheets and Budgets module.",
+        "Business Timesheets and time reports",
+        "Add-on Timesheets and Budgets"
+      ],
+      [
+        "PRICING",
+        "",
+        ""
+      ],
+      [
+        "Free plan Members included before either product requires a paid seat.",
+        "Free Free Forever, unlimited members",
+        "Free Personal, 2 seats"
+      ],
+      [
+        "Entry paid plan Per user per month with annual billing for the named entry plan.",
+        "$9/user/mo Core, billed annually",
+        "$10.99/user/mo Starter, billed annually"
+      ],
+      [
+        "Mid tier Per user per month with annual billing for each named plan.",
+        "$17/user/mo Business, billed annually",
+        "$24.99/user/mo Advanced, billed annually"
+      ],
+      [
+        "Enterprise Both products use custom pricing for their Enterprise plans.",
+        "Custom Contact sales",
+        "Custom Contact sales"
+      ],
+      [
+        "AI allowance Compare the AI included with each entry paid plan.",
+        "Included Brain² trial and 1,000 AI credits per user per month on Core, pooled",
+        "AI Studio Basic Starter, 5 requests per user per month and 50K credits per account per month"
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/jira-vs-clickup",
+    "status": 200,
+    "title": "ClickUp vs. Jira: 2026 Comparison, Pricing & Features | ClickUp",
+    "headline": "One app for the sprint and everyone it touches.",
+    "description": "Compare ClickUp and Jira on price, docs, chat, sprints, and AI. See what the Atlassian stack really costs and which tool fits your team in 2026.",
+    "sections": [
+      "ClickUp is the better fit once work leaves engineering",
+      "ClickUp vs. Jira compared",
+      "What changes when the whole team works in one place",
+      "What teams report after moving work into ClickUp",
+      "ClickUp vs. Jira: Which should you choose?",
+      "Bring your Jira projects across",
+      "Frequently asked questions",
+      "Start free and import one Jira project to test.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\n\t\nJira\n\nAT A GLANCE\t\t\n\nWhat you are buying\nWhat it takes to cover tasks, docs, video, and chat.\n\t\nOne platform\n\t\nJira plus add-ons\nConfluence, Loom, and chat bought separately\n\n\nFree plan\nWho can work, and how much they can store, before anyone pays.\n\t\nUnlimited members\n60MB storage\n\t\n10 users\n2GB storage\n\n\nBuilt for\nThe team each product was designed around.\n\t\nEvery team\nEngineering, marketing, operations\n\t\nEngineering\nIssues, sprints, releases\n\n\nG2 rating\nOverall star rating on G2, September 2026.\n\t\n4.7 / 5\n\t\n4.3 / 5\n\nFEATURES\t\t\n\nCollaborative Docs\nWrite specs and wikis beside the work they describe. See ClickUp Docs\n\t\nAll plans\n\t\nConfluence\nSeparate product\n\n\nReal-time Chat\nTalk about work in the place the work lives. See ClickUp Chat\n\t\nAll plans\nFull history from Core\n\t\nSlack or Teams\nComments on work items\n\n\nNative time tracking\nLog time on tasks without adding an app. See ClickUp time tracking\n\t\nFrom Core\n\t\nBasic logging\nReports need Tempo or similar\n\n\nScreen recording\nRecord a walkthrough and attach it to its task. See ClickUp Clips\n\t\nTrial on Free\nUnlimited on Business\n\t\nLoom\nSeparate product\n\n\nWhiteboards\nSketch plans beside the tasks they become. See ClickUp Whiteboards\n\t\nFrom Free Forever\n\t\nSeparate app\nMiro or similar\n\n\nSprints and story points\nRun Scrum with points, velocity, and burndown. See ClickUp Sprints\n\t\nSprint Points on Business\n\t\nNative on every plan\n\n\nAutomation runs, entry plan\nMonthly automation runs on each tool's cheapest paid plan.\n\t\n1,000 a month\nCore plan\n\t\n1,700 a month\nStandard plan\n\nPRICING\t\t\n\nFree plan\n\t\nFree\nFree Forever. Unlimited members.\n\t\nFree\nUp to 10 users.\n\n\nEntry paid plan\n\t\n$9/user/mo\nCore, billed yearly\n\t\n$7.91/user/mo\nStandard, list rate, billed yearly\n\n\nMid tier\n\t\n$17/user/mo\nBusiness, billed yearly. Brain² included.\n\t\n$14.54/user/mo\nPremium, list rate, billed yearly\n\n\nEnterprise\n\t\nCustom\nContact sales\n\t\nCustom\nAnnual terms only\n\n\nAI\n\t\nIncluded, pooled\nBrain² trial on Core; included from Business up. 1,000 to 3,000 AI credits per user a month from Core to Enterprise.\n\t\nIncluded, pooled\nRovo credits shared per org. Rovo Dev $20 per developer.",
+    "rows": [
+      [
+        "",
+        "ClickUp",
+        "Jira"
+      ],
+      [
+        "AT A GLANCE",
+        "",
+        ""
+      ],
+      [
+        "What you are buying What it takes to cover tasks, docs, video, and chat.",
+        "One platform",
+        "Jira plus add-ons Confluence, Loom, and chat bought separately"
+      ],
+      [
+        "Free plan Who can work, and how much they can store, before anyone pays.",
+        "Unlimited members 60MB storage",
+        "10 users 2GB storage"
+      ],
+      [
+        "Built for The team each product was designed around.",
+        "Every team Engineering, marketing, operations",
+        "Engineering Issues, sprints, releases"
+      ],
+      [
+        "G2 rating Overall star rating on G2, September 2026.",
+        "4.7 / 5",
+        "4.3 / 5"
+      ],
+      [
+        "FEATURES",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs Write specs and wikis beside the work they describe. See ClickUp Docs",
+        "All plans",
+        "Confluence Separate product"
+      ],
+      [
+        "Real-time Chat Talk about work in the place the work lives. See ClickUp Chat",
+        "All plans Full history from Core",
+        "Slack or Teams Comments on work items"
+      ],
+      [
+        "Native time tracking Log time on tasks without adding an app. See ClickUp time tracking",
+        "From Core",
+        "Basic logging Reports need Tempo or similar"
+      ],
+      [
+        "Screen recording Record a walkthrough and attach it to its task. See ClickUp Clips",
+        "Trial on Free Unlimited on Business",
+        "Loom Separate product"
+      ],
+      [
+        "Whiteboards Sketch plans beside the tasks they become. See ClickUp Whiteboards",
+        "From Free Forever",
+        "Separate app Miro or similar"
+      ],
+      [
+        "Sprints and story points Run Scrum with points, velocity, and burndown. See ClickUp Sprints",
+        "Sprint Points on Business",
+        "Native on every plan"
+      ],
+      [
+        "Automation runs, entry plan Monthly automation runs on each tool's cheapest paid plan.",
+        "1,000 a month Core plan",
+        "1,700 a month Standard plan"
+      ],
+      [
+        "PRICING",
+        "",
+        ""
+      ],
+      [
+        "Free plan",
+        "Free Free Forever. Unlimited members.",
+        "Free Up to 10 users."
+      ],
+      [
+        "Entry paid plan",
+        "$9/user/mo Core, billed yearly",
+        "$7.91/user/mo Standard, list rate, billed yearly"
+      ],
+      [
+        "Mid tier",
+        "$17/user/mo Business, billed yearly. Brain² included.",
+        "$14.54/user/mo Premium, list rate, billed yearly"
+      ],
+      [
+        "Enterprise",
+        "Custom Contact sales",
+        "Custom Annual terms only"
+      ],
+      [
+        "AI",
+        "Included, pooled Brain² trial on Core; included from Business up. 1,000 to 3,000 AI credits per user a month from Core to Enterprise.",
+        "Included, pooled Rovo credits shared per org. Rovo Dev $20 per developer."
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/microsoft-teams-vs-clickup",
+    "status": 200,
+    "title": "Microsoft Teams vs. ClickUp™ — The #1 Microsoft Teams Alternative is ClickUp",
+    "headline": "Teams buries work in channels. ClickUp brings it together.",
+    "description": "See why ClickUp is the #1 alternative to Microsoft Teams. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Microsoft Teams",
+      "Frequently Asked Questions",
+      "Why teams choose ClickUp over Microsoft Teams"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nMicrosoft Teams\n\n\nTASKS & PROJECT MANAGEMENT\n\t\t\n\nNative task management with dependencies\n\t\n\t\n\n\nMultiple project views (List, Board, Calendar, Timeline, Workload)\n\t\n\t\n\n\nTasks in Multiple Lists for matrix organization\n\t\n\t\n\n\nCustom task statuses and workflows\n\t\n\t\n\n\nNative time tracking with reporting\n\t\n\t\n\n\nDOCS & KNOWLEDGE MANAGEMENT\n\t\t\n\nCollaborative Docs with task linking\n\t\n\t\n\n\nConnected Search across workspace and apps\n\t\n\t\n\n\nProofing for images, videos, and PDFs\n\t\n\t\n\n\nCHAT & COMMUNICATION\n\t\t\n\nReal-time Chat with task context\n\t\n\t\n\n\nSyncUps for video meetings\n\t\n\t\n\n\nAssign Chat messages as tasks\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistance and task summarization\n\t\n\t\n\n\n100+ workflow automations\n\t\n\t\n\n\nAI Notetaker for meeting transcription\n\t\n\t\n\n\nREPORTING & VISIBILITY\n\t\t\n\nCustom Dashboards with extensive card types\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nGoals with task linking and auto-rollup\n\t\n\t\n\n\nWORKSPACE & ACCOUNT MANAGEMENT\n\t\t\n\nOffline Mode for tasks and notes\n\t\n\t\n\n\nFlexible guest access for client collaboration\n\t\n\t\n\n\n4-level hierarchy for scalable organization\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\nNative integrations (Zoom, Slack, GitHub, Google Calendar)\n\t\n\t\n\n\nZapier for custom workflows\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Microsoft Teams"
+      ],
+      [
+        "TASKS & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Native task management with dependencies",
+        "",
+        ""
+      ],
+      [
+        "Multiple project views (List, Board, Calendar, Timeline, Workload)",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists for matrix organization",
+        "",
+        ""
+      ],
+      [
+        "Custom task statuses and workflows",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        ""
+      ],
+      [
+        "DOCS & KNOWLEDGE MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs with task linking",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across workspace and apps",
+        "",
+        ""
+      ],
+      [
+        "Proofing for images, videos, and PDFs",
+        "",
+        ""
+      ],
+      [
+        "CHAT & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat with task context",
+        "",
+        ""
+      ],
+      [
+        "SyncUps for video meetings",
+        "",
+        ""
+      ],
+      [
+        "Assign Chat messages as tasks",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance and task summarization",
+        "",
+        ""
+      ],
+      [
+        "100+ workflow automations",
+        "",
+        ""
+      ],
+      [
+        "AI Notetaker for meeting transcription",
+        "",
+        ""
+      ],
+      [
+        "REPORTING & VISIBILITY",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards with extensive card types",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Goals with task linking and auto-rollup",
+        "",
+        ""
+      ],
+      [
+        "WORKSPACE & ACCOUNT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Offline Mode for tasks and notes",
+        "",
+        ""
+      ],
+      [
+        "Flexible guest access for client collaboration",
+        "",
+        ""
+      ],
+      [
+        "4-level hierarchy for scalable organization",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "Native integrations (Zoom, Slack, GitHub, Google Calendar)",
+        "",
+        ""
+      ],
+      [
+        "Zapier for custom workflows",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/slack-vs-clickup",
+    "status": 200,
+    "title": "Slack v. ClickUp - The #1 Slack Alternative",
+    "headline": "Cut the Slack. Get your work done in ClickUp Chat.",
+    "description": "Cut the Slack. Get your work done in ClickUp Chat. ",
+    "sections": [
+      "Slack isn't working",
+      "Chat, Meet Work",
+      "Work from where you chat",
+      "Context always connected",
+      "AI keeps chat manageable",
+      "Automatically import all your Slack channels in one click",
+      "Projects and Chats are better together",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nSlack\n\n\nCONVERSATIONS\n\t\t\n\nDirect messaging and threads\n\t\n\t\n\n\nChannels\n\t\n\t\n\n\nVideo and audio calls\n\t\n\t\n\n\nRich text formatting\n\t\n\t\n\n\nPosts and Announcements\n\t\n\t\n\n\nReminders\n\t\n\t\n\n\nAutomations\n\t\n\t\n\n\nIntegrations\n\t\n\t\n\n\nAI\n\t\t\n\nAI Search\n\t\n\t\n\n\nConnected Search\n\t\n\t\n\n\nAgents\n\t\n\t\n\n\nAI Summaries\n\t\n\t\n\n\nAI Standup\n\t\n\t\n\n\nMeeting Notetaker\n\t\n\t\n\n\nPROJECTS\n\t\t\n\nTasks\n\t\n\t\n\n\nCustomizable task management\n\t\n\t\n\n\nCustom task types\n\t\n\t\n\n\nTasks in multiple lists\n\t\n\t\n\n\nPrivate tasks\n\t\n\t\n\n\nProjects and portfolios\n\t\n\t\n\n\nProject organization\n\t\n\t\n\n\nProject processes\n\t\n\t\n\n\nCustom project views\n\t\n\t\n\n\nTemplates\n\t\n\t\n\n\nReporting\n\t\n\t\n\n\nData roll-ups\n\t\n\t\n\n\nDashboard reports\n\t\n\t\n\n\nTimesheets and time tracking\n\t\n\t\n\n\nKNOWLEDGE\n\t\t\n\nDocs\n\t\n\t\n\n\nWikis\n\t\n\t\n\n\nWhiteboards\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Slack"
+      ],
+      [
+        "CONVERSATIONS",
+        "",
+        ""
+      ],
+      [
+        "Direct messaging and threads",
+        "",
+        ""
+      ],
+      [
+        "Channels",
+        "",
+        ""
+      ],
+      [
+        "Video and audio calls",
+        "",
+        ""
+      ],
+      [
+        "Rich text formatting",
+        "",
+        ""
+      ],
+      [
+        "Posts and Announcements",
+        "",
+        ""
+      ],
+      [
+        "Reminders",
+        "",
+        ""
+      ],
+      [
+        "Automations",
+        "",
+        ""
+      ],
+      [
+        "Integrations",
+        "",
+        ""
+      ],
+      [
+        "AI",
+        "",
+        ""
+      ],
+      [
+        "AI Search",
+        "",
+        ""
+      ],
+      [
+        "Connected Search",
+        "",
+        ""
+      ],
+      [
+        "Agents",
+        "",
+        ""
+      ],
+      [
+        "AI Summaries",
+        "",
+        ""
+      ],
+      [
+        "AI Standup",
+        "",
+        ""
+      ],
+      [
+        "Meeting Notetaker",
+        "",
+        ""
+      ],
+      [
+        "PROJECTS",
+        "",
+        ""
+      ],
+      [
+        "Tasks",
+        "",
+        ""
+      ],
+      [
+        "Customizable task management",
+        "",
+        ""
+      ],
+      [
+        "Custom task types",
+        "",
+        ""
+      ],
+      [
+        "Tasks in multiple lists",
+        "",
+        ""
+      ],
+      [
+        "Private tasks",
+        "",
+        ""
+      ],
+      [
+        "Projects and portfolios",
+        "",
+        ""
+      ],
+      [
+        "Project organization",
+        "",
+        ""
+      ],
+      [
+        "Project processes",
+        "",
+        ""
+      ],
+      [
+        "Custom project views",
+        "",
+        ""
+      ],
+      [
+        "Templates",
+        "",
+        ""
+      ],
+      [
+        "Reporting",
+        "",
+        ""
+      ],
+      [
+        "Data roll-ups",
+        "",
+        ""
+      ],
+      [
+        "Dashboard reports",
+        "",
+        ""
+      ],
+      [
+        "Timesheets and time tracking",
+        "",
+        ""
+      ],
+      [
+        "KNOWLEDGE",
+        "",
+        ""
+      ],
+      [
+        "Docs",
+        "",
+        ""
+      ],
+      [
+        "Wikis",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/trello-vs-clickup",
+    "status": 200,
+    "title": "Trello vs. ClickUp™ - The #1 Trello Alternative is ClickUp™",
+    "headline": "Bored with Board View?",
+    "description": "ClickUp is the #1 Trello alternative that offers more features and customization. Get better collaboration tools, scalable organization, detailed reporting, and more.",
+    "sections": [
+      "Use multiple views (without paying for it)",
+      "Go from chat-to-task",
+      "Link your conversations",
+      "Help your team prioritize",
+      "Get everything Trello has and more.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nTrello\n\n\n15+ Views\n\t\n\t\n\n\nKanban Boards\n\t\n\t\n\n\n15+ Custom Fields Types\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nEmbedded Email\n\t\n\t\n\n\nEverything View\n\t\n\t\n\n\nAssign Comments\n\t\n\t\n\n\nNative Docs\n\t\n\t\n\n\nTime Tracking & Estimates\n\t\n\t\n\n\nMulti-feature Dashboards\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nEmbedded Spreadsheets\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nTask Tray\n\t\n\t\n\n\n24/7 Free Support\n\t\n\t\n\n\nSmart Notifications\n\t\n\t\n\n\nReal-time Chat\n\t\n\t\n\n\nHome\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Trello"
+      ],
+      [
+        "15+ Views",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards",
+        "",
+        ""
+      ],
+      [
+        "15+ Custom Fields Types",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Everything View",
+        "",
+        ""
+      ],
+      [
+        "Assign Comments",
+        "",
+        ""
+      ],
+      [
+        "Native Docs",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking & Estimates",
+        "",
+        ""
+      ],
+      [
+        "Multi-feature Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Task Tray",
+        "",
+        ""
+      ],
+      [
+        "24/7 Free Support",
+        "",
+        ""
+      ],
+      [
+        "Smart Notifications",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Home",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/airtable-vs-clickup",
+    "status": 200,
+    "title": "Airtable vs. ClickUp™ - The #1 Airtable Alternative is ClickUp™",
+    "headline": "The #1 no-code alternative to Airtable.",
+    "description": "ClickUp offers everything Airtable has and more! Learn why ClickUp is the #1 Airtable Alternative for building a no code project management database.",
+    "sections": [
+      "ClickUp has more features & customization, without the paywalls.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nAirtable\n\n\nGoals\n\t\n\t\n\n\nSpreadsheets\n\t\n\t\n\n\nRelational Databases\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nEmbedded Email\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nTask Checklists\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nCustomizable Board View\n\t\n\t\n\n\n24/7 Free Support\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nNative Docs & Notepad\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nCustom Roles\n\t\n\t\n\n\nAPI\n\t\n\t\n\n\nSmart Notifications\n\t\n\t\n\n\nEverything View\n\t\n\t\n\n\nTeam Chat\n\t\n\t\n\n\nWorkload View\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Airtable"
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Spreadsheets",
+        "",
+        ""
+      ],
+      [
+        "Relational Databases",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Task Checklists",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Customizable Board View",
+        "",
+        ""
+      ],
+      [
+        "24/7 Free Support",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Native Docs & Notepad",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Custom Roles",
+        "",
+        ""
+      ],
+      [
+        "API",
+        "",
+        ""
+      ],
+      [
+        "Smart Notifications",
+        "",
+        ""
+      ],
+      [
+        "Everything View",
+        "",
+        ""
+      ],
+      [
+        "Team Chat",
+        "",
+        ""
+      ],
+      [
+        "Workload View",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/todoist-vs-clickup",
+    "status": 200,
+    "title": "Todoist vs. ClickUp™ | The #1 Todoist Alternative is ClickUp™",
+    "headline": "Much more than just a to-do list.",
+    "description": "Get more than to-do list with ClickUp, the #1 Todoist alternative. Save time with hundreds of powerful tools that can be customized for any work need.",
+    "sections": [
+      "Get everything Todoist has and much more.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nTodoist\n\n\nCustom Fields\n\t\n\t\n\n\nTasks, Subtasks, & Checklists\n\t\n\t\n\n\n15+ Types of Views\n\t\n\t\n\n\nReal-time Chat\n\t\n\t\n\n\nNative Docs\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nEmbedded Email\n\t\n\t\n\n\nMultiple Assignees\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nTime Tracking & Estimates\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nNotepad\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nMulti-feature Dashboards\n\t\n\t\n\n\nEmbedded Spreadsheets\n\t\n\t\n\n\nAutomations\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nDependencies\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nClip: Screen Recording\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Todoist"
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Tasks, Subtasks, & Checklists",
+        "",
+        ""
+      ],
+      [
+        "15+ Types of Views",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Native Docs",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Multiple Assignees",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking & Estimates",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Notepad",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Multi-feature Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        ""
+      ],
+      [
+        "Automations",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Dependencies",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Clip: Screen Recording",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/smartsheet-vs-clickup",
+    "status": 200,
+    "title": "Smartsheet vs. ClickUp™ | The #1 Smartsheet Alternative is ClickUp™",
+    "headline": "What's the difference between Smartsheet and a spreadsheet?",
+    "description": "Organize your work and boost team productivity with ClickUp. Discover the #1 Smartsheet alternative with hundreds of customizable features and versatile views.",
+    "sections": [
+      "Let's save your team 1000 Clicks each week",
+      "Turn chats-to-tasks",
+      "Link your conversations to projects",
+      "Everything is easy to find",
+      "Keep track of your team",
+      "Get everything Smartsheet has and more.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nSmartsheet\n\n\nEmbedded Spreadsheets\n\t\n\t\n\n\nNo-code Relational Database\n\t\n\t\n\n\nList View\n\t\n\t\n\n\nBulk Action Toolbar\n\t\n\t\n\n\nNative Docs & Notepad\n\t\n\t\n\n\nAutomatic Global Time Tracking\n\t\n\t\n\n\nEmbedded Email\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nDashboards for Agile Teams\n\t\n\t\n\n\nAutomate your Apps\n\t\n\t\n\n\nGantt Charts\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nIn-App Video Recording\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nReal-time Chat\n\t\n\t\n\n\nUser Group Mentions\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nTask Checklists\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Smartsheet"
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        ""
+      ],
+      [
+        "No-code Relational Database",
+        "",
+        ""
+      ],
+      [
+        "List View",
+        "",
+        ""
+      ],
+      [
+        "Bulk Action Toolbar",
+        "",
+        ""
+      ],
+      [
+        "Native Docs & Notepad",
+        "",
+        ""
+      ],
+      [
+        "Automatic Global Time Tracking",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Dashboards for Agile Teams",
+        "",
+        ""
+      ],
+      [
+        "Automate your Apps",
+        "",
+        ""
+      ],
+      [
+        "Gantt Charts",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "User Group Mentions",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Task Checklists",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/google-workspace-vs-clickup",
+    "status": 200,
+    "title": "Google Project Management with ClickUp™ - Workspace Alternative",
+    "headline": "Manage all your work in one place.",
+    "description": "Organize and access your Google Docs, Calendars, Sheets, and more in ClickUp—or replace them with ClickUp's powerful work management and productivity tools.",
+    "sections": [
+      "Plan, organize, and collaborate better with ClickUp.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nGoogle Workspace\n\n\nDocs\n\t\n\t\n\n\nMultiple Editors\n\t\n\t\n\n\nCollaboration Detection\n\t\n\t\n\n\nNested Subpages\n\t\n\t\n\n\nCover Images\n\t\n\t\n\n\nTable of Contents\n\t\n\t\n\n\nDoc Tags\n\t\n\t\n\n\nPublic Sharing\n\t\n\t\n\n\nForms\n\t\n\t\n\n\nCustom Branding\n\t\n\t\n\n\nForm Field Customization\n\t\n\t\n\n\nSubmission Aggregation\n\t\n\t\n\n\nCreate Tasks from Form Submissions\n\t\n\t\n\n\nBrainstorming\n\t\n\t\n\n\nReal-time Collaboration\n\t\n\t\n\n\nShapes & Text Boxes\n\t\n\t\n\n\nDrawing Functionality\n\t\n\t\n\n\nTask Creation\n\t\n\t\n\n\nConnectors\n\t\n\t\n\n\nWeb Bookmarks\n\t\n\t\n\n\nCommunication\n\t\n\t\n\n\nCustomizable Chat Channels\n\t\n\t\n\n\nFile Attachments, Gifs, and Emojis\n\t\n\t\n\n\nTeam @mentions\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nMessage Reminders\n\t\n\t\n\n\nNotes\n\t\n\t\n\n\nSuper Rich Text Editing\n\t\n\t\n\n\nDrag-and-drop Organization\n\t\n\t\n\n\nChecklists\n\t\n\t\n\n\nEmbed Files & Emojis\n\t\n\t\n\n\n/Slash Command\n\t\n\t\n\n\nConvert Notes to Tasks\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Google Workspace"
+      ],
+      [
+        "Docs",
+        "",
+        ""
+      ],
+      [
+        "Multiple Editors",
+        "",
+        ""
+      ],
+      [
+        "Collaboration Detection",
+        "",
+        ""
+      ],
+      [
+        "Nested Subpages",
+        "",
+        ""
+      ],
+      [
+        "Cover Images",
+        "",
+        ""
+      ],
+      [
+        "Table of Contents",
+        "",
+        ""
+      ],
+      [
+        "Doc Tags",
+        "",
+        ""
+      ],
+      [
+        "Public Sharing",
+        "",
+        ""
+      ],
+      [
+        "Forms",
+        "",
+        ""
+      ],
+      [
+        "Custom Branding",
+        "",
+        ""
+      ],
+      [
+        "Form Field Customization",
+        "",
+        ""
+      ],
+      [
+        "Submission Aggregation",
+        "",
+        ""
+      ],
+      [
+        "Create Tasks from Form Submissions",
+        "",
+        ""
+      ],
+      [
+        "Brainstorming",
+        "",
+        ""
+      ],
+      [
+        "Real-time Collaboration",
+        "",
+        ""
+      ],
+      [
+        "Shapes & Text Boxes",
+        "",
+        ""
+      ],
+      [
+        "Drawing Functionality",
+        "",
+        ""
+      ],
+      [
+        "Task Creation",
+        "",
+        ""
+      ],
+      [
+        "Connectors",
+        "",
+        ""
+      ],
+      [
+        "Web Bookmarks",
+        "",
+        ""
+      ],
+      [
+        "Communication",
+        "",
+        ""
+      ],
+      [
+        "Customizable Chat Channels",
+        "",
+        ""
+      ],
+      [
+        "File Attachments, Gifs, and Emojis",
+        "",
+        ""
+      ],
+      [
+        "Team @mentions",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Message Reminders",
+        "",
+        ""
+      ],
+      [
+        "Notes",
+        "",
+        ""
+      ],
+      [
+        "Super Rich Text Editing",
+        "",
+        ""
+      ],
+      [
+        "Drag-and-drop Organization",
+        "",
+        ""
+      ],
+      [
+        "Checklists",
+        "",
+        ""
+      ],
+      [
+        "Embed Files & Emojis",
+        "",
+        ""
+      ],
+      [
+        "/Slash Command",
+        "",
+        ""
+      ],
+      [
+        "Convert Notes to Tasks",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/basecamp-vs-clickup",
+    "status": 200,
+    "title": "The #1 Basecamp Alternative is ClickUp™ | Basecamp vs. ClickUp™",
+    "headline": "The flexible, feature-rich alternative to Basecamp.",
+    "description": "Work smarter with ClickUp, the #1 Basecamp alternative. Plan, organize, and collaborate on all your work in one place with hundreds of customizable task management tools.",
+    "sections": [
+      "Get everything Basecamp has and more.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nBasecamp\n\n\nCustom Fields\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nMulti-feature Dashboards\n\t\n\t\n\n\nEmbedded Email\n\t\n\t\n\n\nTime Tracking & Estimates\n\t\n\t\n\n\nReal-time Chat\n\t\n\t\n\n\nNotepad & Collaborative Native Docs\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nKanban Boards with Custom Grouping\n\t\n\t\n\n\nCustom Hierarchy\n\t\n\t\n\n\nGantt Charts\n\t\n\t\n\n\nAssigned comments\n\t\n\t\n\n\nTags\n\t\n\t\n\n\nTasks, Subtasks, & Checklists\n\t\n\t\n\n\nEmbedded Spreadsheets\n\t\n\t\n\n\nPriorities\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nIn-App Video Recording\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Basecamp"
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Multi-feature Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking & Estimates",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Notepad & Collaborative Native Docs",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        ""
+      ],
+      [
+        "Custom Hierarchy",
+        "",
+        ""
+      ],
+      [
+        "Gantt Charts",
+        "",
+        ""
+      ],
+      [
+        "Assigned comments",
+        "",
+        ""
+      ],
+      [
+        "Tags",
+        "",
+        ""
+      ],
+      [
+        "Tasks, Subtasks, & Checklists",
+        "",
+        ""
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        ""
+      ],
+      [
+        "Priorities",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/wrike-vs-clickup",
+    "status": 200,
+    "title": "Wrike vs. ClickUp™ | The #1 Wrike Alternative is ClickUp™",
+    "headline": "Work smarter with the #1 Wrike alternative.",
+    "description": "Organize your work and boost team productivity with ClickUp. Get the #1 Wrike alternative with hundreds of customizable features and versatile views.",
+    "sections": [
+      "Get everything Wrike has and more.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nWrike\n\n\nEmbedded Email\n\t\n\t\n\n\nCustom Fields\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nTask Tray\n\t\n\t\n\n\nAssigned Comments\n\t\n\t\n\n\nIn-App Video Recording\n\t\n\t\n\n\nTeams & Multiple Assignees\n\t\n\t\n\n\nNative Docs\n\t\n\t\n\n\nNo-code Relational Database\n\t\n\t\n\n\nKanban Boards with Custom Grouping\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nSmart Notifications\n\t\n\t\n\n\nNative Time Estimates\n\t\n\t\n\n\nNative Notepad\n\t\n\t\n\n\nEverything View\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Wrike"
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Task Tray",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording",
+        "",
+        ""
+      ],
+      [
+        "Teams & Multiple Assignees",
+        "",
+        ""
+      ],
+      [
+        "Native Docs",
+        "",
+        ""
+      ],
+      [
+        "No-code Relational Database",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Smart Notifications",
+        "",
+        ""
+      ],
+      [
+        "Native Time Estimates",
+        "",
+        ""
+      ],
+      [
+        "Native Notepad",
+        "",
+        ""
+      ],
+      [
+        "Everything View",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/motion-vs-clickup",
+    "status": 200,
+    "title": "Motion vs. ClickUp™ — The #1 Motion Alternative is ClickUp",
+    "headline": "Motion schedules tasks. ClickUp gets work done.",
+    "description": "See why ClickUp is the #1 alternative to Motion. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Motion",
+      "Frequently Asked Questions",
+      "Why teams choose ClickUp over Motion"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nMotion\n\n\nCALENDAR & SCHEDULING\n\t\t\n\nAI-powered calendar scheduling\n\t\n\t\n\n\nMeeting integrations\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistance and task summarization\n\t\n\t\n\n\nPre-built AI employees for specific roles\n\t\n\t\n\n\nCustom AI employee builder\n\t\n\t\n\n\nWorkflow automations\n\t\n\t\n\n\nConnected Search across apps\n\t\n\t\n\n\nTASKS & PROJECT MANAGEMENT\n\t\t\n\nMultiple view types\n\t\n\t\nLimited view options focused on calendar and task lists\n\n\nTask dependencies and relationships\n\t\n\t\n\n\nCustom Fields\n\t\n\t\nLimited custom field options\n\n\nNative time tracking with reporting\n\t\n\t\nTime tracking through AI task scheduling only\n\n\nGoal tracking with task linking\n\t\n\t\n\n\nDOCS & KNOWLEDGE MANAGEMENT\n\t\t\n\nCollaborative Docs\n\t\n\t\n\n\nWiki and knowledge base\n\t\n\t\n\n\nCHAT & COMMUNICATION\n\t\t\n\nReal-time Chat\n\t\n\t\n\n\nWhiteboards for visual collaboration\n\t\n\t\n\n\nScreen recording\n\t\n\t\n\n\nREPORTING & VISIBILITY\n\t\t\n\nCustom Dashboards\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\nNative integrations\n\t\n\t\n\n\nPRICING & PLANS\n\t\t\n\nFree Forever plan\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Motion"
+      ],
+      [
+        "CALENDAR & SCHEDULING",
+        "",
+        ""
+      ],
+      [
+        "AI-powered calendar scheduling",
+        "",
+        ""
+      ],
+      [
+        "Meeting integrations",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance and task summarization",
+        "",
+        ""
+      ],
+      [
+        "Pre-built AI employees for specific roles",
+        "",
+        ""
+      ],
+      [
+        "Custom AI employee builder",
+        "",
+        ""
+      ],
+      [
+        "Workflow automations",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across apps",
+        "",
+        ""
+      ],
+      [
+        "TASKS & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Multiple view types",
+        "",
+        "Limited view options focused on calendar and task lists"
+      ],
+      [
+        "Task dependencies and relationships",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        "Limited custom field options"
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        "Time tracking through AI task scheduling only"
+      ],
+      [
+        "Goal tracking with task linking",
+        "",
+        ""
+      ],
+      [
+        "DOCS & KNOWLEDGE MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs",
+        "",
+        ""
+      ],
+      [
+        "Wiki and knowledge base",
+        "",
+        ""
+      ],
+      [
+        "CHAT & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards for visual collaboration",
+        "",
+        ""
+      ],
+      [
+        "Screen recording",
+        "",
+        ""
+      ],
+      [
+        "REPORTING & VISIBILITY",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "Native integrations",
+        "",
+        ""
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/sunsama-vs-clickup",
+    "status": 200,
+    "title": "Sunsama vs. ClickUp™ — The #1 Sunsama Alternative is ClickUp",
+    "headline": "Sunsama plans your day. ClickUp gets work done.",
+    "description": "See why ClickUp is the #1 alternative to Sunsama. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Sunsama",
+      "Frequently Asked Questions",
+      "What can you do with ClickUp that you can't with Sunsama?"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nSunsama\n\n\nPLANNING & TASK MANAGEMENT\n\t\t\n\nDaily planning workflows\n\t\n\t\n\n\nTask timeboxing on calendar\n\t\n\t\n\n\nRecurring tasks\n\t\n\t\n\n\nTask dependencies\n\t\n\t\n\n\nMultiple assignees per task\n\t\n\t\n\n\nSubtasks and checklists\n\t\n\t\n\n\nVIEWS & VISUALIZATION\n\t\t\n\nTimeline (Gantt) view\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nBoard (Kanban) view\n\t\n\t\n\n\nTable view with custom fields\n\t\n\t\n\n\nMind Map view\n\t\n\t\n\n\nTIME TRACKING & REPORTING\n\t\t\n\nNative time tracking\n\t\n\t\n\n\nTime tracking reports\n\t\n\t\n\n\nTimesheet approvals\n\t\n\t\n\n\nCOLLABORATION & COMMUNICATION\n\t\t\n\nReal-time Chat\n\t\n\t\n\n\nCollaborative Docs\n\t\n\t\n\n\nWhiteboards\n\t\n\t\n\n\nVideo meetings (SyncUps)\n\t\n\t\n\n\nScreen recording (Clip)\n\t\n\t\n\n\nProofing (annotate images, videos, PDFs)\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistance\n\t\n\t\n\n\nConnected Search (AI-powered search across apps)\n\t\n\t\n\n\nWorkflow automations\n\t\n\t\n\n\nAI Notetaker for meetings\n\t\n\t\n\n\nGOALS & REPORTING\n\t\t\n\nGoal tracking with task linking\n\t\n\t\n\n\nCustom Dashboards\n\t\n\t\n\n\nAdvanced reporting\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\nAsana integration\n\t\n\t\n\n\nTrello integration\n\t\n\t\n\n\nJira integration\n\t\n\t\n\n\nSlack integration\n\t\n\t\n\n\nZoom integration\n\t\n\t\n\n\nGitHub integration\n\t\n\t\n\n\nPRICING & PLANS\n\t\t\n\nFree Forever plan\n\t\n\t\n\n\nOffline Mode\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Sunsama"
+      ],
+      [
+        "PLANNING & TASK MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Daily planning workflows",
+        "",
+        ""
+      ],
+      [
+        "Task timeboxing on calendar",
+        "",
+        ""
+      ],
+      [
+        "Recurring tasks",
+        "",
+        ""
+      ],
+      [
+        "Task dependencies",
+        "",
+        ""
+      ],
+      [
+        "Multiple assignees per task",
+        "",
+        ""
+      ],
+      [
+        "Subtasks and checklists",
+        "",
+        ""
+      ],
+      [
+        "VIEWS & VISUALIZATION",
+        "",
+        ""
+      ],
+      [
+        "Timeline (Gantt) view",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Board (Kanban) view",
+        "",
+        ""
+      ],
+      [
+        "Table view with custom fields",
+        "",
+        ""
+      ],
+      [
+        "Mind Map view",
+        "",
+        ""
+      ],
+      [
+        "TIME TRACKING & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking",
+        "",
+        ""
+      ],
+      [
+        "Time tracking reports",
+        "",
+        ""
+      ],
+      [
+        "Timesheet approvals",
+        "",
+        ""
+      ],
+      [
+        "COLLABORATION & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards",
+        "",
+        ""
+      ],
+      [
+        "Video meetings (SyncUps)",
+        "",
+        ""
+      ],
+      [
+        "Screen recording (Clip)",
+        "",
+        ""
+      ],
+      [
+        "Proofing (annotate images, videos, PDFs)",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance",
+        "",
+        ""
+      ],
+      [
+        "Connected Search (AI-powered search across apps)",
+        "",
+        ""
+      ],
+      [
+        "Workflow automations",
+        "",
+        ""
+      ],
+      [
+        "AI Notetaker for meetings",
+        "",
+        ""
+      ],
+      [
+        "GOALS & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Goal tracking with task linking",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Advanced reporting",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "Asana integration",
+        "",
+        ""
+      ],
+      [
+        "Trello integration",
+        "",
+        ""
+      ],
+      [
+        "Jira integration",
+        "",
+        ""
+      ],
+      [
+        "Slack integration",
+        "",
+        ""
+      ],
+      [
+        "Zoom integration",
+        "",
+        ""
+      ],
+      [
+        "GitHub integration",
+        "",
+        ""
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan",
+        "",
+        ""
+      ],
+      [
+        "Offline Mode",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/akiflow-vs-clickup",
+    "status": 200,
+    "title": "Akiflow vs. ClickUp™ — The #1 Akiflow Alternative is ClickUp",
+    "headline": "Akiflow schedules tasks. ClickUp gets work done.",
+    "description": "See why ClickUp is the #1 alternative to Akiflow. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Akiflow",
+      "Frequently Asked Questions",
+      "What can ClickUp do that Akiflow can't?"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nAkiflow\n\n\nTASK & PROJECT MANAGEMENT\n\t\t\n\nCustom task statuses\n\t\n\t\n\n\nTask dependencies\n\t\n\t\n\n\nRecurring tasks\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nBulk task actions\n\t\n\t\n\n\nVIEWS & VISUALIZATION\n\t\t\n\nTimeline (Gantt) view\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nMind Map view\n\t\n\t\n\n\nTable view\n\t\n\t\n\n\nCOLLABORATION & COMMUNICATION\n\t\t\n\nReal-time Chat\n\t\n\t\n\n\nCollaborative Docs\n\t\n\t\n\n\nWhiteboards\n\t\n\t\n\n\nProofing for images, videos, and PDFs\n\t\n\t\n\n\nTIME MANAGEMENT & TRACKING\n\t\t\n\nNative time tracking with reporting\n\t\n\t\n\n\nTimesheet approvals\n\t\n\t\n\n\nTime blocking\n\t\n\t\n\n\nGOALS & REPORTING\n\t\t\n\nGoals with task linking\n\t\n\t\n\n\nCustom Dashboards\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistant\n\t\n\t\n\n\n100+ automation triggers and actions\n\t\n\t\n\n\nConnected Search across apps\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\n1,000+ native integrations\n\t\n\t\n\n\nZoom integration\n\t\n\t\n\n\nPRICING & PLANS\n\t\t\n\nFree Forever plan\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Akiflow"
+      ],
+      [
+        "TASK & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Custom task statuses",
+        "",
+        ""
+      ],
+      [
+        "Task dependencies",
+        "",
+        ""
+      ],
+      [
+        "Recurring tasks",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Bulk task actions",
+        "",
+        ""
+      ],
+      [
+        "VIEWS & VISUALIZATION",
+        "",
+        ""
+      ],
+      [
+        "Timeline (Gantt) view",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Mind Map view",
+        "",
+        ""
+      ],
+      [
+        "Table view",
+        "",
+        ""
+      ],
+      [
+        "COLLABORATION & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards",
+        "",
+        ""
+      ],
+      [
+        "Proofing for images, videos, and PDFs",
+        "",
+        ""
+      ],
+      [
+        "TIME MANAGEMENT & TRACKING",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        ""
+      ],
+      [
+        "Timesheet approvals",
+        "",
+        ""
+      ],
+      [
+        "Time blocking",
+        "",
+        ""
+      ],
+      [
+        "GOALS & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Goals with task linking",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistant",
+        "",
+        ""
+      ],
+      [
+        "100+ automation triggers and actions",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across apps",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "1,000+ native integrations",
+        "",
+        ""
+      ],
+      [
+        "Zoom integration",
+        "",
+        ""
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/coda-alternative",
+    "status": 200,
+    "title": "Coda vs. ClickUp™—The #1 Coda alternative is ClickUp™",
+    "headline": "See why teams choose ClickUp over Coda",
+    "description": "ClickUp gives you powerful productivity tools that streamline work and scale with your team—all at a better price than Coda.",
+    "sections": [
+      "Get more, pay less",
+      "Built for teams of any size",
+      "Connect your favorite tools with ClickUp",
+      "Why teams love ClickUp",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nCoda\n\n\nClip Screen Capture\n\t\n\t\n\n\nMultiple Editors\n\t\n\t\n\n\nCustomizable Dashboards\n\t\n\t\n\n\nCollaboration Detection\n\t\n\t\n\n\nEverything View\n\t\n\t\n\n\nNested Subpages\n\t\n\t\n\n\nWhiteboards\n\t\n\t\n\n\nCover Images\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nTable of Contents\n\t\n\t\n\n\nIn-App Email\n\t\n\t\n\n\n/Slash Commands\n\t\n\t\n\n\nDocs & Wikis\n\t\n\t\n\n\nDocs Tags\n\t\n\t\n\n\nForms & Surveys\n\t\n\t\n\n\nConditional Automations\n\t\n\t\n\n\nWork Automation Tools\n\t\n\t\n\n\nDynamic Recurring Tasks\n\t\n\t\n\n\nCollaboration Tools\n\t\n\t\n\n\nRecurring Reminders\n\t\n\t\n\n\nTask Management\n\t\n\t\n\n\nFormulas\n\t\n\t\n\n\nGoals & OKRs\n\t\n\t\n\n\nAssign Comments\n\t\n\t\n\n\nAgile Tools\n\t\n\t\n\n\nComment Threads\n\t\n\t\n\n\nWorkload Management Tools\n\t\n\t\n\n\nChat View\n\t\n\t\n\n\nCustom Task Statuses\n\t\n\t\n\n\nCustom Fields\n\t\n\t\n\n\nTask Dependencies\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nWorkload View\n\t\n\t\n\n\nWorkload Profiles\n\t\n\t\n\n\nGranular Sprint Points\n\t\n\t\n\n\nMilestones\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Coda"
+      ],
+      [
+        "Clip Screen Capture",
+        "",
+        ""
+      ],
+      [
+        "Multiple Editors",
+        "",
+        ""
+      ],
+      [
+        "Customizable Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Collaboration Detection",
+        "",
+        ""
+      ],
+      [
+        "Everything View",
+        "",
+        ""
+      ],
+      [
+        "Nested Subpages",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards",
+        "",
+        ""
+      ],
+      [
+        "Cover Images",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Table of Contents",
+        "",
+        ""
+      ],
+      [
+        "In-App Email",
+        "",
+        ""
+      ],
+      [
+        "/Slash Commands",
+        "",
+        ""
+      ],
+      [
+        "Docs & Wikis",
+        "",
+        ""
+      ],
+      [
+        "Docs Tags",
+        "",
+        ""
+      ],
+      [
+        "Forms & Surveys",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Work Automation Tools",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        ""
+      ],
+      [
+        "Collaboration Tools",
+        "",
+        ""
+      ],
+      [
+        "Recurring Reminders",
+        "",
+        ""
+      ],
+      [
+        "Task Management",
+        "",
+        ""
+      ],
+      [
+        "Formulas",
+        "",
+        ""
+      ],
+      [
+        "Goals & OKRs",
+        "",
+        ""
+      ],
+      [
+        "Assign Comments",
+        "",
+        ""
+      ],
+      [
+        "Agile Tools",
+        "",
+        ""
+      ],
+      [
+        "Comment Threads",
+        "",
+        ""
+      ],
+      [
+        "Workload Management Tools",
+        "",
+        ""
+      ],
+      [
+        "Chat View",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Task Dependencies",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Workload View",
+        "",
+        ""
+      ],
+      [
+        "Workload Profiles",
+        "",
+        ""
+      ],
+      [
+        "Granular Sprint Points",
+        "",
+        ""
+      ],
+      [
+        "Milestones",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/lark-vs-clickup",
+    "status": 200,
+    "title": "Lark vs. ClickUp™ — The #1 Lark Alternative is ClickUp",
+    "headline": "Lark connects tools. ClickUp replaces them.",
+    "description": "See why ClickUp is the #1 alternative to Lark. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Lark",
+      "Frequently Asked Questions",
+      "Why teams choose ClickUp over Lark"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nLark\n\n\nTASKS & PROJECT MANAGEMENT\n\t\t\n\nCustom task statuses\n\t\n\t\n\n\nTimeline (Gantt) view\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nTask dependencies\n\t\n\t\n\n\nRecurring tasks\n\t\n\t\n\n\nTIME TRACKING & REPORTING\n\t\t\n\nNative time tracking\n\t\n\t\n\n\nTime tracking reports\n\t\n\t\n\n\nTimesheet approvals\n\t\n\t\n\n\nDOCS & KNOWLEDGE MANAGEMENT\n\t\t\n\nCollaborative Docs\n\t\n\t\n\n\nDocs connected to tasks\n\t\n\t\n\n\nWiki knowledge base\n\t\n\t\n\n\nAI CAPABILITIES\n\t\t\n\nAI writing assistant\n\t\n\t\n\n\nAI meeting transcription\n\t\n\t\n\n\nConnected Search across apps\n\t\n\t\n\n\nAI Agents (Autopilot)\n\t\n\t\n\n\nCHAT & COMMUNICATION\n\t\t\n\nReal-time Chat\n\t\n\t\n\n\nVideo conferencing\n\t\n\t\n\n\nScreen recording\n\t\n\t\n\n\nAUTOMATIONS\n\t\t\n\nWorkflow automations\n\t\n\t\n\n\nCross-app integrations\n\t\n\t\n\n\nGOALS & OKRS\n\t\t\n\nGoal tracking with task linking\n\t\n\t\n\n\nPRICING & PLANS\n\t\t\n\nFree plan with unlimited users\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Lark"
+      ],
+      [
+        "TASKS & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Custom task statuses",
+        "",
+        ""
+      ],
+      [
+        "Timeline (Gantt) view",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Task dependencies",
+        "",
+        ""
+      ],
+      [
+        "Recurring tasks",
+        "",
+        ""
+      ],
+      [
+        "TIME TRACKING & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking",
+        "",
+        ""
+      ],
+      [
+        "Time tracking reports",
+        "",
+        ""
+      ],
+      [
+        "Timesheet approvals",
+        "",
+        ""
+      ],
+      [
+        "DOCS & KNOWLEDGE MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs",
+        "",
+        ""
+      ],
+      [
+        "Docs connected to tasks",
+        "",
+        ""
+      ],
+      [
+        "Wiki knowledge base",
+        "",
+        ""
+      ],
+      [
+        "AI CAPABILITIES",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistant",
+        "",
+        ""
+      ],
+      [
+        "AI meeting transcription",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across apps",
+        "",
+        ""
+      ],
+      [
+        "AI Agents (Autopilot)",
+        "",
+        ""
+      ],
+      [
+        "CHAT & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat",
+        "",
+        ""
+      ],
+      [
+        "Video conferencing",
+        "",
+        ""
+      ],
+      [
+        "Screen recording",
+        "",
+        ""
+      ],
+      [
+        "AUTOMATIONS",
+        "",
+        ""
+      ],
+      [
+        "Workflow automations",
+        "",
+        ""
+      ],
+      [
+        "Cross-app integrations",
+        "",
+        ""
+      ],
+      [
+        "GOALS & OKRS",
+        "",
+        ""
+      ],
+      [
+        "Goal tracking with task linking",
+        "",
+        ""
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free plan with unlimited users",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/glean-vs-clickup",
+    "status": 200,
+    "title": "Glean vs. ClickUp™ — The #1 Glean Alternative is ClickUp",
+    "headline": "Glean searches. ClickUp gets work done.",
+    "description": "See why ClickUp is the #1 alternative to Glean. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Glean",
+      "Frequently Asked Questions",
+      "Why teams choose ClickUp over Glean"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nGlean\n\n\nSEARCH & DISCOVERY\n\t\t\n\nAI-powered search across connected apps\n\t\n\t\n\n\nPermissions-enforced search results\n\t\n\t\n\n\nSearch within native work surfaces\n\t\n\t\nIndexes external apps only; no native work surfaces\n\n\nTASKS & PROJECT MANAGEMENT\n\t\t\n\nNative task management with dependencies\n\t\n\t\nSearch-only platform; requires separate PM tools\n\n\n15+ view types (List, Board, Gantt, Workload, Mind Map)\n\t\n\t\n\n\nNative time tracking with reporting\n\t\n\t\n\n\nCustom Fields (Formula, Location, Phone, Email, Rating, Progress)\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistance and task summarization\n\t\n\t\nAI assistant for answering questions from indexed data\n\n\nWorkflow automation (100+ triggers and actions)\n\t\n\t\nAI agents for workflow automation (enterprise feature)\n\n\nSuper Agents\n\t\n\t\nAvailable as enterprise capability\n\n\nDOCS & KNOWLEDGE MANAGEMENT\n\t\t\n\nCollaborative Docs with real-time editing\n\t\n\t\nIndexes external Docs; no native document creation\n\n\nLink Docs directly to tasks and projects\n\t\n\t\n\n\nWhiteboards for visual collaboration\n\t\n\t\n\n\nCHAT & COMMUNICATION\n\t\t\n\nReal-time Chat with task assignments\n\t\n\t\nIndexes Slack and Teams; no native chat\n\n\nSyncUps (video meetings with 10-hour limit)\n\t\n\t\n\n\nClip (screen recording)\n\t\n\t\n\n\nREPORTING & VISIBILITY\n\t\t\n\nCustom Dashboards with 50+ card types\n\t\n\t\nUsage analytics for search adoption only\n\n\nGoals with automatic progress tracking\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\nNative integrations (Zoom, Slack, GitHub, Google Calendar)\n\t\n\t\n100+ app connectors for indexing data\n\n\nZapier integration for custom workflows\n\t\n\t\nAPIs and SDKs for custom integrations\n\n\nPRICING & PLANS\n\t\t\n\nFree Forever plan\n\t\n\t\nEnterprise pricing only; mandatory login required\n\n\nOffline Mode\n\t\n\t\nRequires internet for search and syncing",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Glean"
+      ],
+      [
+        "SEARCH & DISCOVERY",
+        "",
+        ""
+      ],
+      [
+        "AI-powered search across connected apps",
+        "",
+        ""
+      ],
+      [
+        "Permissions-enforced search results",
+        "",
+        ""
+      ],
+      [
+        "Search within native work surfaces",
+        "",
+        "Indexes external apps only; no native work surfaces"
+      ],
+      [
+        "TASKS & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Native task management with dependencies",
+        "",
+        "Search-only platform; requires separate PM tools"
+      ],
+      [
+        "15+ view types (List, Board, Gantt, Workload, Mind Map)",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields (Formula, Location, Phone, Email, Rating, Progress)",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance and task summarization",
+        "",
+        "AI assistant for answering questions from indexed data"
+      ],
+      [
+        "Workflow automation (100+ triggers and actions)",
+        "",
+        "AI agents for workflow automation (enterprise feature)"
+      ],
+      [
+        "Super Agents",
+        "",
+        "Available as enterprise capability"
+      ],
+      [
+        "DOCS & KNOWLEDGE MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs with real-time editing",
+        "",
+        "Indexes external Docs; no native document creation"
+      ],
+      [
+        "Link Docs directly to tasks and projects",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards for visual collaboration",
+        "",
+        ""
+      ],
+      [
+        "CHAT & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat with task assignments",
+        "",
+        "Indexes Slack and Teams; no native chat"
+      ],
+      [
+        "SyncUps (video meetings with 10-hour limit)",
+        "",
+        ""
+      ],
+      [
+        "Clip (screen recording)",
+        "",
+        ""
+      ],
+      [
+        "REPORTING & VISIBILITY",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards with 50+ card types",
+        "",
+        "Usage analytics for search adoption only"
+      ],
+      [
+        "Goals with automatic progress tracking",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "Native integrations (Zoom, Slack, GitHub, Google Calendar)",
+        "",
+        "100+ app connectors for indexing data"
+      ],
+      [
+        "Zapier integration for custom workflows",
+        "",
+        "APIs and SDKs for custom integrations"
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan",
+        "",
+        "Enterprise pricing only; mandatory login required"
+      ],
+      [
+        "Offline Mode",
+        "",
+        "Requires internet for search and syncing"
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/microsoft-project-vs-clickup",
+    "status": 200,
+    "title": "#1 Microsoft Project Alternative | ClickUp™ vs Microsoft Project",
+    "headline": "The #1 alternative to Microsoft Project.",
+    "description": "ClickUp offers everything Microsoft Project has and more. Its user-friendly, scalable, and affordable software makes it the #1 MS Project Alternative.",
+    "sections": [
+      "Every useful feature, without the software bloat.",
+      "Connect your favorite tools with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nMicrosoft Project\n\n\nEmbedded Email\n\t\n\t\n\n\nScalable Hierarchy\n\t\n\t\n\n\nVideo Recording\n\t\n\t\n\n\nSprints\n\t\n\t\n\n\nThreaded & Assigned Comments\n\t\n\t\n\n\nDashboards\n\t\n\t\n\n\nChat\n\t\n\t\n\n\nTemplates\n\t\n\t\n\n\nDocs\n\t\n\t\n\n\nAutomations\n\t\n\t\n\n\nGuests\n\t\n\t\n\n\nCustom Fields\n\t\n\t\n\n\nCustom Views\n\t\n\t\n\n\nTime Tracking\n\t\n\t\n\n\nProfiles\n\t\n\t\n\n\nMind Maps\n\t\n\t\n\n\nGoals\n\t\n\t\n\n\nNotepad\n\t\n\t\n\n\nProofing\n\t\n\t\n\n\nChecklists\n\t\n\t\n\n\n24/7 Free Support\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Microsoft Project"
+      ],
+      [
+        "Embedded Email",
+        "",
+        ""
+      ],
+      [
+        "Scalable Hierarchy",
+        "",
+        ""
+      ],
+      [
+        "Video Recording",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        ""
+      ],
+      [
+        "Threaded & Assigned Comments",
+        "",
+        ""
+      ],
+      [
+        "Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Chat",
+        "",
+        ""
+      ],
+      [
+        "Templates",
+        "",
+        ""
+      ],
+      [
+        "Docs",
+        "",
+        ""
+      ],
+      [
+        "Automations",
+        "",
+        ""
+      ],
+      [
+        "Guests",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Custom Views",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking",
+        "",
+        ""
+      ],
+      [
+        "Profiles",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Notepad",
+        "",
+        ""
+      ],
+      [
+        "Proofing",
+        "",
+        ""
+      ],
+      [
+        "Checklists",
+        "",
+        ""
+      ],
+      [
+        "24/7 Free Support",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/teamwork-vs-clickup",
+    "status": 200,
+    "title": "Teamwork vs. ClickUp™ - The #1 Teamwork Alternative is ClickUp™",
+    "headline": "See why ClickUp is the best solution for teamwork.",
+    "description": "See why ClickUp is the #1 Teamwork alternative. Collaborate on any kind of work with ClickUp's flexible organization and time-saving work tools.",
+    "sections": [
+      "JOIN 2 MILLION HIGHLY PRODUCTIVE TEAMS",
+      "More tools to help your team work smarter.",
+      "More tools to help your team work smarter.",
+      "Streamline any type of work with ClickUp.",
+      "Connect your favorite apps with ClickUp.",
+      "Get more and pay less with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "Compare the features of a paid Teamwork plan against a paid ClickUp plan.\nCOMPARE\nMore tools to help your team work smarter.\nGet the tools you need to manage your work, align your team, and reach goals big and small—all in one place.\n\t\nTeamwork\nPAID\n\t\nClickUp\nPAID\n\nClip Screen Capture\t\n\t\n\nDashboards \t\n\t\n\nGoals\t\n\t\n\nKanban Boards with Custom Grouping \t\n\t\n\nCustom Task Statuses\t\n\t\n\nCustom Fields\t\n\t\n\nDocs with Nested Pages \t\n\t\n\nTime Tracking\t\n\t\n\nUnlimited Members\t\n\t\n\nEmail in ClickUp \t\n\t\n\nCoaching & 24/7 Support\t\n\t\n\nConditional Automations \t\n\t\n\nWorkload Profiles \t\n\t\n\nTasks in Multiple Lists\t\n\t\n\n2-way Google Calendar Sync\t\n\t\n\nTask Tray \t\n\t\n\nIn-App Video Recording\t\n\t\n\nEmbed View\t\n\t\n\nMind Maps\t\n\t\n\nProofing\t\n\t\n\n/Slash Commands\t\n\t",
+    "rows": [
+      [
+        "COMPARE More tools to help your team work smarter. Get the tools you need to manage your work, align your team, and reach goals big and small—all in one place.",
+        "Teamwork PAID",
+        "ClickUp PAID"
+      ],
+      [
+        "Clip Screen Capture",
+        "",
+        ""
+      ],
+      [
+        "Dashboards",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Docs with Nested Pages",
+        "",
+        ""
+      ],
+      [
+        "Time Tracking",
+        "",
+        ""
+      ],
+      [
+        "Unlimited Members",
+        "",
+        ""
+      ],
+      [
+        "Email in ClickUp",
+        "",
+        ""
+      ],
+      [
+        "Coaching & 24/7 Support",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        ""
+      ],
+      [
+        "Workload Profiles",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "2-way Google Calendar Sync",
+        "",
+        ""
+      ],
+      [
+        "Task Tray",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording",
+        "",
+        ""
+      ],
+      [
+        "Embed View",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        ""
+      ],
+      [
+        "Proofing",
+        "",
+        ""
+      ],
+      [
+        "/Slash Commands",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/asana-vs-trello",
+    "status": 200,
+    "title": "Asana vs. Trello vs. ClickUp™",
+    "headline": "Work smarter with the best Asana & Trello alternative.",
+    "description": "ClickUp is the #1 Asana and Trello alternative with more features and customization. Get better views and a flexible structure that scales with your team.",
+    "sections": [
+      "JOIN 2 MILLION HIGHLY PRODUCTIVE TEAMS",
+      "Get more features than Asana & Trello.",
+      "Get more features than Asana & Trello.",
+      "Switching to ClickUp is easy.",
+      "Save more time with the right tools.",
+      "Connect your favorite tools to ClickUp.",
+      "Pay less. Do more."
+    ],
+    "table": "Compare the features of a paid Asana and Trello plan against the free ClickUp Plan.\nCOMPARE\nGet more features than Asana & Trello.\nPlan and collaborate on any project with ClickUp's powerful task management. Create the perfect workflow, automate routine tasks, and keep your team aligned, all in one place.\n\t\nAsana\nPAID\n\t\nTrello\nPAID\n\t\nClickUp\nFREE\n\nClip Screen Capture\t\n\t\n\t\n\nCustom Task Statuses\t\n\t\n\t\n\nScalable Hierarchy \t\n\t\n\t\n\nGoals\t\n\t\n\t\n\nDashboards with 50+ Widgets \t\n\t\n\t\n\nDocs & Notepad \t\n\t\n\t\n\nMultiple Assignees \t\n\t\n\t\n\nAssigned Comments\t\n\t\n\t\n\nConversations/Real-time Chat\t\n\t\n\t\n\nNative Time Tracking & Estimates\t\n\t\n\t\n\nConditional Automations\t\n\t\n\t\n\nEmbedded Email \t\n\t\n\t\n\nSprints \t\n\t\n\t\n\nKanban Boards with Custom Grouping \t\n\t\n\t\n\nEmbedded Spreadsheets \t\n\t\n\t\n\nEverything View\t\n\t\n\t\n\nMind Maps\t\n\t\n\t\n\nFormula Calculations\t\n\t\n\t\n\nSmart Notifications \t\n\t\n\t\n\n/Slash Commands\t\n\t\n\t\n\n24/7 Free Support \t\n\t\n\t",
+    "rows": [
+      [
+        "COMPARE Get more features than Asana & Trello. Plan and collaborate on any project with ClickUp's powerful task management. Create the perfect workflow, automate routine tasks, and keep your team aligned, all in one place.",
+        "Asana PAID",
+        "Trello PAID",
+        "ClickUp FREE"
+      ],
+      [
+        "Clip Screen Capture",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Scalable Hierarchy",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Goals",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Dashboards with 50+ Widgets",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Docs & Notepad",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Multiple Assignees",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Conversations/Real-time Chat",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Time Tracking & Estimates",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Embedded Email",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sprints",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Everything View",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Formula Calculations",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Smart Notifications",
+        "",
+        "",
+        ""
+      ],
+      [
+        "/Slash Commands",
+        "",
+        "",
+        ""
+      ],
+      [
+        "24/7 Free Support",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/asana-vs-jira",
+    "status": 200,
+    "title": "Jira vs. Asana vs. ClickUp™",
+    "headline": "Why teams choose ClickUp over Jira & Asana.",
+    "description": "See why teams choose ClickUp over Jira & Asana. ClickUp helps teams work smarter, collaborate better, and get more done—all in one place.",
+    "sections": [
+      "JOIN 2 MILLION HIGHLY PRODUCTIVE TEAMS",
+      "Access more tools to get work done.",
+      "Access more tools to get work done.",
+      "Switching to ClickUp is easy.",
+      "Create your perfect work solution.",
+      "Connect your favorite tools to ClickUp.",
+      "Get more and pay less with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "Compare the features of a paid Asana and Jira plan against the free ClickUp Plan.\nCOMPARE\nAccess more tools to get work done.\nGet hundreds of features that can be customized for any work need. Create Agile workflows, automate routine tasks, and keep your team aligned to hit goals big and small.\n\t\nJira\nPAID\n\t\nAsana\nPAID\n\t\nClickUp\nFREE\n\nClip Screen Capture\t\n\t\n\t\n\nEmail in ClickUp \t\n\t\n\t\n\nScalable Hierarchy \t\n\t\n\t\n\nNative Database Tools \t\n\t\n\t\n\nGoals and OKRs\t\n\t\n\t\n\nWorkload view\t\n\t\n\t\n\nEmbedded Spreadsheets \t\n\t\n\t\n\nTable View\t\n\t\n\t\n\nMind Maps\t\n\t\n\t\n\nDynamic Recurring Tasks\t\n\t\n\t\n\nMultiple Assignees \t\n\t\n\t\n\nNatural Language Processing\t\n\t\n\t\n\nKanban Boards with Custom Grouping \t\n\t\n\t\n\nDocs & Notepad \t\n\t\n\t\n\nAssigned Comments\t\n\t\n\t\n\nNative Chat\t\n\t\n\t\n\nCustom Task IDs\t\n\t\n\t\n\nCustom Workspaces\t\n\t\n\t\n\nIn-App Video Recording for Desktop\t\n\t\n\t\n\nBird's-eye View \t\n\t\n\t\n\nEmbed View\t\n\t\n\t",
+    "rows": [
+      [
+        "COMPARE Access more tools to get work done. Get hundreds of features that can be customized for any work need. Create Agile workflows, automate routine tasks, and keep your team aligned to hit goals big and small.",
+        "Jira PAID",
+        "Asana PAID",
+        "ClickUp FREE"
+      ],
+      [
+        "Clip Screen Capture",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Email in ClickUp",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Scalable Hierarchy",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Database Tools",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Goals and OKRs",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Workload view",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Embedded Spreadsheets",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Table View",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Multiple Assignees",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Natural Language Processing",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Docs & Notepad",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Chat",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Custom Task IDs",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Custom Workspaces",
+        "",
+        "",
+        ""
+      ],
+      [
+        "In-App Video Recording for Desktop",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Bird's-eye View",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Embed View",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/asana-vs-todoist",
+    "status": 200,
+    "title": "Asana vs. Todoist vs. ClickUp™",
+    "headline": "See why teams choose ClickUp over Asana & Todoist.",
+    "description": "Work smarter with the best Asana & Todoist alternative. ClickUp's customizable work management tools are free, easy to use, and scale with your needs.",
+    "sections": [
+      "JOIN 2 MILLION HIGHLY PRODUCTIVE TEAMS",
+      "Everything you need to get more work done.",
+      "Everything you need to get more work done.",
+      "Switching to ClickUp is easy.",
+      "Simplify work with the right tools.",
+      "Connect your favorite apps with ClickUp.",
+      "Save more time and money with ClickUp.",
+      "Privacy Preference Center"
+    ],
+    "table": "Compare the features of a paid Asana and Todoist plan against the free ClickUp Plan.\nCOMPARE\nEverything you need to get more work done.\nGet hundreds of customizable features to streamline workflows, automate routine tasks, and keep your team aligned to hit goals big and small.\n\t\nAsana\nPAID\n\t\nTodoist\nPAID\n\t\nClickUp\nFREE\n\nClip Screen Capture\t\n\t\n\t\n\nCustom Task Statuses\t\n\t\n\t\n\nCustom Fields\t\n\t\n\t\n\nMulti-feature Dashboards \t\n\t\n\t\n\nGoals & OKRs\t\n\t\n\t\n\nTask Checklists\t\n\t\n\t\n\nNative Docs & Notepad \t\n\t\n\t\n\nNative Chat\t\n\t\n\t\n\nKanban Boards with Custom Grouping \t\n\t\n\t\n\nGantt Charts with Critical Path\t\n\t\n\t\n\nMind Maps\t\n\t\n\t\n\nDynamic Recurring Tasks \t\n\t\n\t\n\nConditional Automations \t\n\t\n\t\n\nSprint Management & Automations \t\n\t\n\t\n\nEmail in ClickUp \t\n\t\n\t\n\nCRM & Database Tools \t\n\t\n\t\n\nNative Time Tracking & Estimates\t\n\t\n\t\n\nMultiple Assignees \t\n\t\n\t\n\nAssigned Comments\t\n\t\n\t\n\nNative Video Recording\t\n\t\n\t\n\nNative Formula Calculations\t\n\t\n\t",
+    "rows": [
+      [
+        "COMPARE Everything you need to get more work done. Get hundreds of customizable features to streamline workflows, automate routine tasks, and keep your team aligned to hit goals big and small.",
+        "Asana PAID",
+        "Todoist PAID",
+        "ClickUp FREE"
+      ],
+      [
+        "Clip Screen Capture",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Custom Task Statuses",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Custom Fields",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Multi-feature Dashboards",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Goals & OKRs",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Task Checklists",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Docs & Notepad",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Chat",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Kanban Boards with Custom Grouping",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Gantt Charts with Critical Path",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Dynamic Recurring Tasks",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Conditional Automations",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Sprint Management & Automations",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Email in ClickUp",
+        "",
+        "",
+        ""
+      ],
+      [
+        "CRM & Database Tools",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Time Tracking & Estimates",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Multiple Assignees",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Assigned Comments",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Video Recording",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Native Formula Calculations",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/vs/microsoft-teams",
+    "status": 200,
+    "title": "Microsoft Teams vs. ClickUp™ — The #1 Microsoft Teams Alternative is ClickUp",
+    "headline": "Teams buries work in channels. ClickUp brings it together.",
+    "description": "See why ClickUp is the #1 alternative to Microsoft Teams. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Microsoft Teams",
+      "Frequently Asked Questions",
+      "Why teams choose ClickUp over Microsoft Teams"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nMicrosoft Teams\n\n\nTASKS & PROJECT MANAGEMENT\n\t\t\n\nNative task management with dependencies\n\t\n\t\n\n\nMultiple project views (List, Board, Calendar, Timeline, Workload)\n\t\n\t\n\n\nTasks in Multiple Lists for matrix organization\n\t\n\t\n\n\nCustom task statuses and workflows\n\t\n\t\n\n\nNative time tracking with reporting\n\t\n\t\n\n\nDOCS & KNOWLEDGE MANAGEMENT\n\t\t\n\nCollaborative Docs with task linking\n\t\n\t\n\n\nConnected Search across workspace and apps\n\t\n\t\n\n\nProofing for images, videos, and PDFs\n\t\n\t\n\n\nCHAT & COMMUNICATION\n\t\t\n\nReal-time Chat with task context\n\t\n\t\n\n\nSyncUps for video meetings\n\t\n\t\n\n\nAssign Chat messages as tasks\n\t\n\t\n\n\nAI & AUTOMATION\n\t\t\n\nAI writing assistance and task summarization\n\t\n\t\n\n\n100+ workflow automations\n\t\n\t\n\n\nAI Notetaker for meeting transcription\n\t\n\t\n\n\nREPORTING & VISIBILITY\n\t\t\n\nCustom Dashboards with extensive card types\n\t\n\t\n\n\nWorkload view for capacity planning\n\t\n\t\n\n\nGoals with task linking and auto-rollup\n\t\n\t\n\n\nWORKSPACE & ACCOUNT MANAGEMENT\n\t\t\n\nOffline Mode for tasks and notes\n\t\n\t\n\n\nFlexible guest access for client collaboration\n\t\n\t\n\n\n4-level hierarchy for scalable organization\n\t\n\t\n\n\nINTEGRATIONS\n\t\t\n\nNative integrations (Zoom, Slack, GitHub, Google Calendar)\n\t\n\t\n\n\nZapier for custom workflows\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Microsoft Teams"
+      ],
+      [
+        "TASKS & PROJECT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Native task management with dependencies",
+        "",
+        ""
+      ],
+      [
+        "Multiple project views (List, Board, Calendar, Timeline, Workload)",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists for matrix organization",
+        "",
+        ""
+      ],
+      [
+        "Custom task statuses and workflows",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        ""
+      ],
+      [
+        "DOCS & KNOWLEDGE MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs with task linking",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across workspace and apps",
+        "",
+        ""
+      ],
+      [
+        "Proofing for images, videos, and PDFs",
+        "",
+        ""
+      ],
+      [
+        "CHAT & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat with task context",
+        "",
+        ""
+      ],
+      [
+        "SyncUps for video meetings",
+        "",
+        ""
+      ],
+      [
+        "Assign Chat messages as tasks",
+        "",
+        ""
+      ],
+      [
+        "AI & AUTOMATION",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance and task summarization",
+        "",
+        ""
+      ],
+      [
+        "100+ workflow automations",
+        "",
+        ""
+      ],
+      [
+        "AI Notetaker for meeting transcription",
+        "",
+        ""
+      ],
+      [
+        "REPORTING & VISIBILITY",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards with extensive card types",
+        "",
+        ""
+      ],
+      [
+        "Workload view for capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Goals with task linking and auto-rollup",
+        "",
+        ""
+      ],
+      [
+        "WORKSPACE & ACCOUNT MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Offline Mode for tasks and notes",
+        "",
+        ""
+      ],
+      [
+        "Flexible guest access for client collaboration",
+        "",
+        ""
+      ],
+      [
+        "4-level hierarchy for scalable organization",
+        "",
+        ""
+      ],
+      [
+        "INTEGRATIONS",
+        "",
+        ""
+      ],
+      [
+        "Native integrations (Zoom, Slack, GitHub, Google Calendar)",
+        "",
+        ""
+      ],
+      [
+        "Zapier for custom workflows",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/vs/servicenow-customer-service-management",
+    "status": 200,
+    "title": "ServiceNow Customer Service Management vs. ClickUp™ — The #1 ServiceNow Customer Service Management Alternative is ClickUp",
+    "headline": "ServiceNow manages cases. ClickUp gets work done.",
+    "description": "See why ClickUp is the #1 alternative to ServiceNow Customer Service Management. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs ServiceNow Customer Service Management",
+      "Frequently Asked Questions",
+      "Why customer service teams choose ClickUp over ServiceNow",
+      "Privacy Preference Center"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nServiceNow Customer Service Management\n\n\nCASE MANAGEMENT & WORKFLOWS\n\t\t\n\nTask dependencies and relationships\n\t\n\t\n\n\nTasks in Multiple Lists\n\t\n\t\n\n\nCustom statuses and workflows\n\t\n\t\n\n\nRecurring tasks for routine follow-ups\n\t\n\t\n\n\n100+ workflow automations\n\t\n\t\n\n\nVIEWS & VISUALIZATION\n\t\t\n\n15+ specialized view types\n\t\n\t\n\n\nTable view for spreadsheet-style case management\n\t\n\t\n\n\nWorkload view for team capacity planning\n\t\n\t\n\n\nKNOWLEDGE MANAGEMENT & DOCUMENTATION\n\t\t\n\nCollaborative Docs with real-time editing\n\t\n\t\n\n\nConnected Search across workspace and apps\n\t\n\t\n\n\nProofing for annotating attachments\n\t\n\t\n\n\nAI CAPABILITIES\n\t\t\n\nAI writing assistance and task summarization\n\t\n\t\n\n\nAI Agents for autonomous task execution\n\t\n\t\n\n\nCOLLABORATION & COMMUNICATION\n\t\t\n\nReal-time Chat built into workspace\n\t\n\t\n\n\nAssigned comments for action items\n\t\n\t\n\n\nSyncUps for team video meetings\n\t\n\t\n\n\nWhiteboards for visual collaboration\n\t\n\t\n\n\nTIME TRACKING & REPORTING\n\t\t\n\nNative time tracking with reporting\n\t\n\t\n\n\nTimesheet approvals\n\t\n\t\n\n\nCustom Dashboards with real-time metrics\n\t\n\t\n\n\nOFFLINE ACCESS & MOBILE\n\t\t\n\nOffline Mode for tasks and notes\n\t\n\t\n\n\nMobile app for iOS and Android\n\t\n\t\n\n\nPRICING & ACCESS\n\t\t\n\nFree Forever plan with unlimited members\n\t\n\t\n\n\nNo mandatory login for basic features\n\t\n\t",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "ServiceNow Customer Service Management"
+      ],
+      [
+        "CASE MANAGEMENT & WORKFLOWS",
+        "",
+        ""
+      ],
+      [
+        "Task dependencies and relationships",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists",
+        "",
+        ""
+      ],
+      [
+        "Custom statuses and workflows",
+        "",
+        ""
+      ],
+      [
+        "Recurring tasks for routine follow-ups",
+        "",
+        ""
+      ],
+      [
+        "100+ workflow automations",
+        "",
+        ""
+      ],
+      [
+        "VIEWS & VISUALIZATION",
+        "",
+        ""
+      ],
+      [
+        "15+ specialized view types",
+        "",
+        ""
+      ],
+      [
+        "Table view for spreadsheet-style case management",
+        "",
+        ""
+      ],
+      [
+        "Workload view for team capacity planning",
+        "",
+        ""
+      ],
+      [
+        "KNOWLEDGE MANAGEMENT & DOCUMENTATION",
+        "",
+        ""
+      ],
+      [
+        "Collaborative Docs with real-time editing",
+        "",
+        ""
+      ],
+      [
+        "Connected Search across workspace and apps",
+        "",
+        ""
+      ],
+      [
+        "Proofing for annotating attachments",
+        "",
+        ""
+      ],
+      [
+        "AI CAPABILITIES",
+        "",
+        ""
+      ],
+      [
+        "AI writing assistance and task summarization",
+        "",
+        ""
+      ],
+      [
+        "AI Agents for autonomous task execution",
+        "",
+        ""
+      ],
+      [
+        "COLLABORATION & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Real-time Chat built into workspace",
+        "",
+        ""
+      ],
+      [
+        "Assigned comments for action items",
+        "",
+        ""
+      ],
+      [
+        "SyncUps for team video meetings",
+        "",
+        ""
+      ],
+      [
+        "Whiteboards for visual collaboration",
+        "",
+        ""
+      ],
+      [
+        "TIME TRACKING & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        ""
+      ],
+      [
+        "Timesheet approvals",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards with real-time metrics",
+        "",
+        ""
+      ],
+      [
+        "OFFLINE ACCESS & MOBILE",
+        "",
+        ""
+      ],
+      [
+        "Offline Mode for tasks and notes",
+        "",
+        ""
+      ],
+      [
+        "Mobile app for iOS and Android",
+        "",
+        ""
+      ],
+      [
+        "PRICING & ACCESS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan with unlimited members",
+        "",
+        ""
+      ],
+      [
+        "No mandatory login for basic features",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "url": "https://clickup.com/compare/vs/salesforce-sales-cloud",
+    "status": 200,
+    "title": "Salesforce Sales Cloud vs. ClickUp™ — The #1 Salesforce Sales Cloud Alternative is ClickUp",
+    "headline": "Salesforce sells. ClickUp ships.",
+    "description": "See why ClickUp is the #1 alternative to Salesforce Sales Cloud. Bring tasks, docs, chat, dashboards, and AI into one place.",
+    "sections": [
+      "ClickUp vs Salesforce Sales Cloud",
+      "Frequently Asked Questions",
+      "What can you do with ClickUp that you can't with Salesforce?"
+    ],
+    "table": "\t\nClickUp\nGet started\n\t\nSalesforce Sales Cloud\n\n\nLEAD & OPPORTUNITY MANAGEMENT\n\t\t\n\nCustomizable CRM with Custom Fields\n\t\n\t\n\n\nLead and opportunity tracking\n\t\n\t\n\n\nTasks in Multiple Lists for matrix organization\n\t\n\t\n\n\nAI-powered lead scoring and predictive insights\n\t\n\t\nAvailable on Enterprise ($175/user/month) and above\n\n\nPROJECT MANAGEMENT & VIEWS\n\t\t\n\n15+ view types\n\t\n\t\nLimited views; primarily List, Board, and Calendar\n\n\nTimeline (Gantt) view for forecasting\n\t\n\t\n\n\nWorkload view for team capacity planning\n\t\n\t\n\n\nMind Maps for visual planning\n\t\n\t\n\n\nCOLLABORATION & COMMUNICATION\n\t\t\n\nNative real-time Chat\n\t\n\t\nRequires Slack integration\n\n\nCollaborative Docs\n\t\n\t\nRequires Quip or external tools\n\n\nWhiteboards for visual collaboration\n\t\n\t\n\n\nSyncUps (video meetings)\n\t\n\t\nRequires Zoom or external meeting tools\n\n\nClip (screen recording)\n\t\n\t\n\n\nAUTOMATION & WORKFLOWS\n\t\t\n\n100+ automation triggers and actions\n\t\n\t\nAvailable across plans with varying complexity\n\n\nNo disruptive update prompts\n\t\n\t\nUsers report frequent update prompts and notification fatigue\n\n\nAI CAPABILITIES\n\t\t\n\nClickUp Brain for writing and summarization\n\t\n\t\nAgentforce available on Enterprise ($175/user/month) and above\n\n\nConnected Search across apps\n\t\n\t\n\n\nAI Notetaker for meetings\n\t\n\t\nConversation Intelligence on Enterprise ($175/user/month) and above\n\n\nTIME TRACKING & REPORTING\n\t\t\n\nNative time tracking with reporting\n\t\n\t\nRequires third-party integrations\n\n\nTimesheet approvals\n\t\n\t\n\n\nCustom Dashboards\n\t\n\t\nAvailable on Pro Suite ($100/user/month) and above\n\n\nOFFLINE & MOBILE ACCESS\n\t\t\n\nOffline Mode for tasks and notes\n\t\n\t\nLimited offline functionality; requires internet for syncing\n\n\nMobile app with full CRM access\n\t\n\t\n\n\nPRICING & PLANS\n\t\t\n\nFree Forever plan\n\t\n\t\nStarts at $25/user/month (Starter Suite)\n\n\nNo mandatory login for basic features\n\t\n\t\nRequires account and paid subscription\n\n\nAffordable paid plans with advanced features\n\t\n\t\nEnterprise features require $175/user/month or higher",
+    "rows": [
+      [
+        "",
+        "ClickUp Get started",
+        "Salesforce Sales Cloud"
+      ],
+      [
+        "LEAD & OPPORTUNITY MANAGEMENT",
+        "",
+        ""
+      ],
+      [
+        "Customizable CRM with Custom Fields",
+        "",
+        ""
+      ],
+      [
+        "Lead and opportunity tracking",
+        "",
+        ""
+      ],
+      [
+        "Tasks in Multiple Lists for matrix organization",
+        "",
+        ""
+      ],
+      [
+        "AI-powered lead scoring and predictive insights",
+        "",
+        "Available on Enterprise ($175/user/month) and above"
+      ],
+      [
+        "PROJECT MANAGEMENT & VIEWS",
+        "",
+        ""
+      ],
+      [
+        "15+ view types",
+        "",
+        "Limited views; primarily List, Board, and Calendar"
+      ],
+      [
+        "Timeline (Gantt) view for forecasting",
+        "",
+        ""
+      ],
+      [
+        "Workload view for team capacity planning",
+        "",
+        ""
+      ],
+      [
+        "Mind Maps for visual planning",
+        "",
+        ""
+      ],
+      [
+        "COLLABORATION & COMMUNICATION",
+        "",
+        ""
+      ],
+      [
+        "Native real-time Chat",
+        "",
+        "Requires Slack integration"
+      ],
+      [
+        "Collaborative Docs",
+        "",
+        "Requires Quip or external tools"
+      ],
+      [
+        "Whiteboards for visual collaboration",
+        "",
+        ""
+      ],
+      [
+        "SyncUps (video meetings)",
+        "",
+        "Requires Zoom or external meeting tools"
+      ],
+      [
+        "Clip (screen recording)",
+        "",
+        ""
+      ],
+      [
+        "AUTOMATION & WORKFLOWS",
+        "",
+        ""
+      ],
+      [
+        "100+ automation triggers and actions",
+        "",
+        "Available across plans with varying complexity"
+      ],
+      [
+        "No disruptive update prompts",
+        "",
+        "Users report frequent update prompts and notification fatigue"
+      ],
+      [
+        "AI CAPABILITIES",
+        "",
+        ""
+      ],
+      [
+        "ClickUp Brain for writing and summarization",
+        "",
+        "Agentforce available on Enterprise ($175/user/month) and above"
+      ],
+      [
+        "Connected Search across apps",
+        "",
+        ""
+      ],
+      [
+        "AI Notetaker for meetings",
+        "",
+        "Conversation Intelligence on Enterprise ($175/user/month) and above"
+      ],
+      [
+        "TIME TRACKING & REPORTING",
+        "",
+        ""
+      ],
+      [
+        "Native time tracking with reporting",
+        "",
+        "Requires third-party integrations"
+      ],
+      [
+        "Timesheet approvals",
+        "",
+        ""
+      ],
+      [
+        "Custom Dashboards",
+        "",
+        "Available on Pro Suite ($100/user/month) and above"
+      ],
+      [
+        "OFFLINE & MOBILE ACCESS",
+        "",
+        ""
+      ],
+      [
+        "Offline Mode for tasks and notes",
+        "",
+        "Limited offline functionality; requires internet for syncing"
+      ],
+      [
+        "Mobile app with full CRM access",
+        "",
+        ""
+      ],
+      [
+        "PRICING & PLANS",
+        "",
+        ""
+      ],
+      [
+        "Free Forever plan",
+        "",
+        "Starts at $25/user/month (Starter Suite)"
+      ],
+      [
+        "No mandatory login for basic features",
+        "",
+        "Requires account and paid subscription"
+      ],
+      [
+        "Affordable paid plans with advanced features",
+        "",
+        "Enterprise features require $175/user/month or higher"
+      ]
+    ]
+  }
+]

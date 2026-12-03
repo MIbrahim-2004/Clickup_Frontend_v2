@@ -1,0 +1,163 @@
+[hidden] {
+  display: none !important;
+}
+
+/* Prevent horizontal overflow on mobile viewports without breaking sticky elements */
+html,
+body,
+.CuHome_mainWrapper__QDbpa,
+.PricingV4_main__r27pK,
+#ent-port,
+.Brain2_wrapper__ENQ1_,
+.BrainArtifacts_wrapper__NHLgU,
+.BrainSkills_root__lppg_,
+.SuperAgentsV2_navShell__YLU3p,
+.ContactSales_wrapper__s5O0o {
+  overflow-x: clip;
+}
+
+/* Contact Sales form validation & confirmation */
+.cu-contact-success {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.cu-contact-field-error {
+  margin-top: 4px;
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 500;
+}
+#mktoForm_1006 .mktoField.cu-invalid {
+  border-color: #dc2626 !important;
+  box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.14) !important;
+}
+
+/* Brain² & Download logo bars & scroll-reveal elements stay visible */
+[data-testid="brain-2-social-proof"] ._logoListItem_nk8qp_122._animated_nk8qp_177,
+.DownloadBrainMaxCardGrid_cardImage__64eyJ,
+.AgentCarousel_carouselCard__kfTd9,
+.Reveal_reveal__P0sGq,
+.Brain2HeroFinal_plLink__KotsY,
+.Brain2HeroFinal_plItem__ULSp4,
+.CTAVibe_ctaVibe__5fxKv,
+.post-dark-section .hover-3d-card,
+.post-dark-section .super-agent-card-image {
+  animation: none !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+.post-dark-section .super-agent-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Ensure nav dropdown overlay centers properly and never clips vertically */
+nav[data-testid="cu-navigation"] {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+nav[data-testid="cu-navigation"] [data-cu-dropdown-trigger][aria-expanded="true"] ._chevron_3l6hm_107 {
+  transform: rotate(180deg);
+}
+
+[data-cu-dropdown-panel]:not([hidden]) {
+  block-size: auto !important;
+  min-block-size: var(--current-height, auto);
+  padding-block-end: var(--padding-block-end, 24px) !important;
+}
+
+/* Ensure G2 & Fortune 500 marquee badges render crisply */
+._item_mm2k5_19 {
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+/* Keep Pricing client logos cleanly visible */
+[data-testid="pricing-v4-client-logos"] ._logoListItem_nk8qp_122._animated_nk8qp_177 {
+  animation: none !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+/* Video modal for Homepage testimonial & product video overlays */
+.cu-video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 16, 20, 0.78);
+  backdrop-filter: blur(6px);
+}
+.cu-video-modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 920px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #0b0c0f;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+}
+.cu-video-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #111;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.cu-video-modal-close:hover {
+  background: #ffffff;
+}
+.cu-video-modal video {
+  display: block;
+  width: 100%;
+  max-height: 80vh;
+  background: #000;
+}
+
+/* Enterprise system tags interactive highlight */
+#ent-port .sys-tags i {
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+#ent-port .sys-tags i.is-active {
+  background: #ede9fe;
+  color: #5b21b6;
+  box-shadow: inset 0 0 0 1px #c4b5fd;
+}
+
+/* Enterprise mobile workflow tabs responsiveness */
+@media (max-width: 960px) {
+  #ent-port .builder__tabs {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  #ent-port .builder__tabs::-webkit-scrollbar {
+    display: none;
+  }
+}

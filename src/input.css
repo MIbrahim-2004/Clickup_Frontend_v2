@@ -1,0 +1,84 @@
+@font-face {
+  font-family: 'Urbanist';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/fonts/urbanist-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Urbanist';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/fonts/urbanist-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/fonts/fraunces-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/fonts/fraunces-italic.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Handlee';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/handlee-normal.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { overflow-x: hidden; }
+  img, video { max-width: 100%; }
+  [hidden] { display: none !important; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-purple-700; }
+}
+
+@layer components {
+  .nav-link { @apply flex min-h-11 items-center whitespace-nowrap rounded-lg px-3 text-[15px] font-semibold text-gray-600 hover:bg-gray-100 hover:text-gray-900; }
+  .dropdown-toggle { @apply nav-link gap-2; }
+  .dropdown-panel { @apply absolute inset-x-0 top-full hidden border-y border-gray-100 bg-white shadow-xl; }
+  .dropdown-panel.is-open { @apply block; }
+  .dropdown-link { @apply flex min-h-11 items-start gap-3 rounded-lg px-2 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-100; }
+  .dropdown-icon { @apply mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md bg-purple-100 text-xs text-purple-700; }
+  .button-primary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 via-purple-700 to-pink-500 px-5 py-3 text-center font-bold text-white hover:opacity-90; }
+  .button-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-gray-300 bg-white px-5 py-3 text-center font-bold text-gray-900 hover:bg-gray-100; }
+  .button-dark { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-black px-5 py-3 text-center font-bold text-white hover:bg-gray-800; }
+  .social-link { @apply flex h-11 w-11 items-center justify-center rounded-lg bg-blue-950 text-white hover:bg-blue-800; }
+  .form-label { @apply mb-2 block text-sm font-semibold text-gray-800; }
+  .form-input { @apply min-h-12 w-full rounded-xl border border-gray-300 bg-white px-4 py-3 text-base text-gray-900 placeholder:text-gray-500 focus:border-purple-600; }
+  .form-error { @apply mt-1 hidden text-sm font-medium text-red-700; }
+  .form-error.is-visible { @apply block; }
+  .prose-legal { @apply mx-auto max-w-3xl text-base leading-7 text-gray-700; overflow-wrap: anywhere; }
+  .prose-legal h2 { @apply mb-4 mt-10 text-2xl font-bold text-gray-900; }
+  .prose-legal h3 { @apply mb-3 mt-8 text-xl font-bold text-gray-900; }
+  .prose-legal p { @apply mb-5; }
+  .prose-legal ul { @apply mb-5 list-disc space-y-2 pl-6; }
+  .prose-legal a { @apply text-purple-700 underline; }
+  .workspace-option { @apply flex min-h-20 flex-col items-center justify-center whitespace-nowrap rounded-lg border border-gray-400/50 px-1 py-3 text-center font-medium text-gray-500 hover:border-purple-500 hover:text-purple-700; }
+  .workspace-mobile { @apply flex min-h-24 flex-col items-center justify-center gap-1 whitespace-nowrap px-0 py-4 text-gray-500; }
+  .workspace-mobile i { @apply flex h-10 w-14 items-center justify-center rounded-md text-2xl text-white; }
+  .feature-tile { @apply flex min-h-20 flex-col items-center justify-center gap-2 whitespace-nowrap rounded-3xl border border-gray-400/50 bg-white px-0 py-3 text-xl text-slate-900/80 hover:border-purple-600 hover:text-purple-600 hover:shadow-2xl hover:shadow-purple-600/30 xs:px-2 xs:py-7 lg:px-4 lg:py-9; }
+  .feature-tile span { @apply text-base font-medium lg:text-xl; }
+  .template-tab { @apply flex min-h-11 items-center justify-center gap-2 rounded-xl border border-black/30 px-3 py-2 font-semibold text-gray-600 hover:bg-gray-100; }
+}
+
+.skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 100; border-radius: .5rem; background: #000; color: #fff; padding: .75rem 1rem; }
+.skip-link:focus { top: 1rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

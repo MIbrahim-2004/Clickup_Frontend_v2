@@ -1,0 +1,3753 @@
+{
+  "templates": [
+    {
+      "type": "templates",
+      "slug": "agile-scrum-management-t-48349780",
+      "route": "/templates/agile-scrum-management-t-48349780",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/templates/agile-scrum-management-t-48349780",
+      "sourceTitle": "Agile Scrum Management Template by ClickUp™ | Template by ClickUp™",
+      "headline": "Agile Scrum Management Template by ClickUp™",
+      "description": "This template provides Agile Scrum teams a solution that standardizes delivery of software following the agile scrum methodology - from backlog grooming, sprint planning and daily standups all the way through to sprint reviews and retrospectives. Help your product, engineering, and QA teams collaborate better together.",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Agile Scrum Management Template by ClickUp™"
+        },
+        {
+          "level": "H2",
+          "text": "Benefits of an Agile Scrum Management Template"
+        },
+        {
+          "level": "H2",
+          "text": "Main Elements of an Agile Scrum Management Template"
+        },
+        {
+          "level": "H2",
+          "text": "How to Use an Agile Scrum Management Template"
+        },
+        {
+          "level": "H3",
+          "text": "1. Set goals"
+        },
+        {
+          "level": "H3",
+          "text": "2. Assign tasks"
+        },
+        {
+          "level": "H3",
+          "text": "3. Track progress"
+        },
+        {
+          "level": "H3",
+          "text": "4. Manage changes"
+        },
+        {
+          "level": "H3",
+          "text": "5. Celebrate successes"
+        },
+        {
+          "level": "H2",
+          "text": "Get Started with ClickUp's Agile Scrum Management Template"
+        },
+        {
+          "level": "H2",
+          "text": "Related Templates"
+        },
+        {
+          "level": "h2",
+          "text": "About this template"
+        },
+        {
+          "level": "h2",
+          "text": "Template details"
+        },
+        {
+          "level": "h2",
+          "text": "Explore more"
+        },
+        {
+          "level": "h2",
+          "text": "Related templates"
+        },
+        {
+          "level": "h3",
+          "text": "ChatGPT Prompts for Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "2x2 Priority Matrix"
+        },
+        {
+          "level": "h3",
+          "text": "AI Enhanced Project Portfolio"
+        },
+        {
+          "level": "h2",
+          "text": "Supercharge your productivity"
+        }
+      ]
+    },
+    {
+      "type": "templates",
+      "slug": "executive-meeting-template-t-900902792580",
+      "route": "/templates/executive-meeting-template-t-900902792580",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/templates/executive-meeting-template-t-900902792580",
+      "sourceTitle": "Executive Meeting Template | Template by ClickUp™",
+      "headline": "Executive Meeting Template",
+      "description": "Done with inefficient meetings? We are too. That's why we created a solution to eliminate time wasted in meetings so that everyone can spend more time on what matters most. This template mirrors how Zeb Evans, ClickUp CEO, runs his executive team meetings. Use this template to run meetings or effectively leverage your executive assistant/chief of staff to keep everyone productive: from meeting, to execution, to followup.",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Executive Meeting Template"
+        },
+        {
+          "level": "h2",
+          "text": "About this template"
+        },
+        {
+          "level": "h2",
+          "text": "Template details"
+        },
+        {
+          "level": "h2",
+          "text": "Explore more"
+        },
+        {
+          "level": "h2",
+          "text": "Related templates"
+        },
+        {
+          "level": "h3",
+          "text": "Annual Report Template by ClickUp™"
+        },
+        {
+          "level": "h3",
+          "text": "2-2-3 Schedule Template by ClickUp™"
+        },
+        {
+          "level": "h3",
+          "text": "Audit Plan Template by ClickUp™"
+        },
+        {
+          "level": "h2",
+          "text": "Supercharge your productivity"
+        }
+      ]
+    },
+    {
+      "type": "templates",
+      "slug": "integrated-campaigns-t-901104575506",
+      "route": "/templates/integrated-campaigns-t-901104575506",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/templates/integrated-campaigns-t-901104575506",
+      "sourceTitle": "Integrated Campaigns | Template by ClickUp™",
+      "headline": "Integrated Campaigns",
+      "description": "Take a look behind the curtain at how ClickUp's marketing team uses ClickUp internally to manage all their marketing funnel planning. Use their very same process to manage your marketing processes. Includes a detailed Whiteboard and List for all your planning needs!",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Integrated Campaigns"
+        },
+        {
+          "level": "h2",
+          "text": "About this template"
+        },
+        {
+          "level": "h2",
+          "text": "Template details"
+        },
+        {
+          "level": "h2",
+          "text": "Explore more"
+        },
+        {
+          "level": "h2",
+          "text": "Related templates"
+        },
+        {
+          "level": "h3",
+          "text": "AI Prompt & Guide for Blog Posts"
+        },
+        {
+          "level": "h3",
+          "text": "A/B Testing"
+        },
+        {
+          "level": "h3",
+          "text": "A/B Content Management & Testing"
+        },
+        {
+          "level": "h2",
+          "text": "Supercharge your productivity"
+        }
+      ]
+    },
+    {
+      "type": "templates",
+      "slug": "agency-management-t-90100000747",
+      "route": "/templates/agency-management-t-90100000747",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/templates/agency-management-t-90100000747",
+      "sourceTitle": "Agency Management | Template by ClickUp™",
+      "headline": "Agency Management",
+      "description": "This is the ultimate template for all agencies, especially a creative agency or marketing agency. It includes everything you need to manage your sales pipeline, project scoping, resource management, client onboarding, project delivery, change requests, client feedback, and more.",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Agency Management"
+        },
+        {
+          "level": "h2",
+          "text": "About this template"
+        },
+        {
+          "level": "h2",
+          "text": "Template details"
+        },
+        {
+          "level": "h2",
+          "text": "Explore more"
+        },
+        {
+          "level": "h2",
+          "text": "Related templates"
+        },
+        {
+          "level": "h3",
+          "text": "AI Prompt & Guide for Blog Posts"
+        },
+        {
+          "level": "h3",
+          "text": "A/B Testing"
+        },
+        {
+          "level": "h3",
+          "text": "A/B Content Management & Testing"
+        },
+        {
+          "level": "h2",
+          "text": "Supercharge your productivity"
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "type": "articles",
+      "slug": "brain-2-launch",
+      "route": "/blog/brain-2-launch",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/brain-2-launch",
+      "sourceTitle": "Brain²: The Coming Wave | ClickUp",
+      "headline": "Brain²: The Coming Wave",
+      "description": "Brain² is now a state-of-the-art agent, powered by the latest frontier models and tightly woven into your work context graph.",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Brain²: The Coming Wave"
+        },
+        {
+          "level": "h2",
+          "text": "We’re excited to announce Brain²."
+        },
+        {
+          "level": "h2",
+          "text": "The context engine: ClickUp’s unfair advantage"
+        },
+        {
+          "level": "h2",
+          "text": "Frontier agents: the stack"
+        },
+        {
+          "level": "h2",
+          "text": "Knowledge work: it just works"
+        },
+        {
+          "level": "h2",
+          "text": "Multiplayer collaboration: humans + agents, one thread"
+        },
+        {
+          "level": "h2",
+          "text": "Connect anything via MCP"
+        },
+        {
+          "level": "h2",
+          "text": "A personal aside: the coming wave"
+        },
+        {
+          "level": "h2",
+          "text": "Related"
+        },
+        {
+          "level": "h3",
+          "text": "Introducing Super Agents™: The World’s First Human-like AI Agents"
+        },
+        {
+          "level": "h3",
+          "text": "Live Artifacts let teams build personal software around their ClickUp work"
+        },
+        {
+          "level": "h3",
+          "text": "A major ClickUp launch brings video creation, personal software, and Workflows"
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "automation-examples",
+      "route": "/blog/automation-examples",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/automation-examples",
+      "sourceTitle": "20 Automation Examples in ClickUp Worth Stealing Today",
+      "headline": "20 Automation Examples in ClickUp Worth Stealing",
+      "description": "See 20 no-code workflows your team can build with ClickUp Automations for approvals, handoffs, and faster updates.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "20 Automation Examples in ClickUp Worth Stealing"
+        },
+        {
+          "level": "h2",
+          "text": "TL;DR"
+        },
+        {
+          "level": "h2",
+          "text": "What Are Automations in ClickUp?"
+        },
+        {
+          "level": "h3",
+          "text": "How does automation differ from AI Agents?"
+        },
+        {
+          "level": "h3",
+          "text": "How do automations in ClickUp differ from integrations?"
+        },
+        {
+          "level": "h2",
+          "text": "20 Automation Examples in ClickUp by Workflow Type"
+        },
+        {
+          "level": "h3",
+          "text": "Quick compare: All 20 automation examples in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Everyday task automation examples in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "What happens when an automation runs faster than anyone can stop it?"
+        },
+        {
+          "level": "h3",
+          "text": "Approval and handoff automation examples in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Can automating a task lock in your worst habits?"
+        },
+        {
+          "level": "h3",
+          "text": "Team and integration automation examples in ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "How to Write an Automation That’s Actually Useful"
+        },
+        {
+          "level": "h2",
+          "text": "Where Automations Live: Space, Folder, or List"
+        },
+        {
+          "level": "h2",
+          "text": "How to Build and Scale Automations in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Dashboards: Track what your automations do"
+        },
+        {
+          "level": "h3",
+          "text": "Custom Fields: The data layer that powers your triggers"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp Brain: Build and audit rules with AI"
+        },
+        {
+          "level": "h2",
+          "text": "Start Small, Scale Smart"
+        },
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions About Automations in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Do ClickUp automations run on existing tasks or only new ones?"
+        },
+        {
+          "level": "h3",
+          "text": "Why isn't my ClickUp automation working?"
+        },
+        {
+          "level": "h3",
+          "text": "Can one automation trigger another in ClickUp?"
+        },
+        {
+          "level": "h3",
+          "text": "Who on my team can create or edit automations?"
+        },
+        {
+          "level": "h3",
+          "text": "Can I pause an automation without deleting it?"
+        },
+        {
+          "level": "h3",
+          "text": "Will an automation undo a change if I made a mistake?"
+        },
+        {
+          "level": "h3",
+          "text": "Are ClickUp automations free, and how many do I get?"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "AI for Project Management: How to Build an AI Stack That Works"
+        },
+        {
+          "level": "h3",
+          "text": "Task Management Skills: The 7 That Matter and How to Build Them"
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "roi-consolidating-apps-clickup-accelerator",
+      "route": "/blog/roi-consolidating-apps-clickup-accelerator",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/roi-consolidating-apps-clickup-accelerator",
+      "sourceTitle": "The ROI of Consolidating 20+ Apps into One Platform",
+      "headline": "The ROI of Consolidating 20+ Apps into One Platform",
+      "description": "Discover the ROI of consolidating 20+ apps into ClickUp Accelerator. Slash SaaS spend, cut Work Sprawl, and get expert AI implementation!",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "The ROI of Consolidating 20+ Apps into One Platform"
+        },
+        {
+          "level": "h3",
+          "text": "❗️Put a dollar amount on consolidation"
+        },
+        {
+          "level": "h2",
+          "text": "What Is Tool Sprawl and Why Does It Drain Productivity?"
+        },
+        {
+          "level": "h2",
+          "text": "The True Cost of Running 20+ Disconnected Apps"
+        },
+        {
+          "level": "h3",
+          "text": "SaaS spend creep and license sprawl"
+        },
+        {
+          "level": "h3",
+          "text": "Context switching and lost productive hours"
+        },
+        {
+          "level": "h3",
+          "text": "Duplicate work and reporting overhead"
+        },
+        {
+          "level": "h3",
+          "text": "Slower decisions from fragmented data"
+        },
+        {
+          "level": "h2",
+          "text": "How App Consolidation Changes the ROI Equation"
+        },
+        {
+          "level": "h3",
+          "text": "Unified workflows and shared context"
+        },
+        {
+          "level": "h3",
+          "text": "Faster execution and fewer handoff failures"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time visibility across teams and projects"
+        },
+        {
+          "level": "h2",
+          "text": "How ClickUp Accelerator Delivers Measurable ROI"
+        },
+        {
+          "level": "h3",
+          "text": "20+ work apps and AI unified into one Converged AI Workspace"
+        },
+        {
+          "level": "h3",
+          "text": "AI agents that eliminate manual coordination"
+        },
+        {
+          "level": "h3",
+          "text": "Built-in dashboards to surface ROI fast"
+        },
+        {
+          "level": "h3",
+          "text": "Expert-led setup and training to ensure adoption from day one"
+        },
+        {
+          "level": "h2",
+          "text": "Real Results from Teams Who Consolidated into ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Start compounding consolidation ROI with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "What Is ClickUp Used for and How Does It Work?"
+        },
+        {
+          "level": "h3",
+          "text": "How to Use the ClickUp MCP Server: Setup, Tools, and Real Examples"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "ai-team-morale-monitoring",
+      "route": "/blog/ai-team-morale-monitoring",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/ai-team-morale-monitoring",
+      "sourceTitle": "AI Team Morale Monitoring: Spot Engagement Dips Early",
+      "headline": "AI Team Morale Monitoring: A Guide for Leaders",
+      "description": "AI team morale monitoring spots engagement dips before issues arise, so managers can act proactively to keep teams engaged.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "AI Team Morale Monitoring: A Guide for Leaders"
+        },
+        {
+          "level": "h2",
+          "text": "What Is AI Team Morale Monitoring?"
+        },
+        {
+          "level": "h2",
+          "text": "How AI Detects Early Signs of Team Morale Decline"
+        },
+        {
+          "level": "h3",
+          "text": "Sentiment analysis in communication tools"
+        },
+        {
+          "level": "h3",
+          "text": "Engagement patterns and productivity signals"
+        },
+        {
+          "level": "h3",
+          "text": "Predictive analytics for retention risk"
+        },
+        {
+          "level": "h2",
+          "text": "Benefits and Risks of AI Morale Monitoring"
+        },
+        {
+          "level": "h2",
+          "text": "Ethical Considerations for AI-Powered Team Monitoring"
+        },
+        {
+          "level": "h3",
+          "text": "Privacy and transparency requirements"
+        },
+        {
+          "level": "h3",
+          "text": "Avoiding bias in AI interpretation"
+        },
+        {
+          "level": "h2",
+          "text": "Best Practices for AI Team Morale Monitoring"
+        },
+        {
+          "level": "h3",
+          "text": "Communicate monitoring policies transparently"
+        },
+        {
+          "level": "h3",
+          "text": "Use AI for coaching instead of control"
+        },
+        {
+          "level": "h3",
+          "text": "Balance automation with human judgment"
+        },
+        {
+          "level": "h2",
+          "text": "How ClickUp Brain Supports Team Morale Monitoring"
+        },
+        {
+          "level": "h2",
+          "text": "Move from Reactive to Proactive Leadership"
+        },
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "How is AI team morale monitoring different from employee surveillance?"
+        },
+        {
+          "level": "h3",
+          "text": "Can AI performance monitoring accurately predict employee burnout?"
+        },
+        {
+          "level": "h3",
+          "text": "What should managers do when AI flags a team morale concern?"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "AI for Project Management: How to Build an AI Stack That Works"
+        },
+        {
+          "level": "h3",
+          "text": "Claude Code Prompts: 25 Copy-Ready Prompts and How to Write Your Own"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "how-clickup-marketing-team-uses-clickup",
+      "route": "/blog/how-clickup-marketing-team-uses-clickup",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/how-clickup-marketing-team-uses-clickup",
+      "sourceTitle": "How ClickUp&#039;s marketing team uses ClickUp",
+      "headline": "How ClickUp's Marketing Team Uses ClickUp",
+      "description": "Our marketing team pulls back the curtain on how we use use ClickUp to market ClickUp to a billion knowledge workers. Get the inside scoop!",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "How ClickUp's Marketing Team Uses ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Viewing All Marketing Initiatives in One Place"
+        },
+        {
+          "level": "h3",
+          "text": "Spaces for different teams"
+        },
+        {
+          "level": "h3",
+          "text": "Folders and Lists for campaigns and tasks"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp Goals to set, track, and crush marketing goals"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp Views to the rescue!"
+        },
+        {
+          "level": "h2",
+          "text": "Streamlining Campaign Management through an Integrated Marketing Hub"
+        },
+        {
+          "level": "h2",
+          "text": "Managing Multiple Marketing Channels, Functions, and Teams Together"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for field marketing and event management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Demand Generation Management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for SEO Management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Social Media Management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Paid Media Management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Product Marketing"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Content Marketing Management"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Customer Marketing"
+        },
+        {
+          "level": "h3",
+          "text": "ClickUp for Creative Management"
+        },
+        {
+          "level": "h2",
+          "text": "Tracking Performance and Providing Ongoing Visibility to Marketing Leadership"
+        },
+        {
+          "level": "h2",
+          "text": "Bringing All Our Marketing Efforts Under One Roof with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "12 Best Marketing Project Management Software Tools in 2026"
+        },
+        {
+          "level": "h3",
+          "text": "Fix campaign intake when nobody owns the calendar"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "ai-maturity-from-pilots-to-scale",
+      "route": "/blog/ai-maturity-from-pilots-to-scale",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/ai-maturity-from-pilots-to-scale",
+      "sourceTitle": "Why Most Companies Get AI Maturity Wrong | ClickUp",
+      "headline": "Why Most Companies Get AI Maturity Wrong (And What Actually Works)",
+      "description": "Most AI pilots stall. Learn what real AI maturity looks like and how to scale with governance, workflows, and a community of practice.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "Why Most Companies Get AI Maturity Wrong (And What Actually Works)"
+        },
+        {
+          "level": "h2",
+          "text": "What AI Maturity Looks Like (and What It Doesn’t)"
+        },
+        {
+          "level": "h3",
+          "text": "Pattern 1: Prompting ≠ maturity"
+        },
+        {
+          "level": "h3",
+          "text": "Pattern 2: One-use-case depth, zero breadth"
+        },
+        {
+          "level": "h3",
+          "text": "Pattern 3: Confusing investment with readiness"
+        },
+        {
+          "level": "h2",
+          "text": "What Moves Organizations from Pilots to Scale AI Maturity"
+        },
+        {
+          "level": "h2",
+          "text": "The Watermelon Effect: When Projects Look Green But Are Actually Red"
+        },
+        {
+          "level": "h2",
+          "text": "The Turning Point Most Companies Miss"
+        },
+        {
+          "level": "h2",
+          "text": "What This Means for Leaders"
+        },
+        {
+          "level": "h2",
+          "text": "Get Your AI Maturity Report"
+        },
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "What is an AI maturity assessment, really?"
+        },
+        {
+          "level": "h3",
+          "text": "We already have AI pilots. Does that mean we are mature?"
+        },
+        {
+          "level": "h3",
+          "text": "What is the biggest reason AI initiatives stall?"
+        },
+        {
+          "level": "h3",
+          "text": "Do we need more tools to scale AI?"
+        },
+        {
+          "level": "h3",
+          "text": "What should we measure to know if AI is scaling?"
+        },
+        {
+          "level": "h3",
+          "text": "What is a “community of practice” and why does it matter?"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "AI for Project Management: How to Build an AI Stack That Works"
+        },
+        {
+          "level": "h3",
+          "text": "Claude Code Prompts: 25 Copy-Ready Prompts and How to Write Your Own"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "why-smart-teams-make-worse-decisions-as-they-scale",
+      "route": "/blog/why-smart-teams-make-worse-decisions-as-they-scale",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/why-smart-teams-make-worse-decisions-as-they-scale",
+      "sourceTitle": "Why smart teams make worse decisions as they scale",
+      "headline": "Why Smart Teams Make Worse Decisions As They Scale",
+      "description": "Stop losing business context as you scale. See the science behind silos and how a Company Brain makes decisions searchable.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "Why Smart Teams Make Worse Decisions As They Scale"
+        },
+        {
+          "level": "h2",
+          "text": "Study 1: Structural holes filled by chance"
+        },
+        {
+          "level": "h3",
+          "text": "The Ops manager who quietly held the key to a forecast problem"
+        },
+        {
+          "level": "h3",
+          "text": "The missing bridge between Product Marketing and Engineering"
+        },
+        {
+          "level": "h3",
+          "text": "The sales rep who unlocked pricing clarity"
+        },
+        {
+          "level": "h2",
+          "text": "Study 2: big meetings bury unique insight"
+        },
+        {
+          "level": "h2",
+          "text": "Company Brain: capture context at scale"
+        },
+        {
+          "level": "h3",
+          "text": "Step 1: Build your business to be an &#8220;open context&#8221;"
+        },
+        {
+          "level": "h3",
+          "text": "Step 2: Converge all the work to film decisions live"
+        },
+        {
+          "level": "h3",
+          "text": "Step 3. AI execution layer after Company Brain comes online"
+        },
+        {
+          "level": "h2",
+          "text": "A new way to scale with full context"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "AI for Project Management: How to Build an AI Stack That Works"
+        },
+        {
+          "level": "h3",
+          "text": "Claude Code Prompts: 25 Copy-Ready Prompts and How to Write Your Own"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "ai-powered-project-execution",
+      "route": "/blog/ai-powered-project-execution",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/ai-powered-project-execution",
+      "sourceTitle": "A Project Manager&#039;s Guide to AI-Powered Project Execution",
+      "headline": "From Chaos to Clarity: A Project Manager's Guide to AI-Powered Execution",
+      "description": "Discover how AI-powered project execution helps project managers eliminate chaos, automate workflows, and drive strategic outcomes at scale.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "From Chaos to Clarity: A Project Manager's Guide to AI-Powered Execution"
+        },
+        {
+          "level": "h2",
+          "text": "The Reality of Modern Project Management"
+        },
+        {
+          "level": "h2",
+          "text": "The Hidden Tax of Traditional Project Management"
+        },
+        {
+          "level": "h2",
+          "text": "How AI Transforms Project Execution"
+        },
+        {
+          "level": "h3",
+          "text": "Automated Intelligence, Not Just Automation"
+        },
+        {
+          "level": "h3",
+          "text": "The Power of Centralized Collaboration"
+        },
+        {
+          "level": "h2",
+          "text": "The Practical Impact: Three Features That Changed Everything"
+        },
+        {
+          "level": "h3",
+          "text": "1. Integrated Chat with AI Task Creation"
+        },
+        {
+          "level": "h3",
+          "text": "2. Tasks in Multiple Lists"
+        },
+        {
+          "level": "h3",
+          "text": "3. AI Standup Reports"
+        },
+        {
+          "level": "h2",
+          "text": "Building Momentum Instead of Managing Chaos"
+        },
+        {
+          "level": "h3",
+          "text": "Real-World Example: Pricing and Packaging Projects"
+        },
+        {
+          "level": "h2",
+          "text": "The Competitive Advantage of AI-Powered Execution"
+        },
+        {
+          "level": "h2",
+          "text": "What This Means for Project Managers"
+        },
+        {
+          "level": "h2",
+          "text": "See AI Project Execution in Action"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management vs Task Management: What’s the Difference?"
+        },
+        {
+          "level": "h3",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h3",
+          "text": "Spreadsheet Project Management: How to Run Projects in a Spreadsheet (and When to Move On)"
+        },
+        {
+          "level": "h2",
+          "text": "Receive the latest WriteClick Newsletter updates."
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "project-management-vs-task-management-difference",
+      "route": "/blog/project-management-vs-task-management-difference",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/project-management-vs-task-management-difference",
+      "sourceTitle": "Task Management vs Project Management: The Real Difference",
+      "headline": "Project Management vs Task Management: What’s the Difference?",
+      "description": "Task management tracks how work gets done. Project management tracks whether it adds up. Use the single-owner test to tell which works best.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "Project Management vs Task Management: What’s the Difference?"
+        },
+        {
+          "level": "h2",
+          "text": "What Is the Difference Between Task Management and Project Management?"
+        },
+        {
+          "level": "h2",
+          "text": "What Is Task Management?"
+        },
+        {
+          "level": "h2",
+          "text": "What Is Project Management?"
+        },
+        {
+          "level": "h2",
+          "text": "Project vs. Task: How Do You Tell Them Apart?"
+        },
+        {
+          "level": "h3",
+          "text": "Why size is the wrong test"
+        },
+        {
+          "level": "h3",
+          "text": "The single-owner test"
+        },
+        {
+          "level": "h3",
+          "text": "Six pieces of work, classified"
+        },
+        {
+          "level": "h3",
+          "text": "When does a task become a project?"
+        },
+        {
+          "level": "h2",
+          "text": "The Completion Illusion: Why Teams Miss Deadlines When Every Task Is Done"
+        },
+        {
+          "level": "h2",
+          "text": "When Is Task Management Enough, and When Do You Need Project Management?"
+        },
+        {
+          "level": "h3",
+          "text": "Where does work management fit?"
+        },
+        {
+          "level": "h2",
+          "text": "Common Mistakes When Teams Mix Up Tasks and Projects"
+        },
+        {
+          "level": "h2",
+          "text": "Task Management Software vs. Project Management Software: What the Labels Mean"
+        },
+        {
+          "level": "h2",
+          "text": "How ClickUp Handles Tasks and Projects in One Place"
+        },
+        {
+          "level": "h3",
+          "text": "Plan the launch in a List with owned tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Link the handoffs with dependencies and a milestone"
+        },
+        {
+          "level": "h3",
+          "text": "Ask Brain² what's holding up the launch"
+        },
+        {
+          "level": "h3",
+          "text": "Hand routine follow-ups to a Super Agent"
+        },
+        {
+          "level": "h3",
+          "text": "Track the project on a Dashboard or an Artifact"
+        },
+        {
+          "level": "h3",
+          "text": "Where it taps out"
+        },
+        {
+          "level": "h2",
+          "text": "Task Management vs. Project Management: The Bottom Line"
+        },
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "Can one person manage a project?"
+        },
+        {
+          "level": "h3",
+          "text": "When should you use subtasks instead of a separate project?"
+        },
+        {
+          "level": "h3",
+          "text": "How do you measure project success beyond completed tasks?"
+        },
+        {
+          "level": "h3",
+          "text": "Are project phases the same as process groups?"
+        },
+        {
+          "level": "h3",
+          "text": "What is the difference between a project manager and a task manager?"
+        },
+        {
+          "level": "h3",
+          "text": "Start using ClickUp today"
+        },
+        {
+          "level": "h2",
+          "text": "Recent Articles"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management vs Task Management: What’s the Difference?"
+        },
+        {
+          "level": "h3",
+          "text": "Spreadsheet Project Management: How to Run Projects in a Spreadsheet (and When to Move On)"
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "ai-super-agents-improve-project-management",
+      "route": "/blog/ai-super-agents-improve-project-management",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/ai-super-agents-improve-project-management",
+      "sourceTitle": "How AI Super Agents Improve Project Management Execution",
+      "headline": "How AI Super Agents Improve Project Management Execution",
+      "description": "AI agents for project management improve execution when they own a handoff. Six steps, three examples, and where ClickUp Super Agents fit.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "How AI Super Agents Improve Project Management Execution"
+        },
+        {
+          "level": "h2",
+          "text": "What Are AI Agents for Project Management?"
+        },
+        {
+          "level": "h2",
+          "text": "Why AI Agents Improve Execution More Than Planning"
+        },
+        {
+          "level": "h3",
+          "text": "Status updates stop depending on memory"
+        },
+        {
+          "level": "h3",
+          "text": "Handoffs get picked up the same day"
+        },
+        {
+          "level": "h3",
+          "text": "Dependency risks surface while there is time to act"
+        },
+        {
+          "level": "h3",
+          "text": "Meeting decisions turn into assigned tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Stakeholders get answers without pinging the project manager"
+        },
+        {
+          "level": "h3",
+          "text": "The handoff test: why some agent pilots get canceled"
+        },
+        {
+          "level": "h2",
+          "text": "Which Type of AI Agent Fits Your Project Workflow?"
+        },
+        {
+          "level": "h3",
+          "text": "General-purpose AI assistants"
+        },
+        {
+          "level": "h3",
+          "text": "Integration-based agent builders"
+        },
+        {
+          "level": "h3",
+          "text": "Workspace-native agents inside the project tool"
+        },
+        {
+          "level": "h2",
+          "text": "What Does an AI Agent Need Before It Can Run a Project Workflow?"
+        },
+        {
+          "level": "h2",
+          "text": "How to Use AI Agents for Project Management in Six Steps"
+        },
+        {
+          "level": "h3",
+          "text": "Step 1: Map the handoffs where work waits"
+        },
+        {
+          "level": "h3",
+          "text": "Step 2: Write the agent’s job description"
+        },
+        {
+          "level": "h3",
+          "text": "Step 3: Choose the trigger"
+        },
+        {
+          "level": "h3",
+          "text": "Step 4: Set permissions and approval checkpoints"
+        },
+        {
+          "level": "h3",
+          "text": "Step 5: Run a two-week pilot against a baseline"
+        },
+        {
+          "level": "h3",
+          "text": "Step 6: Review the agent’s log every week"
+        },
+        {
+          "level": "h2",
+          "text": "Examples of AI Agents in Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Weekly status agent for a 12-person marketing team"
+        },
+        {
+          "level": "h3",
+          "text": "QA handoff agent for a six-engineer product squad"
+        },
+        {
+          "level": "h3",
+          "text": "Intake agent for a client services agency"
+        },
+        {
+          "level": "h2",
+          "text": "How to Keep Project Agents Useful After the First Month"
+        },
+        {
+          "level": "h2",
+          "text": "How to Set Up a Project Handoff Agent With ClickUp Super Agents"
+        },
+        {
+          "level": "h3",
+          "text": "Write the agent’s instructions and attach the ownership table"
+        },
+        {
+          "level": "h3",
+          "text": "Add the trigger"
+        },
+        {
+          "level": "h3",
+          "text": "Limit tools and knowledge"
+        },
+        {
+          "level": "h3",
+          "text": "Turn on memory for corrections"
+        },
+        {
+          "level": "h3",
+          "text": "Review the agent’s activity every week"
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "project-management-spreadsheet",
+      "route": "/blog/project-management-spreadsheet",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/project-management-spreadsheet",
+      "sourceTitle": "Project Management Spreadsheet: Setup, Templates, Limits",
+      "headline": "Spreadsheet Project Management: How to Run Projects in a Spreadsheet (and When to Move On)",
+      "description": "Build a project management spreadsheet that holds up: the columns to include, 5 sheet types, 6 tools compared, and when to move on.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "Spreadsheet Project Management: How to Run Projects in a Spreadsheet (and When to Move On)"
+        },
+        {
+          "level": "h2",
+          "text": "Why Do Teams Still Run Projects in Spreadsheets?"
+        },
+        {
+          "level": "h2",
+          "text": "What Should a Project Management Spreadsheet Include?"
+        },
+        {
+          "level": "h2",
+          "text": "How to Build a Project Management Spreadsheet"
+        },
+        {
+          "level": "h3",
+          "text": "Step 1: List deliverables before tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Step 2: Lock the header row and the columns"
+        },
+        {
+          "level": "h3",
+          "text": "Step 3: Turn free text into dropdowns"
+        },
+        {
+          "level": "h3",
+          "text": "Step 4: Add dates and dependency checks"
+        },
+        {
+          "level": "h3",
+          "text": "Step 5: Add a visual layer"
+        },
+        {
+          "level": "h3",
+          "text": "Step 6: Set a weekly review and one owner per row"
+        },
+        {
+          "level": "h2",
+          "text": "Five Project Management Spreadsheets Worth Building"
+        },
+        {
+          "level": "h3",
+          "text": "1. Task tracker"
+        },
+        {
+          "level": "h3",
+          "text": "2. Gantt-style timeline"
+        },
+        {
+          "level": "h3",
+          "text": "3. RACI matrix"
+        },
+        {
+          "level": "h3",
+          "text": "4. Project budget sheet"
+        },
+        {
+          "level": "h3",
+          "text": "5. Risk register"
+        },
+        {
+          "level": "h2",
+          "text": "Where Does Spreadsheet Project Management Break?"
+        },
+        {
+          "level": "h3",
+          "text": "Use a second regular editor as a process check"
+        },
+        {
+          "level": "h2",
+          "text": "Project Management Software vs. Excel: What Actually Changes?"
+        },
+        {
+          "level": "h2",
+          "text": "Spreadsheet Tools for Project Management, Compared"
+        },
+        {
+          "level": "h3",
+          "text": "How we review software at ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "1. Microsoft Excel (Best for calculation-heavy project plans)"
+        },
+        {
+          "level": "h3",
+          "text": "2. Google Sheets (Best for collaborative project trackers)"
+        },
+        {
+          "level": "h3",
+          "text": "3. Smartsheet (Best for spreadsheet-style project scheduling with dependencies)"
+        },
+        {
+          "level": "h3",
+          "text": "4. ClickUp Sheets (Best for spreadsheet calculations alongside ClickUp tasks)"
+        },
+        {
+          "level": "h3",
+          "text": "5. Airtable (Best for relational project tracking)"
+        },
+        {
+          "level": "h3",
+          "text": "6. Zoho Sheet (Best for teams already using Zoho)"
+        },
+        {
+          "level": "h2",
+          "text": "5 Spreadsheet Project Management Mistakes"
+        },
+        {
+          "level": "h3",
+          "text": "1. Letting status be free text"
+        },
+        {
+          "level": "h3",
+          "text": "2. Sharing ownership on a row"
+        },
+        {
+          "level": "h3",
+          "text": "3. Emailing copies of the file"
+        },
+        {
+          "level": "h3",
+          "text": "4. Building the dashboard before the data is current"
+        }
+      ]
+    },
+    {
+      "type": "articles",
+      "slug": "context-switching",
+      "route": "/blog/context-switching",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/blog/context-switching",
+      "sourceTitle": "Context Switching: What Does Switching Tasks Cost Your Team?",
+      "headline": "How Context Switching Kills Productivity ( + How to Reduce It)",
+      "description": "Discover how context switching drains focus and productivity, why it happens, and practical ways to minimize it with ClickUp.",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Knowledge Management"
+        },
+        {
+          "level": "h3",
+          "text": "Communication"
+        },
+        {
+          "level": "h1",
+          "text": "How Context Switching Kills Productivity ( + How to Reduce It)"
+        },
+        {
+          "level": "h2",
+          "text": "What Is Context Switching?"
+        },
+        {
+          "level": "h3",
+          "text": "Types of context switching"
+        },
+        {
+          "level": "h3",
+          "text": "Real-world context switching examples"
+        },
+        {
+          "level": "h2",
+          "text": "Why Context Switching Hurts Productivity"
+        },
+        {
+          "level": "h3",
+          "text": "The cognitive cost of task switching"
+        },
+        {
+          "level": "h3",
+          "text": "Emotional and energy drain"
+        },
+        {
+          "level": "h3",
+          "text": "Impact on team collaboration"
+        },
+        {
+          "level": "h2",
+          "text": "5 Common Causes of Context Switching"
+        },
+        {
+          "level": "h3",
+          "text": "Notification overload"
+        },
+        {
+          "level": "h3",
+          "text": "Unstructured meetings"
+        },
+        {
+          "level": "h3",
+          "text": "Unclear priorities"
+        },
+        {
+          "level": "h3",
+          "text": "Fragmented communication platforms"
+        },
+        {
+          "level": "h3",
+          "text": "AI tool sprawl"
+        },
+        {
+          "level": "h2",
+          "text": "How to Reduce Context Switching at Work"
+        },
+        {
+          "level": "h3",
+          "text": "Strategy #1: Centralize work in one platform"
+        },
+        {
+          "level": "h3",
+          "text": "Strategy #2: Time blocking and focus modes"
+        },
+        {
+          "level": "h3",
+          "text": "Strategy #3: Clear task prioritization"
+        },
+        {
+          "level": "h3",
+          "text": "Strategy #4: Async communication"
+        },
+        {
+          "level": "h2",
+          "text": "How ClickUp Helps Minimize Context Switching"
+        },
+        {
+          "level": "h3",
+          "text": "Keep context inside the task"
+        },
+        {
+          "level": "h3",
+          "text": "Pick work back up without re-reading everything"
+        },
+        {
+          "level": "h3",
+          "text": "Keep AI in the same workspace rhythm"
+        },
+        {
+          "level": "h3",
+          "text": "Let conversation and execution live together"
+        },
+        {
+          "level": "h2",
+          "text": "Measuring the Impact"
+        },
+        {
+          "level": "h3",
+          "text": "Time spent in focus mode"
+        },
+        {
+          "level": "h3",
+          "text": "Meeting reduction rate"
+        },
+        {
+          "level": "h3",
+          "text": "Task turnaround time"
+        },
+        {
+          "level": "h2",
+          "text": "Piece Work Back Together With ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions (FAQ)"
+        },
+        {
+          "level": "h3",
+          "text": "What’s the difference between multitasking and context switching?"
+        },
+        {
+          "level": "h3",
+          "text": "How much productivity is lost to context switching?"
+        }
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "type": "customers",
+      "slug": "cartoon-network",
+      "route": "/customers/cartoon-network",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/cartoon-network",
+      "sourceTitle": "Cartoon Network Customer Story | ClickUp™",
+      "headline": "Cartoon Network doubles output in 50% less time with ClickUp",
+      "description": "“My role is focused on strategy and planning, which is why I like ClickUp so much. I have to make sure everything is organized and that I know who is doing what, and I needed ClickUp to make that work.”",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Cartoon Network doubles output in 50% less time with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "50% decrease"
+        },
+        {
+          "level": "h3",
+          "text": "A 2X increase"
+        },
+        {
+          "level": "h3",
+          "text": "2,000+ assets"
+        },
+        {
+          "level": "h2",
+          "text": "Duplicate work causes headaches for fast-moving team"
+        },
+        {
+          "level": "h3",
+          "text": "Sarah Lively Director of Social Media at Cartoon Network"
+        },
+        {
+          "level": "h2",
+          "text": "The Solution with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "One source of truth aligns teams and boosts productivity"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time collaboration to boost efficiency and save time"
+        },
+        {
+          "level": "h3",
+          "text": "Sarah Lively Director of Social Media at Cartoon Network"
+        },
+        {
+          "level": "h3",
+          "text": "2. Flexible ways of viewing work accommodate each team’s preference"
+        },
+        {
+          "level": "h3",
+          "text": "Sarah Lively Director of Social Media at Cartoon Network"
+        },
+        {
+          "level": "h3",
+          "text": "3. Real-time insights into the Social Media team's workload and effectiveness"
+        },
+        {
+          "level": "h3",
+          "text": "Sarah Lively Director of Social Media at Cartoon Network"
+        },
+        {
+          "level": "h2",
+          "text": "Sights set on ClickUp expansion"
+        },
+        {
+          "level": "h2",
+          "text": "Curious to explore more?"
+        },
+        {
+          "level": "h3",
+          "text": "Want results like this?"
+        },
+        {
+          "level": "h3",
+          "text": "Check out more stories."
+        },
+        {
+          "level": "h3",
+          "text": "Join a group demo"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "miami-university",
+      "route": "/customers/miami-university",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/miami-university",
+      "sourceTitle": "Miami University Customer Story | ClickUp™",
+      "headline": "How Miami University manages 200+ student events a year with ClickUp",
+      "description": "“Everybody had their own communication style and preferences when it came to event planning, whether it was to send an email, walk into someone’s office, or create a Google Doc or Sheet. I’d consistently coach our team on our Google Docs habits, because we would create a new one for every meeting and it was difficult to manage.”",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How Miami University manages 200+ student events a year with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "98% success"
+        },
+        {
+          "level": "h3",
+          "text": "200+ programs"
+        },
+        {
+          "level": "h3",
+          "text": "19,107 students"
+        },
+        {
+          "level": "h2",
+          "text": "Newly hybrid team needed to keep career development programs organized and transparent"
+        },
+        {
+          "level": "h3",
+          "text": "Michael Turner Associate Director, Career Communities at Miami University"
+        },
+        {
+          "level": "h2",
+          "text": "The Solution with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Create a centralized work hub to improve transparency and student outcom"
+        },
+        {
+          "level": "h3",
+          "text": "Michael Turner Associate Director, Career Communities at Miami University"
+        },
+        {
+          "level": "h3",
+          "text": "1. Build and track departmental activities in one place"
+        },
+        {
+          "level": "h3",
+          "text": "2. Boost team efficiency with clear, consistent processes"
+        },
+        {
+          "level": "h3",
+          "text": "3. Create workload transparency and visibility for leadership"
+        },
+        {
+          "level": "h3",
+          "text": "4. Gather deeper insights into the departmental impact on students"
+        },
+        {
+          "level": "h3",
+          "text": "Michael Turner Associate Director, Career Communities at Miami University"
+        },
+        {
+          "level": "h2",
+          "text": "What's next for Miami University's Career Center"
+        },
+        {
+          "level": "h3",
+          "text": "Unleashing knowledge and student potential"
+        },
+        {
+          "level": "h2",
+          "text": "Curious to explore more?"
+        },
+        {
+          "level": "h3",
+          "text": "Want results like this?"
+        },
+        {
+          "level": "h3",
+          "text": "Check out more stories."
+        },
+        {
+          "level": "h3",
+          "text": "Join a group demo"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "lids",
+      "route": "/customers/lids",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/lids",
+      "sourceTitle": "Lids Customer Story | ClickUp™",
+      "headline": "How Lids brings retail stores to life",
+      "description": "“Before ClickUp, we had excessive back-and-forth emails, too many meetings, and we lacked a consistent way of working between teams.”",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How Lids brings retail stores to life"
+        },
+        {
+          "level": "h3",
+          "text": "66% increase"
+        },
+        {
+          "level": "h3",
+          "text": "100+ hours"
+        },
+        {
+          "level": "h3",
+          "text": "25 stores"
+        },
+        {
+          "level": "h2",
+          "text": "Disjointed processes slowed retail store expansion"
+        },
+        {
+          "level": "h3",
+          "text": "Molly Quella Project Manager, Store Planning, Lids"
+        },
+        {
+          "level": "h2",
+          "text": "The Solution with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Lids leverages new cross-team collaboration to keep store openings on track"
+        },
+        {
+          "level": "h3",
+          "text": "Molly Quella Project Manager, Store Planning, Lids"
+        },
+        {
+          "level": "h3",
+          "text": "1. More effective communication slashes administration time"
+        },
+        {
+          "level": "h3",
+          "text": "2. Centralized communication simplifies vendor collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "3. Improved inventory management means more accurate budgets, faster"
+        },
+        {
+          "level": "h3",
+          "text": "4. Faster workflow solutions achieved with expert support from ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Molly Quella Project Manager, Store Planning, Lids"
+        },
+        {
+          "level": "h2",
+          "text": "What's next for Lids"
+        },
+        {
+          "level": "h3",
+          "text": "Scalable new efficiencies drive more effective expansion"
+        },
+        {
+          "level": "h2",
+          "text": "Curious to explore more?"
+        },
+        {
+          "level": "h3",
+          "text": "Want results like this?"
+        },
+        {
+          "level": "h3",
+          "text": "Check out more stories."
+        },
+        {
+          "level": "h3",
+          "text": "Join a group demo"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "finastra",
+      "route": "/customers/finastra",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/finastra",
+      "sourceTitle": "Finastra Customer Story | ClickUp™",
+      "headline": "How Finastra boosts business performance with ClickUp",
+      "description": "\"The fragmented structure made it difficult for senior leadership to gain visibility into what GTM activities were taking place at any given time, and for which business unit. Imagine 200 slides of marketing plans that are outdated the second we produce it.\"",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How Finastra boosts business performance with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "30% increase"
+        },
+        {
+          "level": "h3",
+          "text": "40% growth"
+        },
+        {
+          "level": "h3",
+          "text": "Innovative journeys"
+        },
+        {
+          "level": "h2",
+          "text": "Fragmented GTM planning obstructed go-to-market visibility"
+        },
+        {
+          "level": "h3",
+          "text": "Joerg Klueckmann VP of Marketing at Finastra"
+        },
+        {
+          "level": "h2",
+          "text": "The Solution with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Unify and align GTM teams to boost performance"
+        },
+        {
+          "level": "h3",
+          "text": "Create consistent data inputs across GTM activities with time-saving templates"
+        },
+        {
+          "level": "h3",
+          "text": "Customize views based on geographical regions and business units"
+        },
+        {
+          "level": "h3",
+          "text": "DARIA GÎRJU Digital Demand Gen Lead at Finastra"
+        },
+        {
+          "level": "h3",
+          "text": "Executive visibility with customized dashboards"
+        },
+        {
+          "level": "h2",
+          "text": "What's next for Finastra"
+        },
+        {
+          "level": "h3",
+          "text": "Working as a team toward a common goal"
+        },
+        {
+          "level": "h3",
+          "text": "Joerg Klueckmann VP of Marketing at Finastra"
+        },
+        {
+          "level": "h2",
+          "text": "Curious to explore more?"
+        },
+        {
+          "level": "h3",
+          "text": "Want results like this?"
+        },
+        {
+          "level": "h3",
+          "text": "Check out more stories."
+        },
+        {
+          "level": "h3",
+          "text": "Join a group demo"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "seismic",
+      "route": "/customers/seismic",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/seismic",
+      "sourceTitle": "How Seismic Built 30 AI Agents in 30 Days with ClickUp",
+      "headline": "How Seismic Runs an AI Workforce Across 8 Departments",
+      "description": "I was prepping for a meeting and asked ClickUp Brain who my power users were and which teams' usage had jumped. In seconds, it told me our growth marketing team grew engagement 140% from February to May. That's a stat we might never have surfaced otherwise.",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How Seismic Runs an AI Workforce Across 8 Departments"
+        },
+        {
+          "level": "h3",
+          "text": "30 AI agents built in 30 days"
+        },
+        {
+          "level": "h3",
+          "text": "8 departments on ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "20 hours of manual work cut in a month"
+        },
+        {
+          "level": "h2",
+          "text": "A lot of exports for one answer"
+        },
+        {
+          "level": "h3",
+          "text": "Mariah Wilcox Chief of Staff to the CBO & CMO, Seismic"
+        },
+        {
+          "level": "h3",
+          "text": "Mariah Wilcox Chief of Staff to the CBO & CMO, Seismic"
+        },
+        {
+          "level": "h2",
+          "text": "The afternoon Seismic built ten agents"
+        },
+        {
+          "level": "h3",
+          "text": "Mariah Wilcox Chief of Staff to the CBO & CMO, Seismic"
+        },
+        {
+          "level": "h2",
+          "text": "Why ClickUp has a waiting list inside Seismic"
+        },
+        {
+          "level": "h3",
+          "text": "Mariah Wilcox Chief of Staff to the CBO & CMO, Seismic"
+        },
+        {
+          "level": "h2",
+          "text": "When Aura calls ClickUp's agent"
+        },
+        {
+          "level": "h2",
+          "text": "An outcome no demo could have shown"
+        },
+        {
+          "level": "h3",
+          "text": "Get these results for your team"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "bell-direct",
+      "route": "/customers/bell-direct",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/bell-direct",
+      "sourceTitle": "Bell Direct Boosted Operational Efficiency by 20% With ClickUp’s Super Agents",
+      "headline": "How Bell Direct Boosted Operational Efficiency by 20% with ClickUp’s Super Agents",
+      "description": "“Before ClickUp, a lot of our processes were manual, and information was scattered across different platforms. We needed a workflow tool to help triage our work.”",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How Bell Direct Boosted Operational Efficiency by 20% with ClickUp’s Super Agents"
+        },
+        {
+          "level": "h3",
+          "text": "20% boost in operational efficiency"
+        },
+        {
+          "level": "h3",
+          "text": "2 FTEs' work handled by Super Agents"
+        },
+        {
+          "level": "h3",
+          "text": "800+ emails triaged daily in real time"
+        },
+        {
+          "level": "h2",
+          "text": "When work about work became a blocker"
+        },
+        {
+          "level": "h3",
+          "text": "Jonathan Tan Operations Manager, Bell Direct"
+        },
+        {
+          "level": "h2",
+          "text": "One AI workspace, infinite possibilities"
+        },
+        {
+          "level": "h3",
+          "text": "An AI Agent that’s actually on the team"
+        },
+        {
+          "level": "h3",
+          "text": "Jonathan Tan Operations Manager, Bell Direct"
+        },
+        {
+          "level": "h2",
+          "text": "When AI actually delivers on its promises"
+        },
+        {
+          "level": "h3",
+          "text": "Jonathan Tan Operations Manager, Bell Direct"
+        },
+        {
+          "level": "h3",
+          "text": "Get these results for your team"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "ovative-group",
+      "route": "/customers/ovative-group",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/ovative-group",
+      "sourceTitle": "From Work Sprawl to Clarity: How Ovative Group Scaled Smarter with ClickUp",
+      "headline": "From Work Sprawl to Clarity: How Ovative Group Scaled Smarter with ClickUp",
+      "description": "\"We were using a bunch of different tools that didn’t really talk to each other…Keeping track of tasks, projects, and team updates was a struggle. The sprawling work made it harder for us to stay aligned—and that’s not great when you’re trying to deliver top-notch results\"",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "From Work Sprawl to Clarity: How Ovative Group Scaled Smarter with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "30% increase in team efficiency"
+        },
+        {
+          "level": "h3",
+          "text": "Enterprise-grade security features"
+        },
+        {
+          "level": "h3",
+          "text": "50% reduction in ad build errors,"
+        },
+        {
+          "level": "h2",
+          "text": "Ovative sought to scale without slowing down"
+        },
+        {
+          "level": "h3",
+          "text": "Scott Dyer Senior Director of IT, Ovative Group"
+        },
+        {
+          "level": "h2",
+          "text": "A Converged AI Workspace, built for growth"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time visibility and alignment"
+        },
+        {
+          "level": "h3",
+          "text": "Automating away process sprawl"
+        },
+        {
+          "level": "h3",
+          "text": "Secure and scalable foundation"
+        },
+        {
+          "level": "h3",
+          "text": "Scott Dyer Senior Director of IT, Ovative Group"
+        },
+        {
+          "level": "h2",
+          "text": "Ovative works smarter and drives stronger outcomes for clients"
+        },
+        {
+          "level": "h3",
+          "text": "Scott Dyer Senior Director of IT, Ovative Group"
+        },
+        {
+          "level": "h2",
+          "text": "Curious to explore more?"
+        },
+        {
+          "level": "h3",
+          "text": "Want results like this?"
+        },
+        {
+          "level": "h3",
+          "text": "Check out more stories."
+        },
+        {
+          "level": "h3",
+          "text": "Join a group demo"
+        }
+      ]
+    },
+    {
+      "type": "customers",
+      "slug": "vaynerx",
+      "route": "/customers/vaynerx",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/customers/vaynerx",
+      "sourceTitle": "How VaynerX Runs Creative at Scale with ClickUp",
+      "headline": "How VaynerX Built a Creative Engine for Nearly 2,000 People Moving at the Speed of Culture",
+      "description": "“Before ClickUp, reviews meant back-and-forth meetings, and it could take days. Now clients review in the task and get notified, so feedback comes back instantaneously.”",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "How VaynerX Built a Creative Engine for Nearly 2,000 People Moving at the Speed of Culture"
+        },
+        {
+          "level": "h2",
+          "text": "The shift, at a glance"
+        },
+        {
+          "level": "h3",
+          "text": "Days Become Seconds"
+        },
+        {
+          "level": "h3",
+          "text": "Clients Inside the Work"
+        },
+        {
+          "level": "h3",
+          "text": "One Workspace"
+        },
+        {
+          "level": "h2",
+          "text": "Picture this:"
+        },
+        {
+          "level": "h2",
+          "text": "An agency the size of a small city"
+        },
+        {
+          "level": "h2",
+          "text": "Clients inside the work"
+        },
+        {
+          "level": "h3",
+          "text": "Mika Nagashima SVP of Connected Systems, VaynerX"
+        },
+        {
+          "level": "h2",
+          "text": "Open enough to collaborate. Locked down enough to trust."
+        },
+        {
+          "level": "h2",
+          "text": "What every piece of creative actually costs"
+        },
+        {
+          "level": "h2",
+          "text": "A creative operation, rewired"
+        },
+        {
+          "level": "h3",
+          "text": "Mika Nagashima SVP of Connected Systems, VaynerX"
+        },
+        {
+          "level": "h3",
+          "text": "Get these results for your team"
+        }
+      ]
+    }
+  ],
+  "integrations": [
+    {
+      "type": "integrations",
+      "slug": "slack",
+      "route": "/integrations/slack",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/slack",
+      "sourceTitle": "Project Management Software with Slack Integration | ClickUp",
+      "headline": "Boost Productivity with ClickUp's Built-in Slack Integration",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Boost Productivity with ClickUp's Built-in Slack Integration"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from Slack"
+        },
+        {
+          "level": "h3",
+          "text": "Stay updated in real-time"
+        },
+        {
+          "level": "h3",
+          "text": "Simplify team collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Perfect for every team enhancing communication and productivity"
+        },
+        {
+          "level": "h3",
+          "text": "Development Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Operations Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Slack + ClickUp and streamline your workflow"
+        }
+      ],
+      "name": "Slack",
+      "image": "/assets/images/integrations-slack.svg",
+      "summary": "Create and update ClickUp Tasks from Slack messages, unfurl links with rich details and actions, and receive real-time task updates in Slack channels."
+    },
+    {
+      "type": "integrations",
+      "slug": "github",
+      "route": "/integrations/github",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/github",
+      "sourceTitle": "Project Management Software with Github Integration | ClickUp™",
+      "headline": "Use GitHub without leaving ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Use GitHub without leaving ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "What is GitHub?"
+        },
+        {
+          "level": "h2",
+          "text": "Using Github in ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Link pull requests, commits, and branches to Github tasks"
+        },
+        {
+          "level": "h2",
+          "text": "See Github activity on tasks and in Inbox"
+        },
+        {
+          "level": "h2",
+          "text": "Manage commits, pull requests, and branches."
+        },
+        {
+          "level": "h2",
+          "text": "Update task statuses from GitHub"
+        }
+      ],
+      "name": "GitHub",
+      "image": "/assets/images/integrations-github.png",
+      "summary": "Sync commits, branches, pull requests, and issues between GitHub and ClickUp to track development progress without switching tools."
+    },
+    {
+      "type": "integrations",
+      "slug": "gitlab",
+      "route": "/integrations/gitlab",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/gitlab",
+      "sourceTitle": "GitLab Integration with ClickUp™",
+      "headline": "Streamline DevOps with GitLab in ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Streamline DevOps with GitLab in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Automate Task Creation"
+        },
+        {
+          "level": "h3",
+          "text": "Track DevOps Progress"
+        },
+        {
+          "level": "h3",
+          "text": "Enhance Team Collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for Development Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Development → QA"
+        },
+        {
+          "level": "h3",
+          "text": "Development → Product Management"
+        },
+        {
+          "level": "h3",
+          "text": "Development → Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Connect GitLab + ClickUp for seamless DevOps"
+        }
+      ],
+      "name": "GitLab",
+      "image": "/assets/images/integrations-gitlab.svg",
+      "summary": "Link GitLab commits, branches, pull requests, and issues with ClickUp Tasks for real-time visibility and streamlined development."
+    },
+    {
+      "type": "integrations",
+      "slug": "webhooks",
+      "route": "/integrations/webhooks",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/webhooks",
+      "sourceTitle": "Webhooks Integration with ClickUp",
+      "headline": "Automate Your Workflow with Webhooks in ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Automate Your Workflow with Webhooks in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Instant Notifications"
+        },
+        {
+          "level": "h3",
+          "text": "Seamless Integration"
+        },
+        {
+          "level": "h3",
+          "text": "Real-Time Data Sync"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for Teams Needing Instant Updates"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "IT & Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Customer Support"
+        },
+        {
+          "level": "h3",
+          "text": "Streamline Workflows with ClickUp Webhooks"
+        }
+      ],
+      "name": "Webhooks",
+      "image": "/assets/images/integrations-webhooks.svg",
+      "summary": "Send real-time ClickUp data to external apps and services by triggering automated workflows through Webhooks."
+    },
+    {
+      "type": "integrations",
+      "slug": "hubspot",
+      "route": "/integrations/hubspot",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/hubspot",
+      "sourceTitle": "Project Management Software with HubSpot Integration | ClickUp™",
+      "headline": "Streamline Workflows with ClickUp and HubSpot",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Streamline Workflows with ClickUp and HubSpot"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from HubSpot"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time visibility across platforms"
+        },
+        {
+          "level": "h3",
+          "text": "Automate task updates"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Empower Teams Across Your Organization"
+        },
+        {
+          "level": "h3",
+          "text": "Sales → Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Customer Success → Development"
+        },
+        {
+          "level": "h3",
+          "text": "Connect HubSpot + ClickUp for Seamless Collaboration"
+        }
+      ],
+      "name": "HubSpot",
+      "image": "/assets/images/integrations-hubspot.svg",
+      "summary": "Sync CRM data, tickets, and properties between ClickUp and HubSpot to track pipeline progress and manage projects seamlessly."
+    },
+    {
+      "type": "integrations",
+      "slug": "everhour",
+      "route": "/integrations/everhour",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/everhour",
+      "sourceTitle": "Everhour Integration with ClickUp | ClickUp™",
+      "headline": "Seamless Time Tracking with Everhour and ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Seamless Time Tracking with Everhour and ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Track time directly in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Budget and estimate management"
+        },
+        {
+          "level": "h3",
+          "text": "Automated reporting and payroll"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Designed for teams optimizing time and resources"
+        },
+        {
+          "level": "h3",
+          "text": "Project Managers"
+        },
+        {
+          "level": "h3",
+          "text": "Finance Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Operations Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Everhour + ClickUp for ultimate efficiency"
+        }
+      ],
+      "name": "Everhour",
+      "image": "/assets/images/integrations-everhour.svg",
+      "summary": "Track time on ClickUp Tasks, generate reports, and manage budgets with Everhour’s integrated time-tracking."
+    },
+    {
+      "type": "integrations",
+      "slug": "toggl",
+      "route": "/integrations/toggl",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/toggl",
+      "sourceTitle": "Effortless Time Tracking with Toggl + ClickUp",
+      "headline": "Seamless Toggl time tracking in ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Seamless Toggl time tracking in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Start and stop tracking instantly"
+        },
+        {
+          "level": "h3",
+          "text": "Automatic task association"
+        },
+        {
+          "level": "h3",
+          "text": "Visualize tracked time"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for teams focused on efficiency"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Productivity Enhancement"
+        },
+        {
+          "level": "h3",
+          "text": "Team Coordination"
+        },
+        {
+          "level": "h3",
+          "text": "Unite Toggl and ClickUp for ultimate time management"
+        }
+      ],
+      "name": "Toggl",
+      "image": "/assets/images/integrations-toggl.svg",
+      "summary": "Log time directly from ClickUp Tasks using Toggl, ensuring accurate tracking and reporting across projects."
+    },
+    {
+      "type": "integrations",
+      "slug": "harvest",
+      "route": "/integrations/harvest",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/harvest",
+      "sourceTitle": "Harvest Time Tracking Integration | ClickUp",
+      "headline": "Automate Time Tracking with Harvest and ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Automate Time Tracking with Harvest and ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Track time directly in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time updates"
+        },
+        {
+          "level": "h3",
+          "text": "Effortless integration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Perfect for every team needing precise time management"
+        },
+        {
+          "level": "h3",
+          "text": "Project Managers"
+        },
+        {
+          "level": "h3",
+          "text": "Freelancers"
+        },
+        {
+          "level": "h3",
+          "text": "Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Harvest + ClickUp for seamless time management"
+        }
+      ],
+      "name": "Harvest",
+      "image": "/assets/images/integrations-harvest.svg",
+      "summary": "Connect ClickUp with Harvest to track time spent on Tasks and sync logged hours for invoicing and reporting."
+    },
+    {
+      "type": "integrations",
+      "slug": "cloud-storage-google-drive",
+      "route": "/integrations/cloud-storage-google-drive",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/cloud-storage-google-drive",
+      "sourceTitle": "Project Management Software with Google Drive Integration | ClickUp™",
+      "headline": "Google Drive Meets ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Google Drive Meets ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Attach Google Drive Files to Tasks"
+        },
+        {
+          "level": "h2",
+          "text": "Browse Your Personal and Team Drives without Leaving the Platform"
+        },
+        {
+          "level": "h2",
+          "text": "Create Google Files without Leaving ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Link Multiple Accounts"
+        },
+        {
+          "level": "h2",
+          "text": "Absolutely Unlimited Storage"
+        },
+        {
+          "level": "h2",
+          "text": "Looking for Another Cloud Storage Integration?"
+        }
+      ],
+      "name": "Google Drive",
+      "image": "/assets/images/integrations-cloud-storage-google-drive.svg",
+      "summary": "Attach, search, and preview Google Drive files directly in ClickUp Tasks, Docs, and Chat for seamless file access."
+    },
+    {
+      "type": "integrations",
+      "slug": "onedrive-cloud-storage",
+      "route": "/integrations/onedrive-cloud-storage",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/onedrive-cloud-storage",
+      "sourceTitle": "OneDrive Cloud Storage Integration | ClickUp™",
+      "headline": "Streamline File Management with OneDrive + ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Streamline File Management with OneDrive + ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Attach OneDrive files to ClickUp tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Centralized file storage"
+        },
+        {
+          "level": "h3",
+          "text": "Enhanced collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for teams needing seamless file access"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Remote Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Connect OneDrive + ClickUp for seamless file management"
+        }
+      ],
+      "name": "OneDrive",
+      "image": "/assets/images/integrations-onedrive-cloud-storage.svg",
+      "summary": "Attach and manage OneDrive files within ClickUp Tasks, Docs, and Chat to keep project assets organized."
+    },
+    {
+      "type": "integrations",
+      "slug": "dropbox-cloud-storage",
+      "route": "/integrations/dropbox-cloud-storage",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/dropbox-cloud-storage",
+      "sourceTitle": "Integrate Dropbox with ClickUp for Seamless Storage",
+      "headline": "Effortlessly Sync Dropbox Files with ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly Sync Dropbox Files with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Attach Dropbox Files Instantly"
+        },
+        {
+          "level": "h3",
+          "text": "Link Multiple Dropbox Accounts"
+        },
+        {
+          "level": "h3",
+          "text": "Create Files Directly in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Enhance Team Collaboration with Dropbox and ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Development Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Design Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Dropbox + ClickUp for Effortless File Management"
+        }
+      ],
+      "name": "Dropbox",
+      "image": "/assets/images/integrations-dropbox-cloud-storage.svg",
+      "summary": "Embed and preview Dropbox files in ClickUp Tasks, Docs, and Chat, keeping work files easily accessible."
+    },
+    {
+      "type": "integrations",
+      "slug": "outlook",
+      "route": "/integrations/outlook",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/outlook",
+      "sourceTitle": "Outlook Integration with ClickUp | Boost Productivity",
+      "headline": "Effortlessly Convert Outlook Emails to ClickUp Tasks",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly Convert Outlook Emails to ClickUp Tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Create ClickUp Tasks from Emails"
+        },
+        {
+          "level": "h3",
+          "text": "Attach Emails to Existing Tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Stay Organized and Efficient"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Enhance Team Collaboration Across Departments"
+        },
+        {
+          "level": "h3",
+          "text": "Sales → Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Management → Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Outlook with ClickUp for Seamless Task Management"
+        }
+      ],
+      "name": "Outlook",
+      "image": "/assets/images/integrations-outlook.svg",
+      "summary": "Convert Outlook emails into ClickUp Tasks or create new Tasks without leaving your inbox."
+    },
+    {
+      "type": "integrations",
+      "slug": "google-calendar-task-sync",
+      "route": "/integrations/google-calendar-task-sync",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/google-calendar-task-sync",
+      "sourceTitle": "Project Management Software with Google Calendar Integration | ClickUp™",
+      "headline": "Sync Google Calendar and ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Sync Google Calendar and ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "Instantly sync with Google Calendar."
+        },
+        {
+          "level": "h2",
+          "text": "Learn about ClickUp’s native calendar"
+        }
+      ],
+      "name": "Google Calendar",
+      "image": "/assets/images/integrations-google-calendar-task-sync.svg",
+      "summary": "Sync ClickUp Tasks with Google Calendar to manage schedules, track deadlines, and update events in real time."
+    },
+    {
+      "type": "integrations",
+      "slug": "zoom",
+      "route": "/integrations/zoom",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/zoom",
+      "sourceTitle": "Project Management Software with Zoom Integration | ClickUp",
+      "headline": "Effortlessly launch Zoom meetings from ClickUp tasks",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly launch Zoom meetings from ClickUp tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Start meetings instantly"
+        },
+        {
+          "level": "h3",
+          "text": "Keep context intact"
+        },
+        {
+          "level": "h3",
+          "text": "Stay organized and efficient"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for any team working remotely"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Remote Collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Productivity Enhancement"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Zoom + ClickUp for seamless remote teamwork"
+        }
+      ],
+      "name": "Zoom",
+      "image": "/assets/images/integrations-zoom.svg",
+      "summary": "Start and join Zoom meetings from ClickUp Tasks, Docs, and Chat with automatic meeting details and recordings."
+    },
+    {
+      "type": "integrations",
+      "slug": "bitbucket",
+      "route": "/integrations/bitbucket",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/bitbucket",
+      "sourceTitle": "Bitbucket Integration with ClickUp | ClickUp™",
+      "headline": "Manage Bitbucket Repositories from ClickUp — Effortlessly",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Manage Bitbucket Repositories from ClickUp — Effortlessly"
+        },
+        {
+          "level": "h3",
+          "text": "Collaborate on Code and Tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time Task Updates"
+        },
+        {
+          "level": "h3",
+          "text": "Integrated Workflows"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Designed for Development Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Developers → Project Managers"
+        },
+        {
+          "level": "h3",
+          "text": "Developers → QA"
+        },
+        {
+          "level": "h3",
+          "text": "Developers → Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Bitbucket + ClickUp for Unified Development"
+        }
+      ],
+      "name": "Bitbucket",
+      "image": "/assets/images/integrations-bitbucket.svg",
+      "summary": "Sync Bitbucket commits, branches, and pull requests with ClickUp Tasks for better visibility into development work."
+    },
+    {
+      "type": "integrations",
+      "slug": "sentry",
+      "route": "/integrations/sentry",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/sentry",
+      "sourceTitle": "Project Management Software with Sentry Integration | ClickUp",
+      "headline": "Transform Sentry errors into actionable ClickUp tasks",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Transform Sentry errors into actionable ClickUp tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from Sentry"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time error tracking"
+        },
+        {
+          "level": "h3",
+          "text": "Automatic task updates"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Perfect for teams managing software quality"
+        },
+        {
+          "level": "h3",
+          "text": "Engineering → Development"
+        },
+        {
+          "level": "h3",
+          "text": "Engineering → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Engineering → Support"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Sentry with ClickUp for seamless error management"
+        }
+      ],
+      "name": "Sentry",
+      "image": "/assets/images/integrations-sentry.svg",
+      "summary": "Convert Sentry error reports into ClickUp Tasks, ensuring developers can track and resolve bugs efficiently."
+    },
+    {
+      "type": "integrations",
+      "slug": "microsoft-teams",
+      "route": "/integrations/microsoft-teams",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/microsoft-teams",
+      "sourceTitle": "Project Management Software with MS Teams Integration | ClickUp™",
+      "headline": "Teamwork makes the dream work",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Teamwork makes the dream work"
+        },
+        {
+          "level": "h2",
+          "text": "Get started quickly"
+        },
+        {
+          "level": "h2",
+          "text": "Unfurl ClickUp links"
+        },
+        {
+          "level": "h2",
+          "text": "Create tasks"
+        },
+        {
+          "level": "h2",
+          "text": "Get notified"
+        }
+      ],
+      "name": "Microsoft Teams",
+      "image": "/assets/images/integrations-microsoft-teams.svg",
+      "summary": "Sync ClickUp with Microsoft Teams to create tasks, receive updates, automate meeting notes, and collaborate in real time."
+    },
+    {
+      "type": "integrations",
+      "slug": "hangouts-chat",
+      "route": "/integrations/hangouts-chat",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/hangouts-chat",
+      "sourceTitle": "Project Management Software with Google Meet Integration | ClickUp™",
+      "headline": "Collaborate Further: Hangouts Chat + ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Collaborate Further: Hangouts Chat + ClickUp"
+        },
+        {
+          "level": "h2",
+          "text": "What is Hangouts Chat?"
+        },
+        {
+          "level": "h2",
+          "text": "Link your ClickUp Workspaces"
+        },
+        {
+          "level": "h2",
+          "text": "Get Notified"
+        },
+        {
+          "level": "h2",
+          "text": "Integrate Hangouts with ClickUp"
+        }
+      ],
+      "name": "Google Hangouts Chat",
+      "image": "/assets/images/integrations-hangouts-chat.svg",
+      "summary": "Get real-time ClickUp Task notifications directly in Google Chat to keep project updates visible."
+    },
+    {
+      "type": "integrations",
+      "slug": "intercom",
+      "route": "/integrations/intercom",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/intercom",
+      "sourceTitle": "Project Management Software with Intercom Integration | ClickUp",
+      "headline": "Transform Intercom conversations into ClickUp tasks effortlessly",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Transform Intercom conversations into ClickUp tasks effortlessly"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from Intercom"
+        },
+        {
+          "level": "h3",
+          "text": "Maintain real-time clarity across teams"
+        },
+        {
+          "level": "h3",
+          "text": "Automate seamless updates"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Built for teams connecting customers with projects"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Engineering"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Ops"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Intercom + ClickUp for seamless teamwork"
+        }
+      ],
+      "name": "Intercom",
+      "image": "/assets/images/integrations-intercom.svg",
+      "summary": "Create and link ClickUp tasks directly from Intercom conversations to streamline customer support workflows."
+    },
+    {
+      "type": "integrations",
+      "slug": "box-cloud-storage",
+      "route": "/integrations/box-cloud-storage",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/box-cloud-storage",
+      "sourceTitle": "Box Cloud Storage Integration with ClickUp",
+      "headline": "Effortlessly Integrate Box with ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly Integrate Box with ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Attach Box files directly to tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Secure and convenient"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for teams managing extensive documents"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Operations & IT"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Box with ClickUp for seamless file management"
+        }
+      ],
+      "name": "Box",
+      "image": "/assets/images/integrations-box-cloud-storage.svg",
+      "summary": "Attach Box files to ClickUp tasks and Docs to centralize document management and collaboration."
+    },
+    {
+      "type": "integrations",
+      "slug": "zendesk",
+      "route": "/integrations/zendesk",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/zendesk",
+      "sourceTitle": "Zendesk Integration with ClickUp - Streamline Support",
+      "headline": "Effortlessly Sync Zendesk Tickets with ClickUp Tasks",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly Sync Zendesk Tickets with ClickUp Tasks"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from Zendesk"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time visibility across teams"
+        },
+        {
+          "level": "h3",
+          "text": "Close the loop automatically"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Built for every team that bridges customers and product"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Engineering"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Ops"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Zendesk + ClickUp and work as one team"
+        }
+      ],
+      "name": "Zendesk",
+      "image": "/assets/images/integrations-zendesk.svg",
+      "summary": "Link, create, and track ClickUp Tasks from Zendesk tickets to align customer support with project execution."
+    },
+    {
+      "type": "integrations",
+      "slug": "front",
+      "route": "/integrations/front",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/front",
+      "sourceTitle": "Project Management Software with Front | ClickUp",
+      "headline": "Bring Your Front Conversations into ClickUp — Seamlessly",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Bring Your Front Conversations into ClickUp — Seamlessly"
+        },
+        {
+          "level": "h3",
+          "text": "Create tasks directly from Front"
+        },
+        {
+          "level": "h3",
+          "text": "Stay updated in real-time"
+        },
+        {
+          "level": "h3",
+          "text": "Automate your workflow"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Ideal for teams bridging customer conversations and product"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Engineering"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Ops"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Front + ClickUp for a unified team experience"
+        }
+      ],
+      "name": "Front",
+      "image": "/assets/images/integrations-front.svg",
+      "summary": "Connect ClickUp with Front to create, link, and manage support tickets and tasks in one Workspace."
+    },
+    {
+      "type": "integrations",
+      "slug": "timedoctor",
+      "route": "/integrations/timedoctor",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/timedoctor",
+      "sourceTitle": "Time Doctor Integration with ClickUp",
+      "headline": "Effortless Time Tracking with Time Doctor in ClickUp",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortless Time Tracking with Time Doctor in ClickUp"
+        },
+        {
+          "level": "h3",
+          "text": "Track Time Effortlessly"
+        },
+        {
+          "level": "h3",
+          "text": "Real-Time Insights"
+        },
+        {
+          "level": "h3",
+          "text": "Boost Productivity"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Empower Every Team with Time Insights"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management"
+        },
+        {
+          "level": "h3",
+          "text": "Remote Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Operations"
+        },
+        {
+          "level": "h3",
+          "text": "Integrate Time Doctor + ClickUp for Seamless Time Management"
+        }
+      ],
+      "name": "Time Doctor",
+      "image": "/assets/images/integrations-timedoctor.svg",
+      "summary": "Monitor productivity by tracking time on ClickUp tasks with Time Doctor’s desktop and browser app."
+    },
+    {
+      "type": "integrations",
+      "slug": "unito",
+      "route": "/integrations/unito",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/unito",
+      "sourceTitle": "Unito Integration with ClickUp",
+      "headline": "Effortlessly Sync ClickUp Tasks with Unito",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Effortlessly Sync ClickUp Tasks with Unito"
+        },
+        {
+          "level": "h3",
+          "text": "Two-way Sync Across Tools"
+        },
+        {
+          "level": "h3",
+          "text": "Real-time Updates"
+        },
+        {
+          "level": "h3",
+          "text": "Boost Team Collaboration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Perfect for Teams Bridging Multiple Tools"
+        },
+        {
+          "level": "h3",
+          "text": "Project Management → Development"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing → Sales"
+        },
+        {
+          "level": "h3",
+          "text": "Support → Product"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Unito + ClickUp for Seamless Task Syncing"
+        }
+      ],
+      "name": "Unito",
+      "image": "/assets/images/integrations-unito.svg",
+      "summary": "Sync ClickUp with Jira, Trello, HubSpot, and more—enabling real-time updates across teams and departments."
+    },
+    {
+      "type": "integrations",
+      "slug": "make",
+      "route": "/integrations/make",
+      "status": 200,
+      "sourceUrl": "https://clickup.com/integrations/make",
+      "sourceTitle": "Boost Productivity with Make Integration | ClickUp",
+      "headline": "Automate Workflows with ClickUp and Make",
+      "description": "",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Automate Workflows with ClickUp and Make"
+        },
+        {
+          "level": "h3",
+          "text": "Effortless Automation"
+        },
+        {
+          "level": "h3",
+          "text": "Visual Workflow Builder"
+        },
+        {
+          "level": "h3",
+          "text": "Seamless Integration"
+        },
+        {
+          "level": "h3",
+          "text": "Without integration"
+        },
+        {
+          "level": "h3",
+          "text": "With integration"
+        },
+        {
+          "level": "h2",
+          "text": "Empower Every Team with Automation"
+        },
+        {
+          "level": "h3",
+          "text": "Marketing Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Sales Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Operations Teams"
+        },
+        {
+          "level": "h3",
+          "text": "Connect Make + ClickUp and elevate your workflow"
+        }
+      ],
+      "name": "Make",
+      "image": "/assets/images/integrations-make.svg",
+      "summary": "Connect ClickUp with hundreds of apps to automate your workflows—no coding required."
+    }
+  ]
+}

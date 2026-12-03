@@ -1,0 +1,133 @@
+You are tasked with auditing, repairing, and/or building 1:1 exact replicas of twenty-two ClickUp feature pages—plus any direct subpages/detail views linked inside them—so they match the live websites completely (content, UI, images, videos, styling, animations, and pixel parity) and run **100% locally on `localhost` with zero external links or redirects**.
+
+### Target Pages & Local Routes (22 Pages)
+1. **Tasks:** `https://clickup.com/features/tasks` → `/features/tasks`
+2. **Dashboards:** `https://clickup.com/features/dashboards` → `/features/dashboards`
+3. **Kanban Board:** `https://clickup.com/features/kanban-board` → `/features/kanban-board`
+4. **Gantt Chart View:** `https://clickup.com/features/gantt-chart-view` → `/features/gantt-chart-view`
+5. **Views:** `https://clickup.com/features/views` → `/features/views`
+6. **Goals:** `https://clickup.com/features/goals` → `/features/goals`
+7. **Sprints:** `https://clickup.com/features/sprints` → `/features/sprints`
+8. **Chat:** `https://clickup.com/features/chat` → `/features/chat`
+9. **SyncUp:** `https://clickup.com/features/sync-up` → `/features/sync-up`
+10. **Inbox:** `https://clickup.com/features/inbox` → `/features/inbox`
+11. **Clips:** `https://clickup.com/features/clips` → `/features/clips`
+12. **Docs:** `https://clickup.com/features/docs` → `/features/docs`
+13. **Sheets:** `https://clickup.com/features/sheets` → `/features/sheets`
+14. **Notepad:** `https://clickup.com/features/notepad` → `/features/notepad`
+15. **Whiteboards:** `https://clickup.com/features/whiteboards` → `/features/whiteboards`
+16. **Mind Maps:** `https://clickup.com/features/mind-maps` → `/features/mind-maps`
+17. **Knowledge Management:** `https://clickup.com/features/knowledge-management` → `/features/knowledge-management`
+18. **Forms:** `https://clickup.com/features/forms` → `/features/forms`
+19. **Calendar:** `https://clickup.com/features/calendar` → `/features/calendar`
+20. **Scheduling:** `https://clickup.com/features/scheduling` → `/features/scheduling`
+21. **Automations:** `https://clickup.com/features/automations` → `/features/automations`
+22. **Project Time Tracking:** `https://clickup.com/features/project-time-tracking` → `/features/project-time-tracking`
+
+---
+
+### Strict 100% Local-Only Rule (Mandatory)
+* **Zero external links or redirects:** Never point any `href`, button, nav item, card, CTA, or `window.location` to `https://clickup.com/...` or any external internet URL. Every link must resolve to a local route on `localhost` (e.g., `/features/tasks`, `/signup`, `/login`, `/pricing`).
+* **Local subpages:** For direct subpages or feature detail views linked inside these 22 pages (e.g., feature deep-dives, template previews, or linked views), route them to matching local pages or reusable local detail views so there are zero dead links and zero external redirects.
+* **Local assets only:** Copy/sync all images, SVGs, fonts, CSS tokens, and videos into `public/` or `src/`—do not hotlink external domains.
+
+---
+
+### Speed & Low-Token Execution Rules (Mandatory)
+To finish all 22 pages fast with minimal token usage:
+1. **Modular Shared Architecture (No Copy-Paste Bloat):** Build a reusable set of ClickUp Feature Page section primitives (Hero + interactive/video showcase, Logo Marquee, Interactive Feature Tabs, Bento Grids, Split Media Sections, Comparison/Stats Strip, Related Templates/Features Carousel, Testimonials, FAQ Accordion, Bottom CTA) driven by compact per-page data/config modules. Only write custom components for unique interactive widgets (e.g., Kanban board switcher, Gantt preview, Chat/SyncUp UI, Whiteboard/Mind Map canvas, Calendar/Time Tracker mockups).
+2. **Scripted Extraction & Capture (No 1-by-1 Browser Loops):** Use a single lightweight Node/Playwright script to extract DOM copy/assets from `downloaded_pages/` and capture live reference screenshots in one batch. Do **not** open all 22 pages one-by-one via separate browser agent turns or load all 22 full-page screenshots into context simultaneously (only inspect screenshots for pages with missing `downloaded_pages/` files or detected layout issues).
+3. **Zero Intermediate Builds/Tests:** Code all 22 pages, their linked subpages, and all router/nav wiring in one straight pass. Run build + Playwright verification **only once at the end**.
+4. **Concise Output:** Keep tool logs and intermediate commentary minimal; do not print large file dumps in chat.
+
+---
+
+### Step 1: Codebase & `downloaded_pages` Discovery (Scripted)
+1. Inspect the existing routing setup, shared Header/Footer, and styling system once.
+2. Run a quick script to map all files in `downloaded_pages/` to the 22 target pages (and any saved subpages), extract exact verbatim text/headings/FAQs/media references, and sync all required images, SVGs, fonts, and videos into `public/` so every route runs 100% locally. *(If any page is missing from `downloaded_pages/`, mark it for live capture—do not loop searching for it.)*
+3. Check which of the 22 routes already exist: repair existing ones to 1:1 parity, and build missing ones cleanly.
+4. **Do not modify or break** any previously built pages (`/`, `/pricing`, `/enterprise`, `/contact-sales`, `/download`, `/brain/*`, `/features/brain-in-slack`, `/solutions/process-miner`, `/docs/connect-an-ai-assistant-to-clickups-mcp-server`, `/labs`, `/research/ai-workforce`, `/login`, `/signup`) or backend API integrations.
+
+---
+
+### Step 2: Batched Live Screenshot Capture (Reference Only — Anti-Hang)
+Run **one** headless Playwright script to capture complete top-to-bottom Desktop (`1440px`) reference screenshots of the 22 live URLs into `.audit-screenshots/live/`:
+* Use `domcontentloaded` + a brief fixed pause (max 3–4 seconds), quick top-to-bottom scroll for lazy-loaded media, dismiss cookie banners, and a **hard 30-second timeout per URL** (if a URL times out, log it and fall back immediately to `downloaded_pages/`).
+* Run with small concurrency (e.g., 3–4 pages at a time) so all 22 captures finish quickly without hanging.
+
+---
+
+### Step 3: Build/Repair All 22 Pages + Linked Subpages (Single Pass)
+Enforce strict 1:1 visual, content, and interactive parity across all 22 pages and any internal subpages:
+* **Header & Footer:** Reuse the existing replicated ClickUp Header and Footer, wiring every Product/Features dropdown link directly to these 22 local routes.
+* **Exact Copy & Structure:** Match every headline, subheadline, badge, stat, CTA label, feature tab, bento card, testimonial, and FAQ verbatim from `downloaded_pages/` and live references—no placeholders or summarized sections.
+* **Visual UI, Media & Animations:** Match exact typography, gradients, dark/light section rhythm, glassmorphism, shadows, local images/SVGs/videos (with crisp poster fallbacks if needed), hover states, interactive tabs, accordions, marquees, and scroll-reveal animations.
+
+---
+
+### Step 4: Single Batched Build & Automated Playwright Verification (At the End Only)
+Once all 22 pages and subpages are wired:
+1. Run the project's build/typecheck command **once** and fix any compile or TypeScript errors.
+2. Run a **single automated check script** against `localhost` across all 22 routes (plus linked subpages) that verifies:
+   - HTTP 200 load with zero console errors and zero uncaught page errors
+   - Zero broken local images/videos (`naturalWidth > 0`)
+   - Zero external `https://clickup.com` links in any `<a>` `href`
+   - No horizontal overflow at Desktop (`1440px`) and Mobile (`390px`), saving local full-page screenshots to `.audit-screenshots/local/`
+3. Fix any flagged parity, media, overflow, or broken-link issues in one cleanup pass and re-run the build once to confirm it compiles cleanly.
+4. Clean up or gitignore `.audit-screenshots/` and give a concise summary table listing all 22 routes (repaired vs. built), any subpages added, confirmation of 100% local links/assets, and the local run command.
+5. Only test the newly built routes—never re-run Playwright across all previously completed routes.
+6. Pass animations: 'disabled' to Playwright screenshots (with a 15-second max timeout per route) so continuous marquees and videos don't trigger false timeout retries.
+
+
+Output:
+All 22 ClickUp Feature pages and 16 linked local subpage/detail views are upgraded to 1:1 replicas running 100% locally on localhost with zero external links or hotlinked assets.
+
+Summary of All 22 Feature Routes
+
+Previously, all 22 routes generated generic catalog stubs via catalog.featurePage(...) in build.js. Every route now renders its full ClickUp page replica driven cleanly by feature-pages-22.json with synced local CSS, images, SVGs, fonts, and videos:
+
+Feature	Local Route	Status	Source Template
+Tasks	/features/tasks/	Repaired / Upgraded from stub	features-tasks.html
+Dashboards	/features/dashboards/	Repaired / Upgraded from stub	features-dashboards.html
+Kanban Board	/features/kanban-board/	Repaired / Upgraded from stub	features-kanban-board.html
+Gantt Chart View	/features/gantt-chart-view/	Repaired / Upgraded from stub	features-gantt-chart-view.html
+Views	/features/views/	Repaired / Upgraded from stub	features-views.html
+Goals	/features/goals/	Repaired / Upgraded from stub	features-goals.html
+Sprints	/features/sprints/	Repaired / Upgraded from stub	features-sprints.html
+Chat	/features/chat/	Repaired / Upgraded from stub	features-chat.html
+SyncUp	/features/sync-up/	Repaired / Upgraded from stub	features-sync-up.html
+Inbox	/features/inbox/	Repaired / Upgraded from stub	features-inbox.html
+Clips	/features/clips/	Repaired / Upgraded from stub	features-clips.html
+Docs	/features/docs/	Repaired / Upgraded from stub	features-docs.html
+Sheets	/features/sheets/	Repaired / Upgraded from stub	features-sheets.html
+Notepad	/features/notepad/	Repaired / Upgraded from stub	features-notepad.html
+Whiteboards	/features/whiteboards/	Repaired / Upgraded from stub	features-whiteboards.html
+Mind Maps	/features/mind-maps/	Repaired / Upgraded from stub	features-mind-maps.html
+Knowledge Management	/features/knowledge-management/	Repaired / Upgraded from stub	features-knowledge-management.html
+Forms	/features/forms/	Repaired / Upgraded from stub	features-forms.html
+Calendar	/features/calendar/	Repaired / Upgraded from stub	features-calendar.html
+Scheduling	/features/scheduling/	Repaired / Upgraded from stub	features-scheduling.html
+Automations	/features/automations/	Repaired / Upgraded from stub	features-automations.html
+Project Time Tracking	/features/project-time-tracking/	Repaired / Upgraded from stub	features-project-time-tracking.html
+Linked Subpages Added (feature-subpages.js)
+
+All 16 internal destinations linked inside these 22 pages were built using the ClickUp header/footer chrome so zero links hit 404 or external domains:
+
+Feature extensions (2): /features/custom-fields/, /features/portfolios/
+Interactive tool (1): /free-tools/online-notepad/ (interactive scratchpad with localStorage persistence + checklist insertion)
+Blog, Learn & News guides (10): /blog/5-ways-clickup-can-help-navigate-memory-loss/, /blog/dashboard-examples-in-clickup/, /blog/gantt-chart-examples/, /blog/kanban-board-examples/, /blog/meeting-notes/, /blog/note-taking-apps/, /blog/note-taking-strategies/, /learn/topic/project-management/terms/gantt-chart/, /learn/topic/task-management/tools/, /news/clickup-chat/
+Template previews (3): /templates/agile-project-management-t-38584401/, /templates/simple-sprints-t-6692280/, /templates/sprints-t-38266606/
+Local-Only Compliance & Interactive Support
+Zero external links or requests: Rewrote all external URLs across pages and subpages to local relative routes (extHref=0), stripped Google Font external preconnect/stylesheet <link> tags, replaced external Wistia/YouTube iframe embeds with crisp local thumbnails/previews, and verified synced CSS (10 additional bundles in src/assets/cu-css/) and media (719 downloaded assets, 0 failures) in src/assets/cu-ext/.
+Shared interactive handlers: Added initFeaturePages22() alongside bindSharedAccordions() in cu-interactive.js plus responsive/pause rules in cu-pages-8.css covering FAQ accordions, CuTabGroup2ColumnV3 tabs (views, sprints), SectionWithNav switcher, ChatBrokenToFixed tabs, carousel controls, #sheets-port animation pause/resume and editable cells, background videos, standalone CTA buttons (/signup/), and the /free-tools/online-notepad/ scratchpad.
+Final Build & Playwright Verification
+
+Ran npm run build followed by verify-22-pages.js across only the newly upgraded 22 feature pages and 16 subpages:
+
+All 22 feature routes: HTTP 200, broken=0 visible images, vid=0 broken videos, extHref=0, consoleErr=0, failedReq=0, and zero horizontal overflow at Desktop (1440px) and Mobile (390px).
+All 16 subpage routes: HTTP 200, pageErrors=0, extHref=0 (Subpages checked: 16 | bad: 0).
+Interactive assertions: Verified tasksFaqExpanded: "true", viewsBoardTabSelected: "true", sprintsFlowTabSelected: "true", chatTabPressed: "true", sheetsPausedLabel: "Resume animations", and notepadFaqExpanded: "true".
+Cleanup: Removed temporary .audit-screenshots/ folder (Test-Path returned False).
+Run Locally (package.json)
+Development watch server: npm run dev
+Production build & preview: npm run build; npm run preview

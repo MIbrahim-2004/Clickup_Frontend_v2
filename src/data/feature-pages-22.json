@@ -1,0 +1,366 @@
+[
+  {
+    "slug": "tasks",
+    "route": "/features/tasks/",
+    "title": "Filter Icon",
+    "description": "Keep all your work in one place with ClickUp. No task is too small or large. Communicate with your team directly on a task and assign action items. Use tasks to build ClickUp into your project management central command.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-tasks.html"
+  },
+  {
+    "slug": "dashboards",
+    "route": "/features/dashboards/",
+    "title": "Filter Icon",
+    "description": "Build live, actionable dashboards in ClickUp so teams can see performance, update work, and act from the same place.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-dashboards.html"
+  },
+  {
+    "slug": "kanban-board",
+    "route": "/features/kanban-board/",
+    "title": "Filter Icon",
+    "description": "Plan, track, and move work with ClickUp's free Kanban board. Set WIP limits, connect to docs and chat, and let AI surface what's stuck. Try it free.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-kanban-board.html"
+  },
+  {
+    "slug": "gantt-chart-view",
+    "route": "/features/gantt-chart-view/",
+    "title": "Filter Icon",
+    "description": "Plan projects, set dependencies, and let AI flag what's at risk with ClickUp's free Gantt charts. Critical path, auto-rescheduling, and more. Try free.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-gantt-chart-view.html"
+  },
+  {
+    "slug": "views",
+    "route": "/features/views/",
+    "title": "ClickUp™ - View your work, your way.",
+    "description": "Visualize tasks, projects, and workflows the way that works best for you with ClickUp's 15+ customizable views.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "c77bd1c0c2769aa1.css",
+      "bbae0c08cb55f127.css",
+      "eaa1b4f45eaf8ce5.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-views.html"
+  },
+  {
+    "slug": "goals",
+    "route": "/features/goals/",
+    "title": "Filter Icon",
+    "description": "Manage all your goals in one place with timelines, set measurable targets, and keep your team on track for big wins. Track everything from Sprints to objectives and key results.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-goals.html"
+  },
+  {
+    "slug": "sprints",
+    "route": "/features/sprints/",
+    "title": "Sprints Planning Software - Build & Automate Your Agile Workflow with ClickUp™",
+    "description": "Manage your team's workload with a fully customizable point system. Roll up points from subtasks, break them out by assignee, and easily sort them to track your sprint cycles.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "c92f5bde1ee64ad6.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-sprints.html"
+  },
+  {
+    "slug": "chat",
+    "route": "/features/chat/",
+    "title": "Filter Icon",
+    "description": "All your work in one place",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div class=\"cu-dark-chrome Chat_wrapper__ua6IF v3\" data-testid=\"chat\" data-segment-root=\"nav\" data-theme=\"dark\">",
+    "wrapperClose": "</div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "6f8f521f3e9e3cc2.css",
+      "7136022e186e5ab3.css",
+      "238b1294f9d7762f.css",
+      "a574a04300fda2a9.css",
+      "9142b4ef9f276425.css",
+      "14e15d2d50f13c3a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-chat.html"
+  },
+  {
+    "slug": "sync-up",
+    "route": "/features/sync-up/",
+    "title": "Filter Icon",
+    "description": "Replace Zoom and Slack huddles with SyncUps—built right into ClickUp. Start instant calls, share your screen, and get automatic meeting summaries and action items in one place.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-sync-up.html"
+  },
+  {
+    "slug": "inbox",
+    "route": "/features/inbox/",
+    "title": "Filter Icon",
+    "description": "Review notifications for the work you follow in one place, then clear, snooze or act on each one.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-inbox.html"
+  },
+  {
+    "slug": "clips",
+    "route": "/features/clips/",
+    "title": "Filter Icon",
+    "description": "Create screen and voice recordings inside ClickUp tasks, docs, and chat. AI transcribes every Clip. Search, share, or convert to tasks instantly.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-clips.html"
+  },
+  {
+    "slug": "docs",
+    "route": "/features/docs/",
+    "title": "Filter Icon",
+    "description": "Create, collaborate on, and connect docs directly to your tasks and projects. Knowledge lives where work happens.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-docs.html"
+  },
+  {
+    "slug": "sheets",
+    "route": "/features/sheets/",
+    "title": "Filter Icon",
+    "description": "Run formulas, import XLSX and CSV files, and pull List data into spreadsheets that sit right next to your tasks, Docs, and projects in ClickUp.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"sheets-port\" class=\"fp-root\" data-accent=\"green\">",
+    "wrapperClose": "</div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "3f153763b154c8aa.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-sheets.html"
+  },
+  {
+    "slug": "notepad",
+    "route": "/features/notepad/",
+    "title": "Filter Icon",
+    "description": "Instantly capture ideas with ClickUp’s free Notepad—rich text, checklists, one-click task conversion on web, mobile, and Chrome Extension.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-notepad.html"
+  },
+  {
+    "slug": "whiteboards",
+    "route": "/features/whiteboards/",
+    "title": "Filter Icon",
+    "description": "ClickUp Whiteboards connects flowcharts and process maps to tracked tasks. Plan visually, execute from the same workspace. Free forever.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-whiteboards.html"
+  },
+  {
+    "slug": "mind-maps",
+    "route": "/features/mind-maps/",
+    "title": "Filter Icon",
+    "description": "Plan and organize projects, ideas, or existing tasks with free form Mind Maps in ClickUp.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-mind-maps.html"
+  },
+  {
+    "slug": "knowledge-management",
+    "route": "/features/knowledge-management/",
+    "title": "Filter Icon",
+    "description": "ClickUp Brain transforms how you create and share company knowledge, from wiki templates to instant AI answers across your Docs, wikis and tasks.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "c77bd1c0c2769aa1.css",
+      "bbae0c08cb55f127.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-knowledge-management.html"
+  },
+  {
+    "slug": "forms",
+    "route": "/features/forms/",
+    "title": "Filter Icon",
+    "description": "ClickUp Forms route every submission to the right task, list, and team member automatically. Conditional logic. AI submission review. No Zapier needed.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-forms.html"
+  },
+  {
+    "slug": "calendar",
+    "route": "/features/calendar/",
+    "title": "Filter Icon",
+    "description": "Plan, schedule, and manage tasks seamlessly with ClickUp Calendar. Sync with Google Calendar, customize views, and stay on top of deadlines—all in one place. Try it free!",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-calendar.html"
+  },
+  {
+    "slug": "scheduling",
+    "route": "/features/scheduling/",
+    "title": "Filter Icon",
+    "description": "ClickUp project scheduling software lets you build Gantt charts, track milestones, and manage dependencies connected to your actual tasks. Try free.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-scheduling.html"
+  },
+  {
+    "slug": "automations",
+    "route": "/features/automations/",
+    "title": "Filter Icon",
+    "description": "Revolutionize project management with ClickUp's advanced automations. Automate task status updates, recurring tasks, and assignee notifications to boost productivity and keep your team on track. ",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "c77bd1c0c2769aa1.css",
+      "bbae0c08cb55f127.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-automations.html"
+  },
+  {
+    "slug": "project-time-tracking",
+    "route": "/features/project-time-tracking/",
+    "title": "Filter Icon",
+    "description": "Track time, manage billable rates, approve timesheets, and report on hours — all inside ClickUp. No separate time tracking tool required.",
+    "wrapperOpen": "<div data-testid=\"default-layout\" data-content-source=\"next-static\"><div id=\"gb-wrapper\"><div class=\"V3Layout_wrapper__NS50P v3Layout v3Layout v5\">",
+    "wrapperClose": "</div></div></div>",
+    "cssFiles": [
+      "a38250de86c615bd.css",
+      "ef46db3751d8e999.css",
+      "ebdaba14e6755841.css",
+      "db75c03b844f9e1a.css",
+      "cu-pages-8.css"
+    ],
+    "contentFile": "src/pages/features-project-time-tracking.html"
+  }
+]
